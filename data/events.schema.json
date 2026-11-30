@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Open Source Calendarium events",
+  "type": "object",
+  "required": ["version", "events"],
+  "properties": {
+    "version": { "const": 1 },
+    "events": { "type": "array", "items": { "$ref": "#/$defs/event" } }
+  },
+  "$defs": {
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "month", "day", "title", "summary", "event_date", "year", "url", "category"],
+      "properties": {
+        "id": { "type": "string", "description": "Unique slug: MM-DD-title-slug" },
+        "month": { "type": "integer", "minimum": 1, "maximum": 12 },
+        "day": { "type": "integer", "minimum": 1, "maximum": 31 },
+        "title": { "type": "string" },
+        "summary": { "type": "string" },
+        "event_date": { "type": "string", "format": "date", "description": "Date of the original event (YYYY-MM-DD)" },
+        "year": { "type": "integer", "description": "Year of the original event" },
+        "url": { "type": ["string", "null"], "format": "uri" },
+        "category": { "enum": ["release", "founding", "milestone", "conference", "observance", "birthday", "memorial"], "description": "release: software version/first release. founding: project, org or foundation starts. milestone: licensing, acquisitions, adoption, landmark events. conference: conferences and meetups. observance: recurring community days. birthday/memorial: a person." },
+        "tags": { "type": "array", "items": { "type": "string" } },
+        "people": { "type": "array", "items": { "type": "string" } },
+        "date_verified": { "type": "boolean", "description": "event_date was checked against a source (see url) in the 2026-10 fact-check" },
+        "date_note": { "type": "string", "description": "How the date was chosen when sources disagree" },
+        "date_precision": { "const": "month", "description": "Present only when the exact day is unknown and the date is a placeholder (1st of the month). Show in a monthly list, not on the day" },
+        "source": { "type": "string", "description": "Attribution, set for events imported from a third-party source" },
+        "links": {
+          "type": "array",
+          "description": "Further reading or watching beyond the main source in `url`: documentaries, talks, articles, books",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["url", "title"],
+            "properties": {
+              "url": { "type": "string", "format": "uri" },
+              "title": { "type": "string", "description": "Shown as the link text" },
+              "kind": { "enum": ["video", "audio", "article", "book"], "description": "Optional, picks the icon" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

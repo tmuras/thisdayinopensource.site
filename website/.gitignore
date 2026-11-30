@@ -1,0 +1,5 @@
+node_modules
+dist
+*.tsbuildinfo
+# generated from ../data/events.json by `npm run sync-data`
+src/data/events.json

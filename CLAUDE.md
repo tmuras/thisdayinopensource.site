@@ -1,0 +1,47 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## Layout
+
+- `data/events.json`: the source of truth, a hand-edited list of open source events (`{ version: 1, events: [...] }`). `data/events.schema.json` describes each field.
+- `data/date_review.json`: notes from a fact-check of the dates (verdict, source URL and a note per event id). No code reads it.
+- `website/`: the "Open Source Calendarium" site, a static React 19 + TypeScript app built with Vite.
+
+## Commands
+
+Run these from `website/` with Node 22.12 or newer (`nvm use` reads `.nvmrc`):
+
+```
+npm install
+npm run dev          # sync data, then start Vite
+npm run build        # sync data, run tsc -b, vite build -> dist/
+npm test             # Vitest (only src/**/*.test.ts)
+npm run typecheck
+npx vitest run -t "wraps around"   # run a single test by name
+```
+
+`npm run sync-data` copies `../data/events.json` to `website/src/data/events.json`, and `dev` and `build` run it first. The copy is gitignored, so never edit it; edit `data/events.json` instead. `npm test` doesn't run the sync, so after you edit the data run `npm run sync-data` (or `dev` or `build`) before testing.
+
+## Architecture
+
+- The events JSON is imported at build time and bundled into the JS (`src/lib/events.ts`), so the app needs no backend or fetch. `dist/` is plain static files.
+- The router is a hash router (`src/lib/route.ts`). `#/MM-DD` shows a day, `#/about` the about page, and anything else falls back to today. Together with `base: './'` in `vite.config.ts`, the site works from any folder or sub-path.
+- The calendar has no year, so it always has 366 days including 29 February (`src/lib/dates.ts`). Day navigation wraps around the year end.
+- `src/lib/events.ts` builds an index once:
+  - `exact`: events keyed by `MM-DD`.
+  - `monthOnly`: events with `date_precision: "month"`. Their day is a placeholder (the 1st), so they appear under "Also in <month>" and never on a specific day.
+- Sort order on a day: round anniversaries first (every 5 years, relative to the current year), then `date_verified` events, then by `CATEGORY_ORDER`, then by year.
+- A day with no events shows the nearest days that have some (`nearbyEvents`).
+- Index functions accept an optional `EventIndex`, so tests build small fixture indexes with `buildIndex`.
+- `App.tsx` holds the route and the category filter state. Left/right arrow keys step through days.
+
+## Data rules
+
+The `data` tests in `src/lib/events.test.ts` check these against the real data:
+- Event `id`s are unique, in the form `MM-DD-title-slug`.
+- `month`/`day` must be a valid day and, unless `date_precision` is `"month"`, must match the `MM-DD` of `event_date`.
+- `year` must equal the year in `event_date`.
+- Fewer than 10 of days 1–28 may have no events.
+
+The category list appears in three places: the `category` enum in `data/events.schema.json`, the `Category` union in `src/types.ts`, and `CATEGORY_LABELS`/`CATEGORY_ORDER` in `src/lib/events.ts`. Change all three together.

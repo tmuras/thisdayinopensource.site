@@ -1,0 +1,48 @@
+import { ALL_EVENTS, CATEGORY_LABELS, CATEGORY_ORDER } from '../lib/events'
+
+export default function About() {
+  const checked = ALL_EVENTS.filter((e) => e.date_verified).length
+  return (
+    <article className="about">
+      <h1>About the Calendarium</h1>
+      <p>
+        <em>Calendarium</em> is the Latin word for a register of days. This site keeps one for open source: the people who wrote
+        the code, the projects and organisations that grew from it, and the licences and court cases that shaped it. It is
+        a small tribute to everyone who gave their work away so that others could build on it.
+      </p>
+      <p>
+        It holds {ALL_EVENTS.length} entries. {checked} of them have a date checked against a source, shown with
+        a “date checked” mark. Where sources disagree, the card says which date was used.
+      </p>
+
+      <h2>What the types mean</h2>
+      <ul className="plain">
+        {CATEGORY_ORDER.map((c) => (
+          <li key={c}><span className={`chip cat-${c}`}>{CATEGORY_LABELS[c]}</span></li>
+        ))}
+      </ul>
+
+      <h2>Sources and credits</h2>
+      <ul>
+        <li>
+          <a href="https://anniv.co" target="_blank" rel="noopener noreferrer">Open Anniversary</a> by Nick Vidal, MIT licence:
+          open movement timelines. Entries that only give a month or year are listed under the month.
+        </li>
+        <li>
+          <a href="https://www.wikidata.org" target="_blank" rel="noopener noreferrer">Wikidata</a> (CC0) and{' '}
+          <a href="https://www.wikipedia.org" target="_blank" rel="noopener noreferrer">Wikipedia</a>: birth, death and release dates.
+        </li>
+        <li>
+          <a href="https://www.i-programmer.info/news/82-heritage.html" target="_blank" rel="noopener noreferrer">I Programmer</a>:
+          heritage news that led to several entries, with dates confirmed against Microsoft, the Computer History Museum and other primary sources.
+        </li>
+        <li>Project sites, press releases and court records, linked from each entry.</li>
+        <li>
+          <a href="https://www.acm.org/education/otd-in-computing-history" target="_blank" rel="noopener noreferrer">ACM, On This Day in Computing History</a>:
+          two entries, summarised in our own words.
+        </li>
+      </ul>
+      <p className="muted">Navigate with the arrow keys, the day pickers or the month grid.</p>
+    </article>
+  )
+}
