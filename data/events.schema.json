@@ -28,6 +28,11 @@
         "date_note": { "type": "string", "description": "How the date was chosen when sources disagree" },
         "date_precision": { "const": "month", "description": "Present only when the exact day is unknown and the date is a placeholder (1st of the month). Show in a monthly list, not on the day" },
         "source": { "type": "string", "description": "Attribution, set for events imported from a third-party source" },
+        "related": {
+          "type": "array",
+          "description": "Ids of other events in this file, shown as \"See also\" links that open that event's day",
+          "items": { "type": "string" }
+        },
         "links": {
           "type": "array",
           "description": "Further reading or watching beyond the main source in `url`: documentaries, talks, articles, books",

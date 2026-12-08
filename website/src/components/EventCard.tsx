@@ -1,4 +1,5 @@
-import { CATEGORY_LABELS, anniversaryLabel, anniversaryYears, hostname, yearsAgoLabel } from '../lib/events'
+import { CATEGORY_LABELS, anniversaryLabel, anniversaryYears, eventById, hostname, yearsAgoLabel } from '../lib/events'
+import { dayHref } from '../lib/route'
 import type { CalendarEvent, ExtraLink } from '../types'
 
 const LINK_ICONS: Record<NonNullable<ExtraLink['kind']>, string> = {
@@ -54,6 +55,15 @@ export default function EventCard({ event, refYear, showDate = false }: Props) {
               </span>
             </a>
           ))}
+          {event.related?.map((id) => {
+            const other = eventById(id)
+            if (!other) return null
+            return (
+              <a key={id} href={dayHref(other.month, other.day)} className="related">
+                See also: {other.title} ({other.year})
+              </a>
+            )
+          })}
         </footer>
       </div>
     </article>

@@ -21,6 +21,11 @@ describe('data', () => {
     }
   })
 
+  it('only relates to events that exist', () => {
+    const ids = new Set(ALL_EVENTS.map((e) => e.id))
+    for (const e of ALL_EVENTS) for (const id of e.related ?? []) expect(ids.has(id), `${e.id} -> ${id}`).toBe(true)
+  })
+
   it('has something on most days', () => {
     let empty = 0
     for (let m = 1; m <= 12; m++) for (let d = 1; d <= 28; d++) if (eventsOn(m, d, 2026).length === 0) empty++

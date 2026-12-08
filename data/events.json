@@ -9014,6 +9014,47 @@
       "source": "Open Anniversary (anniv.co)"
     },
     {
+      "id": "10-21-ping-of-death-published",
+      "month": 10,
+      "day": 21,
+      "title": "The \"Ping of Death\" is published",
+      "summary": "Malachi Kenney's \"Ping of Death\" page went up on insecure.org, showing that a ping larger than IP's 65,535-byte limit, sent in fragments, overflowed the receiver while reassembling it and crashed, froze or rebooted it. A plain \"ping -l 65510\" from Windows 95 was enough. Over 18 operating systems were vulnerable, including Linux, Windows, Solaris, AIX, HP-UX, NetWare and Mac OS. CERT followed with advisory CA-96.26 on 18 December 1996.",
+      "event_date": "1996-10-21",
+      "year": 1996,
+      "url": "https://insecure.org/sploits/ping-o-death.html",
+      "category": "milestone",
+      "tags": [
+        "ping",
+        "security",
+        "networking",
+        "icmp"
+      ],
+      "people": [
+        "Malachi Kenney"
+      ],
+      "date_note": "The insecure.org page says \"21 October 1996 was when this page came up\". The bug was discussed on Bugtraq before that, and the original discoverer is unknown.",
+      "related": [
+        "12-01-mike-muuss-writes-ping"
+      ],
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ping_of_death",
+          "title": "Ping of death on Wikipedia",
+          "kind": "article"
+        },
+        {
+          "url": "https://discmaster.textfiles.com/view/7506/hackers_encyclopedia.iso/hacking/general/cert0131.txt",
+          "title": "CERT Advisory CA-96.26: Denial-of-Service Attack via ping (18 December 1996)",
+          "kind": "article"
+        },
+        {
+          "url": "https://blog.apnic.net/2022/12/19/be-careful-with-that-ping-freebsd/",
+          "title": "APNIC: Be careful with that ping, FreeBSD (2022), on its legacy",
+          "kind": "article"
+        }
+      ]
+    },
+    {
       "id": "10-22-open-access-week-kickoff",
       "month": 10,
       "day": 22,
@@ -9884,6 +9925,33 @@
       "source": "Open Anniversary (anniv.co)"
     },
     {
+      "id": "11-20-in-memory-of-mike-muuss",
+      "month": 11,
+      "day": 20,
+      "title": "In memory of Mike Muuss",
+      "summary": "Mike Muuss (1958–2000) wrote the Unix ping utility at the US Army Ballistic Research Laboratory in December 1983, a \"little thousand-line hack\" written in one evening, and was the original architect of the BRL-CAD solid modeling system. He died in a car accident.",
+      "event_date": "2000-11-20",
+      "year": 2000,
+      "category": "memorial",
+      "url": "https://en.wikipedia.org/wiki/Mike_Muuss",
+      "tags": [
+        "ping",
+        "networking",
+        "bsd",
+        "memorial"
+      ],
+      "people": [
+        "Mike Muuss"
+      ],
+      "links": [
+        {
+          "url": "https://ftp.arl.army.mil/~mike/ping.html",
+          "title": "The Story of the PING Program, by Mike Muuss",
+          "kind": "article"
+        }
+      ]
+    },
+    {
       "month": 11,
       "day": 21,
       "title": "DC++ created",
@@ -10157,6 +10225,74 @@
       "source": "Computer History Museum",
       "date_verified": true,
       "date_note": "Date of the museum's blog post and press release; I Programmer reported it on 4 January 2023."
+    },
+    {
+      "id": "12-01-mike-muuss-writes-ping",
+      "month": 12,
+      "day": 1,
+      "title": "Mike Muuss writes ping",
+      "summary": "Chasing odd network behaviour at the US Army Ballistic Research Laboratory, Mike Muuss wrote ping in one evening: a \"little thousand-line hack\" that sends ICMP Echo packets and times the replies. He named it after the sound of sonar and released it into the public domain. Berkeley adopted it, and it shipped in 4.3BSD. The idea came from Dave Mills, whose own Fuzzball PING (\"Packet InterNet Groper\") came earlier.",
+      "event_date": "1983-12-01",
+      "year": 1983,
+      "url": "https://wpollock.com/Networking/ping.html",
+      "category": "release",
+      "tags": [
+        "ping",
+        "networking",
+        "bsd",
+        "icmp"
+      ],
+      "people": [
+        "Mike Muuss",
+        "Dave Mills"
+      ],
+      "date_precision": "month",
+      "date_note": "Muuss and the ping.c source header give only \"December, 1983\"; the day is a placeholder.",
+      "related": [
+        "10-21-ping-of-death-published"
+      ],
+      "links": [
+        {
+          "url": "https://www.rfc-editor.org/rfc/rfc889.txt",
+          "title": "RFC 889: Internet Delay Experiments (Dave Mills, December 1983), on the earlier PING",
+          "kind": "article"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ping_(networking_utility)",
+          "title": "Ping (networking utility) on Wikipedia",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.askapache.com/hacking/ping-unix-darpa-muuss/",
+          "title": "Mike Muuss's story of ping, reposted (AskApache)",
+          "kind": "article"
+        },
+        {
+          "url": "https://ftp.arl.army.mil/~mike/ping.html",
+          "title": "The Story of the PING Program, Muuss's original page at the Army Research Laboratory",
+          "kind": "article"
+        },
+        {
+          "url": "https://elists.isoc.org/pipermail/internet-history/2006-March/000525.html",
+          "title": "Dave Mills on the origins of PING (internet-history list, 2006)",
+          "kind": "article"
+        },
+        {
+          "url": "https://history.rfc-editor.org/ien/ien145.txt",
+          "title": "IEN 145: Internet Meeting Notes (Jon Postel, May 1980), an early use of \"ping\"",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.rfc-editor.org/rfc/rfc792",
+          "title": "RFC 792: Internet Control Message Protocol (September 1981), which defines Echo",
+          "kind": "article"
+        },
+        {
+          "url": "https://man.freebsd.org/cgi/man.cgi?query=ping&sektion=8",
+          "title": "FreeBSD ping(8) manual page",
+          "kind": "article"
+        }
+      ]
     },
     {
       "id": "12-02-birthday-of-anders-hejlsberg",

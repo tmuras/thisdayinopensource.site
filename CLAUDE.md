@@ -42,6 +42,7 @@ The `data` tests in `src/lib/events.test.ts` check these against the real data:
 - Event `id`s are unique, in the form `MM-DD-title-slug`.
 - `month`/`day` must be a valid day and, unless `date_precision` is `"month"`, must match the `MM-DD` of `event_date`.
 - `year` must equal the year in `event_date`.
+- Every id in an event's `related` list must exist. Related events show as "See also" links that open that event's day (for a month-only event, the 1st of its month, where it appears under "Also in <month>").
 - Fewer than 10 of days 1–28 may have no events.
 
 The category list appears in three places: the `category` enum in `data/events.schema.json`, the `Category` union in `src/types.ts`, and `CATEGORY_LABELS`/`CATEGORY_ORDER` in `src/lib/events.ts`. Change all three together.

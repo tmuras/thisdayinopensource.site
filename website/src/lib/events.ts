@@ -44,6 +44,12 @@ export function buildIndex(events: CalendarEvent[]): EventIndex {
 
 const INDEX = buildIndex(ALL_EVENTS)
 
+const BY_ID = new Map(ALL_EVENTS.map((e) => [e.id, e]))
+
+export function eventById(id: string): CalendarEvent | undefined {
+  return BY_ID.get(id)
+}
+
 /** A round anniversary (every 5 years) is worth highlighting. */
 export function anniversaryYears(event: CalendarEvent, refYear: number): number | null {
   const n = refYear - event.year

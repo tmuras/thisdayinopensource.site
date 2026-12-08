@@ -27,6 +27,8 @@ export interface CalendarEvent {
   date_precision?: 'month'
   /** Further reading or watching beyond the main source in `url` */
   links?: ExtraLink[]
+  /** Ids of other events to show as "See also" links */
+  related?: string[]
 }
 
 export interface ExtraLink {
