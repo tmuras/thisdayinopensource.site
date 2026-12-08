@@ -554,7 +554,10 @@
       "category": "founding",
       "tags": [],
       "people": [],
-      "date_verified": true
+      "date_verified": true,
+      "related": [
+        "09-24-shellshock-disclosed"
+      ]
     },
     {
       "id": "01-10-birthday-of-donald-knuth",
@@ -1073,6 +1076,26 @@
       "date_verified": true
     },
     {
+      "id": "01-25-pwnkit-disclosed",
+      "month": 1,
+      "day": 25,
+      "title": "PwnKit disclosed",
+      "summary": "Qualys disclosed PwnKit (CVE-2021-4034), a memory corruption bug in polkit's pkexec present since 2009 that gave root to any local user on almost every Linux distribution.",
+      "event_date": "2022-01-25",
+      "year": 2022,
+      "url": "https://blog.qualys.com/vulnerabilities-threat-research/2022/01/25/pwnkit-local-privilege-escalation-vulnerability-discovered-in-polkits-pkexec-cve-2021-4034",
+      "category": "milestone",
+      "tags": [
+        "security",
+        "polkit",
+        "linux"
+      ],
+      "people": [],
+      "related": [
+        "01-26-baron-samedit-sudo-bug-disclosed"
+      ]
+    },
+    {
       "id": "01-26-debian-0-90-first-release",
       "month": 1,
       "day": 26,
@@ -1115,6 +1138,30 @@
       "date_verified": true
     },
     {
+      "id": "01-26-baron-samedit-sudo-bug-disclosed",
+      "month": 1,
+      "day": 26,
+      "title": "Baron Samedit sudo bug disclosed",
+      "summary": "Qualys disclosed Baron Samedit (CVE-2021-3156), a heap overflow in sudo present since 2011 that let any local user become root on most Linux distributions.",
+      "event_date": "2021-01-26",
+      "year": 2021,
+      "url": "https://blog.qualys.com/vulnerabilities-threat-research/2021/01/26/cve-2021-3156-heap-based-buffer-overflow-in-sudo-baron-samedit",
+      "category": "milestone",
+      "tags": [
+        "security",
+        "sudo",
+        "linux"
+      ],
+      "people": [],
+      "links": [
+        {
+          "url": "https://www.sudo.ws/security/advisories/unescape_overflow/",
+          "title": "sudo advisory",
+          "kind": "article"
+        }
+      ]
+    },
+    {
       "month": 1,
       "day": 27,
       "title": "npm created",
@@ -1127,6 +1174,24 @@
       "people": [],
       "source": "Wikidata",
       "id": "01-27-npm-created"
+    },
+    {
+      "id": "01-27-ghost-glibc-bug-disclosed",
+      "month": 1,
+      "day": 27,
+      "title": "GHOST glibc bug disclosed",
+      "summary": "Qualys disclosed GHOST (CVE-2015-0235), a buffer overflow in glibc's gethostbyname() functions present since glibc 2.2 in 2000, which could be triggered remotely, for example through the Exim mail server.",
+      "event_date": "2015-01-27",
+      "year": 2015,
+      "url": "https://blog.qualys.com/vulnerabilities-threat-research/2015/01/27/the-ghost-vulnerability",
+      "category": "milestone",
+      "tags": [
+        "security",
+        "glibc",
+        "gnu",
+        "linux"
+      ],
+      "people": []
     },
     {
       "id": "01-28-nokia-acquires-trolltech",
@@ -1788,6 +1853,64 @@
       ]
     },
     {
+      "id": "02-20-python-first-released",
+      "month": 2,
+      "day": 20,
+      "title": "Python first released",
+      "summary": "Guido van Rossum posted the first public beta of Python (version 0.9, patchlevel 2/19/91) to the alt.sources newsgroup.",
+      "event_date": "1991-02-20",
+      "year": 1991,
+      "url": "https://www.tuhs.org/Usenet/comp.sys.sgi/1991-February/007988.html",
+      "category": "release",
+      "tags": [
+        "python",
+        "programming-language"
+      ],
+      "people": [
+        "Guido van Rossum"
+      ],
+      "date_note": "Sources label the release 0.9.0 or 0.9.1.",
+      "related": [
+        "01-31-birthday-of-guido-van-rossum"
+      ],
+      "links": [
+        {
+          "url": "https://python.org/download/releases/early",
+          "title": "Early Python releases (python.org)",
+          "kind": "article"
+        }
+      ]
+    },
+    {
+      "id": "02-20-linux-mint-downloads-backdoored",
+      "month": 2,
+      "day": 20,
+      "title": "Linux Mint downloads backdoored",
+      "summary": "Attackers broke into the Linux Mint website through WordPress and pointed the Linux Mint 17.3 Cinnamon download links to an ISO with a backdoor. Clement Lefebvre warned users who downloaded it that day; the forum database was stolen too.",
+      "event_date": "2016-02-20",
+      "year": 2016,
+      "url": "https://itsfoss.com/news/linux-mint-website-hacked/",
+      "category": "milestone",
+      "tags": [
+        "security",
+        "linux-mint",
+        "supply-chain"
+      ],
+      "people": [
+        "Clement Lefebvre"
+      ],
+      "related": [
+        "08-27-linux-mint"
+      ],
+      "links": [
+        {
+          "url": "https://tag-security.cncf.io/community/catalog/compromises/2016/mint/",
+          "title": "CNCF catalog of supply chain compromises: Linux Mint",
+          "kind": "article"
+        }
+      ]
+    },
+    {
       "id": "02-22-openstack-ocata-release",
       "month": 2,
       "day": 22,
@@ -2292,6 +2415,24 @@
       "source": "Open Anniversary (anniv.co)"
     },
     {
+      "id": "03-06-apache-struts-flaw-behind-equifax-breach-disclosed",
+      "month": 3,
+      "day": 6,
+      "title": "Apache Struts flaw behind Equifax breach disclosed",
+      "summary": "Apache disclosed and patched CVE-2017-5638, a remote code execution flaw in Struts 2. Equifax did not patch it, and attackers used it from May 2017 to steal data on about 147 million people.",
+      "event_date": "2017-03-06",
+      "year": 2017,
+      "url": "https://synopsys.com/blogs/software-security/equifax-apache-struts-vulnerability-cve-2017-5638",
+      "category": "milestone",
+      "tags": [
+        "security",
+        "apache",
+        "java"
+      ],
+      "people": [],
+      "date_note": "Some sources give 7 March 2017 for the disclosure."
+    },
+    {
       "month": 3,
       "day": 7,
       "title": "Qiskit first released",
@@ -2304,6 +2445,34 @@
       "people": [],
       "source": "Wikidata",
       "id": "03-07-qiskit-first-released"
+    },
+    {
+      "id": "03-07-dirty-pipe-disclosed",
+      "month": 3,
+      "day": 7,
+      "title": "Dirty Pipe disclosed",
+      "summary": "Max Kellermann disclosed Dirty Pipe (CVE-2022-0847), a Linux kernel 5.8+ bug that let unprivileged users overwrite read-only files. He found it while investigating corrupted log files at his company.",
+      "event_date": "2022-03-07",
+      "year": 2022,
+      "url": "https://dirtypipe.cm4all.com/",
+      "category": "milestone",
+      "tags": [
+        "security",
+        "linux"
+      ],
+      "people": [
+        "Max Kellermann"
+      ],
+      "related": [
+        "10-20-dirty-cow-disclosed"
+      ],
+      "links": [
+        {
+          "url": "https://www.rapid7.com/blog/post/2022/03/09/cve-2022-0847-arbitrary-file-overwrite-vulnerability-in-linux-kernel/",
+          "title": "Rapid7 analysis",
+          "kind": "article"
+        }
+      ]
     },
     {
       "id": "03-08-birthday-of-michael-s-hart",
@@ -2749,6 +2918,28 @@
       ]
     },
     {
+      "id": "03-20-gnu-emacs-first-public-release",
+      "month": 3,
+      "day": 20,
+      "title": "GNU Emacs first public release",
+      "summary": "Richard Stallman released GNU Emacs version 13, the first public release. The numbering jumped from 1.12 to 13 because the leading \"1.\" was dropped. It was one of the first programs of the GNU project.",
+      "event_date": "1985-03-20",
+      "year": 1985,
+      "url": "https://en.wikipedia.org/wiki/GNU_Emacs",
+      "category": "release",
+      "tags": [
+        "emacs",
+        "gnu",
+        "editor"
+      ],
+      "people": [
+        "Richard Stallman"
+      ],
+      "related": [
+        "03-16-birthday-of-richard-stallman"
+      ]
+    },
+    {
       "id": "03-21-birthday-of-russ-nelson",
       "month": 3,
       "day": 21,
@@ -2806,6 +2997,32 @@
       "id": "03-22-firefox-4-released"
     },
     {
+      "id": "03-22-left-pad-unpublished-from-npm",
+      "month": 3,
+      "day": 22,
+      "title": "left-pad unpublished from npm",
+      "summary": "After npm gave his \"kik\" package name to Kik Interactive, Azer Koçulu unpublished all his packages, including the 11-line left-pad. Thousands of builds, including Babel and React Native, broke until npm restored it and changed its unpublish rules.",
+      "event_date": "2016-03-22",
+      "year": 2016,
+      "url": "https://en.wikipedia.org/wiki/Npm_left-pad_incident",
+      "category": "milestone",
+      "tags": [
+        "npm",
+        "javascript",
+        "supply-chain"
+      ],
+      "people": [
+        "Azer Koçulu"
+      ],
+      "links": [
+        {
+          "url": "https://blog.npmjs.org/post/141577284765/kik-left-pad-and-npm",
+          "title": "npm blog: kik, left-pad, and npm",
+          "kind": "article"
+        }
+      ]
+    },
+    {
       "id": "03-23-suse-linux-5-2-released",
       "month": 3,
       "day": 23,
@@ -2837,6 +3054,34 @@
       "source": "I Programmer",
       "date_verified": true,
       "date_note": "Date of the live auction (23 March 2025), per the I Programmer articles."
+    },
+    {
+      "id": "03-23-qemu-0-1-released",
+      "month": 3,
+      "day": 23,
+      "title": "QEMU 0.1 released",
+      "summary": "Fabrice Bellard announced QEMU 0.1, an x86 emulator using dynamic translation. QEMU later became the device emulator behind KVM and most Linux virtualization.",
+      "event_date": "2003-03-23",
+      "year": 2003,
+      "url": "https://www.winehq.org/pipermail/wine-devel/2003-March/015577.html",
+      "category": "release",
+      "tags": [
+        "qemu",
+        "virtualization"
+      ],
+      "people": [
+        "Fabrice Bellard"
+      ],
+      "related": [
+        "12-20-ffmpeg-begins"
+      ],
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/QEMU",
+          "title": "QEMU on Wikipedia",
+          "kind": "article"
+        }
+      ]
     },
     {
       "month": 3,
@@ -2946,6 +3191,38 @@
       "id": "03-28-greasemonkey-created"
     },
     {
+      "id": "03-28-backdoor-commits-pushed-to-php",
+      "month": 3,
+      "day": 28,
+      "title": "Backdoor commits pushed to PHP",
+      "summary": "Attackers pushed two malicious commits to PHP's own git server under the names of Rasmus Lerdorf and Nikita Popov, adding a backdoor triggered by a \"zerodium\" User-Agent header. They were caught within hours, and PHP moved its repository to GitHub.",
+      "event_date": "2021-03-28",
+      "year": 2021,
+      "url": "https://www.sophos.com/en-us/blog/php-web-language-narrowly-avoids-dangerous-supply-chain-attack",
+      "category": "milestone",
+      "tags": [
+        "security",
+        "php",
+        "supply-chain"
+      ],
+      "people": [
+        "Rasmus Lerdorf",
+        "Nikita Popov"
+      ],
+      "date_note": "One source dates the first commit to 27 March 2021.",
+      "related": [
+        "06-08-php",
+        "11-05-linux-kernel-backdoor-attempt-caught"
+      ],
+      "links": [
+        {
+          "url": "https://tag-security.cncf.io/community/catalog/compromises/2021/php/",
+          "title": "CNCF catalog of supply chain compromises: PHP",
+          "kind": "article"
+        }
+      ]
+    },
+    {
       "month": 3,
       "day": 29,
       "title": "Apache Derby created",
@@ -2958,6 +3235,37 @@
       "people": [],
       "source": "Wikidata",
       "id": "03-29-apache-derby-created"
+    },
+    {
+      "id": "03-29-xz-utils-backdoor-discovered",
+      "month": 3,
+      "day": 29,
+      "title": "xz utils backdoor discovered",
+      "summary": "Andres Freund traced a 500 ms slowdown in SSH logins to a backdoor in xz utils 5.6.0 and 5.6.1 (CVE-2024-3094), planted over two years by the \"Jia Tan\" maintainer account. It targeted OpenSSH servers and was caught before reaching stable distributions.",
+      "event_date": "2024-03-29",
+      "year": 2024,
+      "url": "https://www.openwall.com/lists/oss-security/2024/03/29/4",
+      "category": "milestone",
+      "tags": [
+        "security",
+        "xz",
+        "openssh",
+        "supply-chain"
+      ],
+      "people": [
+        "Andres Freund",
+        "Lasse Collin"
+      ],
+      "related": [
+        "12-01-openssh-first-released"
+      ],
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/XZ_Utils_backdoor",
+          "title": "XZ Utils backdoor on Wikipedia",
+          "kind": "article"
+        }
+      ]
     },
     {
       "id": "03-30-birthday-of-brian-behlendorf",
@@ -3291,7 +3599,10 @@
       "category": "milestone",
       "tags": [],
       "people": [],
-      "date_verified": true
+      "date_verified": true,
+      "related": [
+        "09-24-shellshock-disclosed"
+      ]
     },
     {
       "month": 4,
@@ -3683,6 +3994,27 @@
       "date_verified": true
     },
     {
+      "id": "04-19-mercurial-announced",
+      "month": 4,
+      "day": 19,
+      "title": "Mercurial announced",
+      "summary": "Matt (now Olivia) Mackall announced Mercurial, a distributed version control system started, like Git two weeks earlier, after BitKeeper withdrew its free version for Linux kernel developers.",
+      "event_date": "2005-04-19",
+      "year": 2005,
+      "url": "https://en.wikipedia.org/wiki/Mercurial",
+      "category": "release",
+      "tags": [
+        "mercurial",
+        "version-control"
+      ],
+      "people": [
+        "Olivia Mackall"
+      ],
+      "related": [
+        "04-07-git"
+      ]
+    },
+    {
       "id": "04-20-in-memory-of-joe-armstrong",
       "month": 4,
       "day": 20,
@@ -3745,6 +4077,28 @@
       "tags": [],
       "people": [],
       "date_verified": true
+    },
+    {
+      "id": "04-21-linux-bans-the-university-of-minnesota",
+      "month": 4,
+      "day": 21,
+      "title": "Linux bans the University of Minnesota",
+      "summary": "Greg Kroah-Hartman banned the University of Minnesota from contributing to the Linux kernel after its researchers knowingly submitted buggy \"hypocrite commits\" to study whether vulnerabilities could be slipped past maintainers.",
+      "event_date": "2021-04-21",
+      "year": 2021,
+      "url": "https://www.tomshardware.com/news/linux-fellow-bans-university-contributing-kernel",
+      "category": "milestone",
+      "tags": [
+        "security",
+        "linux",
+        "supply-chain"
+      ],
+      "people": [
+        "Greg Kroah-Hartman"
+      ],
+      "related": [
+        "11-05-linux-kernel-backdoor-attempt-caught"
+      ]
     },
     {
       "id": "04-22-suse-linux-8-0-released",
@@ -3953,6 +4307,35 @@
       "source": "Open Anniversary (anniv.co)"
     },
     {
+      "id": "04-30-systemd-announced",
+      "month": 4,
+      "day": 30,
+      "title": "systemd announced",
+      "summary": "Lennart Poettering's blog post \"Rethinking PID 1\" introduced systemd, a new init system that starts services in parallel. Most major Linux distributions later adopted it, after long debates.",
+      "event_date": "2010-04-30",
+      "year": 2010,
+      "url": "https://lwn.net/Articles/385536/",
+      "category": "founding",
+      "tags": [
+        "systemd",
+        "linux"
+      ],
+      "people": [
+        "Lennart Poettering",
+        "Kay Sievers"
+      ],
+      "related": [
+        "10-15-birthday-of-lennart-poettering"
+      ],
+      "links": [
+        {
+          "url": "https://0pointer.de/blog/projects/systemd.html",
+          "title": "Rethinking PID 1 (Lennart Poettering)",
+          "kind": "article"
+        }
+      ]
+    },
+    {
       "id": "05-01-open-data-policy",
       "month": 5,
       "day": 1,
@@ -4124,6 +4507,31 @@
       "date_verified": true,
       "date_note": "Wikipedia Git article cites the talk dated 3 May 2007; weaker than a release date",
       "id": "05-03-linus-torvalds-gives-google-tech-talk-on-git"
+    },
+    {
+      "id": "05-03-imagetragick-disclosed",
+      "month": 5,
+      "day": 3,
+      "title": "ImageTragick disclosed",
+      "summary": "Researchers disclosed ImageTragick (CVE-2016-3714), a set of ImageMagick flaws that let a crafted image file run commands on servers that resize user uploads. Exploits were already in use.",
+      "event_date": "2016-05-03",
+      "year": 2016,
+      "url": "https://imagetragick.com/",
+      "category": "milestone",
+      "tags": [
+        "security",
+        "imagemagick"
+      ],
+      "people": [
+        "Nikolay Ermishkin"
+      ],
+      "links": [
+        {
+          "url": "https://access.redhat.com/security/vulnerabilities/ImageTragick",
+          "title": "Red Hat: ImageTragick",
+          "kind": "article"
+        }
+      ]
     },
     {
       "id": "05-04-red-hat-releases-openshift",
@@ -4377,6 +4785,36 @@
       "people": [],
       "source": "Wikidata",
       "id": "05-13-windows-package-manager-first-released"
+    },
+    {
+      "id": "05-13-debian-openssl-weak-keys-disclosed",
+      "month": 5,
+      "day": 13,
+      "title": "Debian OpenSSL weak keys disclosed",
+      "summary": "Debian revealed that a 2006 Debian-only change to OpenSSL left its random number generator seeded only by the process ID, so every key generated on Debian and Ubuntu for two years was one of about 32,767 per architecture. Found by Luciano Bello (CVE-2008-0166).",
+      "event_date": "2008-05-13",
+      "year": 2008,
+      "url": "https://lists.debian.org/debian-security-announce/2008/msg00152.html",
+      "category": "milestone",
+      "tags": [
+        "security",
+        "debian",
+        "openssl",
+        "cryptography"
+      ],
+      "people": [
+        "Luciano Bello"
+      ],
+      "related": [
+        "12-23-openssl-0-9-1c-first-openssl-release"
+      ],
+      "links": [
+        {
+          "url": "https://wiki.debian.org/SSLkeys",
+          "title": "Debian wiki: SSLkeys",
+          "kind": "article"
+        }
+      ]
     },
     {
       "id": "05-14-centos",
@@ -4900,7 +5338,10 @@
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
-      "date_precision": "month"
+      "date_precision": "month",
+      "related": [
+        "07-08-kaminsky-dns-bug-patched"
+      ]
     },
     {
       "id": "06-01-mosaic",
@@ -4995,6 +5436,36 @@
       "tags": [],
       "people": [],
       "date_verified": true
+    },
+    {
+      "id": "06-05-pgp-1-0-released",
+      "month": 6,
+      "day": 5,
+      "title": "PGP 1.0 released",
+      "summary": "Phil Zimmermann released Pretty Good Privacy 1.0, giving friends copies to upload to the internet. Free public-key email encryption later led to a US criminal investigation of Zimmermann over crypto export rules, which was dropped in 1996.",
+      "event_date": "1991-06-05",
+      "year": 1991,
+      "url": "https://www.mit.edu/~prz/text/PGP_10thAnniversary.txt",
+      "category": "release",
+      "tags": [
+        "pgp",
+        "cryptography",
+        "security"
+      ],
+      "people": [
+        "Phil Zimmermann"
+      ],
+      "date_note": "Zimmermann does not recall whether the uploads began on 5 or 6 June; his 10th-anniversary note uses 5 June, his 30th-anniversary post 6 June.",
+      "related": [
+        "02-12-birthday-of-phil-zimmermann"
+      ],
+      "links": [
+        {
+          "url": "https://www.mit.edu/~prz/EN/essays/PGP_30thAnniversary.html",
+          "title": "Zimmermann's PGP 30th anniversary post",
+          "kind": "article"
+        }
+      ]
     },
     {
       "id": "06-06-php-3-0-release",
@@ -5316,6 +5787,61 @@
       "date_verified": true
     },
     {
+      "id": "06-19-x-window-system-announced",
+      "month": 6,
+      "day": 19,
+      "title": "X Window System announced",
+      "summary": "Bob Scheifler announced \"X\", a window system he had written for the VS100 display, to an MIT Project Athena mailing list. X went on to become the standard graphical system on Unix and Linux.",
+      "event_date": "1984-06-19",
+      "year": 1984,
+      "url": "https://lists.freedesktop.org/archives/xorg-announce/2014-June/002447.html",
+      "category": "release",
+      "tags": [
+        "x11",
+        "unix",
+        "gui"
+      ],
+      "people": [
+        "Bob Scheifler"
+      ],
+      "links": [
+        {
+          "url": "https://blog.dshr.org/2024/07/x-window-system-at-40.html",
+          "title": "X Window System at 40 (David Rosenthal)",
+          "kind": "article"
+        }
+      ]
+    },
+    {
+      "id": "06-19-rsync-announced",
+      "month": 6,
+      "day": 19,
+      "title": "rsync announced",
+      "summary": "Andrew Tridgell announced rsync, written with Paul Mackerras, on comp.os.linux.announce as a faster replacement for rcp. Its delta-transfer algorithm sends only the changed parts of files.",
+      "event_date": "1996-06-19",
+      "year": 1996,
+      "url": "https://groups.google.com/g/comp.os.linux.announce/c/tZE1qtTcQaU",
+      "category": "release",
+      "tags": [
+        "rsync",
+        "networking"
+      ],
+      "people": [
+        "Andrew Tridgell",
+        "Paul Mackerras"
+      ],
+      "related": [
+        "02-28-birthday-of-andrew-tridgell"
+      ],
+      "links": [
+        {
+          "url": "https://rsync.samba.org/tech_report/",
+          "title": "The rsync algorithm (technical report, 1996)",
+          "kind": "article"
+        }
+      ]
+    },
+    {
       "id": "06-20-wikimedia-foundation",
       "month": 6,
       "day": 20,
@@ -5570,6 +6096,26 @@
       "date_verified": true
     },
     {
+      "id": "06-28-gentoo-github-organization-hijacked",
+      "month": 6,
+      "day": 28,
+      "title": "Gentoo GitHub organization hijacked",
+      "summary": "Attackers took over Gentoo's GitHub organization and replaced repository content with code meant to delete files. The main repositories on Gentoo's own servers were unaffected, and Gentoo then required two-factor authentication for GitHub access.",
+      "event_date": "2018-06-28",
+      "year": 2018,
+      "url": "https://www.eweek.com/security/gentoo-linux-reports-hack-of-github-mirror-site/",
+      "category": "milestone",
+      "tags": [
+        "security",
+        "gentoo",
+        "supply-chain"
+      ],
+      "people": [],
+      "related": [
+        "07-26-gentoo"
+      ]
+    },
+    {
       "id": "06-29-gplv3",
       "month": 6,
       "day": 29,
@@ -5776,6 +6322,25 @@
       "date_precision": "month"
     },
     {
+      "id": "07-01-regresshion-disclosed",
+      "month": 7,
+      "day": 1,
+      "title": "regreSSHion disclosed",
+      "summary": "Qualys disclosed regreSSHion (CVE-2024-6387), an unauthenticated remote code execution flaw in OpenSSH's server on glibc Linux. It was a regression of a bug fixed in 2006, and about 14 million exposed servers were potentially vulnerable.",
+      "event_date": "2024-07-01",
+      "year": 2024,
+      "url": "https://blog.qualys.com/vulnerabilities-threat-research/2024/07/01/regresshion-remote-unauthenticated-code-execution-vulnerability-in-openssh-server",
+      "category": "milestone",
+      "tags": [
+        "security",
+        "openssh"
+      ],
+      "people": [],
+      "related": [
+        "12-01-openssh-first-released"
+      ]
+    },
+    {
       "id": "07-02-eqt-acquires-suse",
       "month": 7,
       "day": 2,
@@ -5951,6 +6516,28 @@
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)"
+    },
+    {
+      "id": "07-08-kaminsky-dns-bug-patched",
+      "month": 7,
+      "day": 8,
+      "title": "Kaminsky DNS bug patched",
+      "summary": "BIND, Microsoft, Cisco and other DNS vendors released coordinated patches for a cache-poisoning flaw found by Dan Kaminsky (CVE-2008-1447), keeping the details secret for a month while the internet updated.",
+      "event_date": "2008-07-08",
+      "year": 2008,
+      "url": "https://kb.isc.org/docs/aa-00924",
+      "category": "milestone",
+      "tags": [
+        "security",
+        "dns",
+        "bind"
+      ],
+      "people": [
+        "Dan Kaminsky"
+      ],
+      "related": [
+        "06-01-bind"
+      ]
     },
     {
       "month": 7,
@@ -6142,6 +6729,31 @@
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)"
+    },
+    {
+      "id": "07-14-ethereal-wireshark-first-released",
+      "month": 7,
+      "day": 14,
+      "title": "Ethereal (Wireshark) first released",
+      "summary": "Gerald Combs announced Ethereal 0.2.0, a free network protocol analyzer. It was renamed Wireshark in 2006 over a trademark issue.",
+      "event_date": "1998-07-14",
+      "year": 1998,
+      "url": "https://www.wireshark.org/blog/2023-07-14-wireshark-is-25",
+      "category": "release",
+      "tags": [
+        "wireshark",
+        "networking"
+      ],
+      "people": [
+        "Gerald Combs"
+      ],
+      "links": [
+        {
+          "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIntroHistory.html",
+          "title": "A brief history of Wireshark",
+          "kind": "article"
+        }
+      ]
     },
     {
       "id": "07-15-birthday-of-andrew-morton",
@@ -6380,6 +6992,22 @@
       "id": "07-22-uc-berkeley-drops-the-bsd-advertising-clause"
     },
     {
+      "id": "07-22-lynx-browser-announced",
+      "month": 7,
+      "day": 22,
+      "title": "Lynx browser announced",
+      "summary": "The University of Kansas announced a beta of Lynx on Usenet. Lynx began as a text hypertext browser and became the oldest web browser still maintained.",
+      "event_date": "1992-07-22",
+      "year": 1992,
+      "url": "https://en.wikipedia.org/wiki/Lynx_(web_browser)",
+      "category": "release",
+      "tags": [
+        "lynx",
+        "web-browser"
+      ],
+      "people": []
+    },
+    {
       "id": "07-23-vmware-acquires-nicira",
       "month": 7,
       "day": 23,
@@ -6470,6 +7098,31 @@
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)"
+    },
+    {
+      "id": "07-27-stagefright-disclosed",
+      "month": 7,
+      "day": 27,
+      "title": "Stagefright disclosed",
+      "summary": "Joshua Drake of Zimperium disclosed Stagefright, a set of flaws in Android's open source media library that let a single MMS message take over an estimated 950 million phones. It pushed Google and phone makers to start monthly security updates.",
+      "event_date": "2015-07-27",
+      "year": 2015,
+      "url": "https://en.wikipedia.org/wiki/Stagefright_(bug)",
+      "category": "milestone",
+      "tags": [
+        "security",
+        "android"
+      ],
+      "people": [
+        "Joshua Drake"
+      ],
+      "links": [
+        {
+          "url": "https://kb.cert.org/vuls/id/924951",
+          "title": "CERT vulnerability note VU#924951",
+          "kind": "article"
+        }
+      ]
     },
     {
       "id": "07-28-beagleboard",
@@ -7107,6 +7760,27 @@
       "id": "08-17-joomla-forks-from-mambo"
     },
     {
+      "id": "08-17-sqlite-1-0-released",
+      "month": 8,
+      "day": 17,
+      "title": "SQLite 1.0 released",
+      "summary": "D. Richard Hipp released SQLite 1.0, a small embedded SQL database he started in May 2000 while working on a US Navy contract. It became the most widely deployed database engine.",
+      "event_date": "2000-08-17",
+      "year": 2000,
+      "url": "https://en.wikipedia.org/wiki/SQLite",
+      "category": "release",
+      "tags": [
+        "sqlite",
+        "database"
+      ],
+      "people": [
+        "D. Richard Hipp"
+      ],
+      "related": [
+        "04-09-birthday-of-d-richard-hipp"
+      ]
+    },
+    {
       "month": 8,
       "day": 18,
       "title": "PySide created",
@@ -7402,6 +8076,30 @@
       "source": "Open Anniversary (anniv.co)"
     },
     {
+      "id": "08-28-kernel-org-compromise-discovered",
+      "month": 8,
+      "day": 28,
+      "title": "kernel.org compromise discovered",
+      "summary": "Administrators found that attackers had gained root on kernel.org servers since about 12 August. The kernel source was safe because Git hashes would reveal any change, but kernel.org was offline for over a month while it was rebuilt.",
+      "event_date": "2011-08-28",
+      "year": 2011,
+      "url": "https://lwn.net/Articles/457142/",
+      "category": "milestone",
+      "tags": [
+        "security",
+        "linux",
+        "infrastructure"
+      ],
+      "people": [],
+      "links": [
+        {
+          "url": "https://isc.sans.edu/diary/Kernel.org+Compromise/11497",
+          "title": "SANS ISC: kernel.org compromise",
+          "kind": "article"
+        }
+      ]
+    },
+    {
       "id": "08-29-linuxcon-north-america-2012-opens",
       "month": 8,
       "day": 29,
@@ -7510,6 +8208,32 @@
       "people": [],
       "source": "Open Anniversary (anniv.co)",
       "date_precision": "month"
+    },
+    {
+      "id": "09-01-nmap-released-in-phrack",
+      "month": 9,
+      "day": 1,
+      "title": "Nmap released in Phrack",
+      "summary": "Gordon \"Fyodor\" Lyon released the Nmap port scanner in Phrack issue 51, in his article \"The Art of Port Scanning\".",
+      "event_date": "1997-09-01",
+      "year": 1997,
+      "url": "https://nmap.org/book/history-future.html",
+      "category": "release",
+      "tags": [
+        "nmap",
+        "networking",
+        "security"
+      ],
+      "people": [
+        "Gordon Lyon"
+      ],
+      "links": [
+        {
+          "url": "https://nmap.org/p51-11.html",
+          "title": "The Art of Port Scanning (Phrack 51)",
+          "kind": "article"
+        }
+      ]
     },
     {
       "id": "09-02-birthday-of-eric-allman",
@@ -7653,6 +8377,30 @@
       "source": "Open Anniversary (anniv.co)"
     },
     {
+      "id": "09-07-gnupg-1-0-released",
+      "month": 9,
+      "day": 7,
+      "title": "GnuPG 1.0 released",
+      "summary": "Werner Koch released GNU Privacy Guard 1.0, the first production version of the free OpenPGP implementation, after nine months of beta testing.",
+      "event_date": "1999-09-07",
+      "year": 1999,
+      "url": "https://lists.gnupg.org/pipermail/gnupg-announce/1999q3/000037.html",
+      "category": "release",
+      "tags": [
+        "gnupg",
+        "cryptography",
+        "gnu"
+      ],
+      "people": [
+        "Werner Koch"
+      ],
+      "related": [
+        "12-20-gnu-privacy-guard-created",
+        "07-11-birthday-of-werner-koch",
+        "06-05-pgp-1-0-released"
+      ]
+    },
+    {
       "month": 9,
       "day": 8,
       "title": "Android 11 released",
@@ -7671,6 +8419,29 @@
       "date_verified": true,
       "date_note": "Date stated on the Wikipedia page",
       "id": "09-08-android-11-released"
+    },
+    {
+      "id": "09-08-chalk-and-debug-npm-packages-hijacked",
+      "month": 9,
+      "day": 8,
+      "title": "chalk and debug npm packages hijacked",
+      "summary": "After a phishing email from a fake npm domain, attackers published malicious versions of 18 popular npm packages, including chalk and debug, with about 2 billion weekly downloads combined. The code tried to redirect cryptocurrency payments in browsers and was removed within hours.",
+      "event_date": "2025-09-08",
+      "year": 2025,
+      "url": "https://www.theregister.com/2025/09/08/dev_falls_for_phishing_email",
+      "category": "milestone",
+      "tags": [
+        "security",
+        "npm",
+        "javascript",
+        "supply-chain"
+      ],
+      "people": [
+        "Josh Junon"
+      ],
+      "related": [
+        "11-26-event-stream-npm-backdoor-removed"
+      ]
     },
     {
       "id": "09-09-birthday-of-dennis-ritchie",
@@ -7773,6 +8544,28 @@
       "source": "Open Anniversary (anniv.co)"
     },
     {
+      "id": "09-13-slapper-worm-hits-apache-servers",
+      "month": 9,
+      "day": 13,
+      "title": "Slapper worm hits Apache servers",
+      "summary": "The Slapper worm began spreading through Linux servers running Apache with mod_ssl, exploiting an OpenSSL buffer overflow disclosed weeks earlier. Up to 6,000 servers were infected.",
+      "event_date": "2002-09-13",
+      "year": 2002,
+      "url": "https://www.theregister.com/2002/09/16/slapper_worm_spanks_apache_servers/",
+      "category": "milestone",
+      "tags": [
+        "security",
+        "apache",
+        "openssl",
+        "linux"
+      ],
+      "people": [],
+      "related": [
+        "12-01-apache-http-server-1-0-released",
+        "12-23-openssl-0-9-1c-first-openssl-release"
+      ]
+    },
+    {
       "id": "09-14-haiku-first-public-release",
       "month": 9,
       "day": 14,
@@ -7858,6 +8651,35 @@
       "id": "09-15-android-1-6-donut-released"
     },
     {
+      "id": "09-15-x11-released",
+      "month": 9,
+      "day": 15,
+      "title": "X11 released",
+      "summary": "Version 11 Release 1 of the X Window System (X11R1) was announced on Usenet by Ralph Swick of MIT. The X11 protocol is still the version in use decades later.",
+      "event_date": "1987-09-15",
+      "year": 1987,
+      "url": "https://www.x.org/X11R1/",
+      "category": "release",
+      "tags": [
+        "x11",
+        "unix",
+        "gui"
+      ],
+      "people": [
+        "Ralph Swick"
+      ],
+      "related": [
+        "06-19-x-window-system-announced"
+      ],
+      "links": [
+        {
+          "url": "https://groups.google.com/g/comp.windows.x/c/NFT3Ax2Io7g",
+          "title": "The X11R1 announcement on comp.windows.x",
+          "kind": "article"
+        }
+      ]
+    },
+    {
       "month": 9,
       "day": 16,
       "title": "Salix OS created",
@@ -7870,6 +8692,35 @@
       "people": [],
       "source": "Wikidata",
       "id": "09-16-salix-os-created"
+    },
+    {
+      "id": "09-16-shai-hulud-npm-worm-reported",
+      "month": 9,
+      "day": 16,
+      "title": "Shai-Hulud npm worm reported",
+      "summary": "Researchers reported Shai-Hulud, the first self-replicating worm in the npm registry. It stole developer tokens and used them to publish infected versions of their other packages, compromising over 500 packages.",
+      "event_date": "2025-09-16",
+      "year": 2025,
+      "url": "https://krebsonsecurity.com/2025/09/self-replicating-worm-hits-180-software-packages/",
+      "category": "milestone",
+      "tags": [
+        "security",
+        "npm",
+        "javascript",
+        "supply-chain"
+      ],
+      "people": [],
+      "date_note": "The first infected package was published on 14 or 15 September 2025; 16 September is when it was publicly reported.",
+      "related": [
+        "09-08-chalk-and-debug-npm-packages-hijacked"
+      ],
+      "links": [
+        {
+          "url": "https://www.cisa.gov/news-events/alerts/2025/09/23/widespread-supply-chain-compromise-impacting-npm-ecosystem",
+          "title": "CISA alert",
+          "kind": "article"
+        }
+      ]
     },
     {
       "id": "09-17-linux-kernel-0-01-public-release",
@@ -7955,6 +8806,26 @@
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)"
+    },
+    {
+      "id": "09-20-tmux-1-0-released",
+      "month": 9,
+      "day": 20,
+      "title": "tmux 1.0 released",
+      "summary": "Nicholas Marriott released tmux 1.0, a BSD-licensed terminal multiplexer that was imported into OpenBSD the same year.",
+      "event_date": "2009-09-20",
+      "year": 2009,
+      "url": "https://en.wikipedia.org/wiki/Tmux",
+      "category": "release",
+      "tags": [
+        "tmux",
+        "terminal",
+        "openbsd"
+      ],
+      "people": [
+        "Nicholas Marriott"
+      ],
+      "date_note": "Changelogs give 20 September 2009; one source says 21 September."
     },
     {
       "month": 9,
@@ -8058,6 +8929,37 @@
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)"
+    },
+    {
+      "id": "09-24-shellshock-disclosed",
+      "month": 9,
+      "day": 24,
+      "title": "Shellshock disclosed",
+      "summary": "The Shellshock bug in Bash (CVE-2014-6271) was disclosed: function definitions in environment variables could run arbitrary commands, which made web servers using CGI scripts remotely exploitable. Stéphane Chazelas reported it on 12 September; attacks started within hours, and several follow-up CVEs came out.",
+      "event_date": "2014-09-24",
+      "year": 2014,
+      "url": "https://en.wikipedia.org/wiki/Shellshock_(software_bug)",
+      "category": "milestone",
+      "tags": [
+        "security",
+        "bash",
+        "gnu"
+      ],
+      "people": [
+        "Stéphane Chazelas",
+        "Chet Ramey"
+      ],
+      "related": [
+        "01-10-bash-development-begins",
+        "04-07-heartbleed-bug-disclosed"
+      ],
+      "links": [
+        {
+          "url": "https://openwall.com/lists/oss-security/2014/09/24/11",
+          "title": "Disclosure on oss-security",
+          "kind": "article"
+        }
+      ]
     },
     {
       "month": 9,
@@ -8453,6 +9355,28 @@
       "source": "Open Anniversary (anniv.co)"
     },
     {
+      "id": "10-04-nginx-first-released",
+      "month": 10,
+      "day": 4,
+      "title": "nginx first released",
+      "summary": "Igor Sysoev released nginx 0.1.0, a web server he wrote to solve the C10k problem of serving many concurrent connections.",
+      "event_date": "2004-10-04",
+      "year": 2004,
+      "url": "https://blog.nginx.org/blog/celebrating-20-years-of-nginx",
+      "category": "release",
+      "tags": [
+        "nginx",
+        "web-server"
+      ],
+      "people": [
+        "Igor Sysoev"
+      ],
+      "related": [
+        "09-28-birthday-of-igor-sysoev",
+        "03-11-f5-acquires-nginx"
+      ]
+    },
+    {
       "id": "10-05-linux-released",
       "month": 10,
       "day": 5,
@@ -8813,6 +9737,32 @@
       "source": "Open Anniversary (anniv.co)"
     },
     {
+      "id": "10-15-drupalgeddon-disclosed",
+      "month": 10,
+      "day": 15,
+      "title": "Drupalgeddon disclosed",
+      "summary": "Drupal disclosed a \"highly critical\" SQL injection in Drupal 7 core (CVE-2014-3704, SA-CORE-2014-005). Automated attacks began within about seven hours, and sites not patched by then had to be treated as compromised.",
+      "event_date": "2014-10-15",
+      "year": 2014,
+      "url": "https://www.drupal.org/node/2357047",
+      "category": "milestone",
+      "tags": [
+        "security",
+        "drupal",
+        "php"
+      ],
+      "people": [
+        "Stefan Horst"
+      ],
+      "links": [
+        {
+          "url": "https://www.eweek.com/security/drupal-users-had-seven-hours-to-patch-or-be-hacked/",
+          "title": "eWeek: Drupal users had seven hours to patch",
+          "kind": "article"
+        }
+      ]
+    },
+    {
       "id": "10-16-openstack-juno-released",
       "month": 10,
       "day": 16,
@@ -8995,6 +9945,37 @@
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)"
+    },
+    {
+      "id": "10-20-dirty-cow-disclosed",
+      "month": 10,
+      "day": 20,
+      "title": "Dirty COW disclosed",
+      "summary": "Dirty COW (CVE-2016-5195), a race condition in the Linux kernel's copy-on-write code present for nine years, was made public. Any local user could gain root; Phil Oester found it being exploited in the wild.",
+      "event_date": "2016-10-20",
+      "year": 2016,
+      "url": "https://en.wikipedia.org/wiki/Dirty_COW",
+      "category": "milestone",
+      "tags": [
+        "security",
+        "linux"
+      ],
+      "people": [
+        "Phil Oester"
+      ],
+      "date_note": "CERT gives 20 October 2016 as the public date; other sources give 18 to 21 October.",
+      "links": [
+        {
+          "url": "https://dirtycow.ninja/",
+          "title": "dirtycow.ninja",
+          "kind": "article"
+        },
+        {
+          "url": "https://kb.cert.org/vuls/id/243144",
+          "title": "CERT vulnerability note VU#243144",
+          "kind": "article"
+        }
+      ]
     },
     {
       "id": "10-21-rackspace-releases-openstack",
@@ -9277,6 +10258,33 @@
       "id": "10-31-red-hat-linux-first-released"
     },
     {
+      "id": "10-31-gzip-0-1-released",
+      "month": 10,
+      "day": 31,
+      "title": "gzip 0.1 released",
+      "summary": "Jean-loup Gailly released gzip 0.1, a patent-free replacement for Unix compress written for the GNU project. Mark Adler wrote the decompression code. Version 1.0 followed in February 1993.",
+      "event_date": "1992-10-31",
+      "year": 1992,
+      "url": "https://www.gnu.org/software/gzip/",
+      "category": "release",
+      "tags": [
+        "gzip",
+        "gnu",
+        "compression"
+      ],
+      "people": [
+        "Jean-loup Gailly",
+        "Mark Adler"
+      ],
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gzip",
+          "title": "gzip on Wikipedia",
+          "kind": "article"
+        }
+      ]
+    },
+    {
       "id": "11-01-in-memory-of-dan-kohn",
       "month": 11,
       "day": 1,
@@ -9413,6 +10421,26 @@
       "date_precision": "month"
     },
     {
+      "id": "11-01-freebsd-1-0-released",
+      "month": 11,
+      "day": 1,
+      "title": "FreeBSD 1.0 released",
+      "summary": "The FreeBSD project announced FreeBSD 1.0, its first release, built from 386BSD and 4.3BSD-Lite code.",
+      "event_date": "1993-11-01",
+      "year": 1993,
+      "url": "https://www.freebsd.org/releases/1.0/announce/",
+      "category": "release",
+      "tags": [
+        "freebsd",
+        "bsd"
+      ],
+      "people": [],
+      "date_note": "The announcement is dated 1 November 1993; some sources give December 1993, when the CD-ROM shipped.",
+      "related": [
+        "04-13-freebsd-13-0-released"
+      ]
+    },
+    {
       "month": 11,
       "day": 2,
       "title": "Vim created",
@@ -9425,6 +10453,32 @@
       "people": [],
       "source": "Wikidata",
       "id": "11-02-vim-created"
+    },
+    {
+      "id": "11-02-morris-worm-released",
+      "month": 11,
+      "day": 2,
+      "title": "Morris worm released",
+      "summary": "Robert Tappan Morris, a Cornell graduate student, released a worm that spread through a debug command in sendmail and a buffer overflow in fingerd. It infected about 6,000 Unix machines, a large share of the internet, and led to the creation of CERT.",
+      "event_date": "1988-11-02",
+      "year": 1988,
+      "url": "https://en.wikipedia.org/wiki/Morris_worm",
+      "category": "milestone",
+      "tags": [
+        "security",
+        "unix",
+        "sendmail"
+      ],
+      "people": [
+        "Robert Tappan Morris"
+      ],
+      "links": [
+        {
+          "url": "https://www.rfc-editor.org/rfc/rfc1135.txt",
+          "title": "RFC 1135: The Helminthiasis of the Internet",
+          "kind": "article"
+        }
+      ]
     },
     {
       "id": "11-03-birthday-of-jamie-zawinski",
@@ -9515,6 +10569,35 @@
       "people": [],
       "source": "ACM On This Day in Computing History",
       "id": "11-05-google-unveils-android"
+    },
+    {
+      "id": "11-05-linux-kernel-backdoor-attempt-caught",
+      "month": 11,
+      "day": 5,
+      "title": "Linux kernel backdoor attempt caught",
+      "summary": "Larry McVoy found an unauthorized change in the CVS mirror of the Linux kernel: two lines in wait4() that looked like error checking but used \"= 0\" instead of \"== 0\" to give root to any caller. It never reached the main tree, and the attacker was never identified.",
+      "event_date": "2003-11-05",
+      "year": 2003,
+      "url": "https://blog.citp.princeton.edu/2013/10/09/the-linux-backdoor-attempt-of-2003/",
+      "category": "milestone",
+      "tags": [
+        "security",
+        "linux",
+        "supply-chain"
+      ],
+      "people": [
+        "Larry McVoy"
+      ],
+      "related": [
+        "04-21-linux-bans-the-university-of-minnesota"
+      ],
+      "links": [
+        {
+          "url": "https://lore.kernel.org/lkml/20031105230350.GB12992@work.bitmover.com/",
+          "title": "McVoy's message on the kernel mailing list",
+          "kind": "article"
+        }
+      ]
     },
     {
       "id": "11-06-fedora",
@@ -9966,6 +11049,32 @@
       "id": "11-21-dc-created"
     },
     {
+      "id": "11-21-gimp-announced",
+      "month": 11,
+      "day": 21,
+      "title": "GIMP announced",
+      "summary": "Spencer Kimball and Peter Mattis, students at UC Berkeley, announced a beta of the General Image Manipulation Program on Usenet. The first public release, 0.54, followed in early 1996.",
+      "event_date": "1995-11-21",
+      "year": 1995,
+      "url": "https://www.gimp.org/about/prehistory.html",
+      "category": "release",
+      "tags": [
+        "gimp",
+        "graphics"
+      ],
+      "people": [
+        "Spencer Kimball",
+        "Peter Mattis"
+      ],
+      "links": [
+        {
+          "url": "https://www.gimp.org/news/2015/11/22/20-years-of-gimp-release-of-gimp-2816/",
+          "title": "20 years of GIMP (gimp.org)",
+          "kind": "article"
+        }
+      ]
+    },
+    {
       "id": "11-22-birthday-of-rasmus-lerdorf",
       "month": 11,
       "day": 22,
@@ -10081,6 +11190,36 @@
       ],
       "people": [
         "David S. Miller"
+      ]
+    },
+    {
+      "id": "11-26-event-stream-npm-backdoor-removed",
+      "month": 11,
+      "day": 26,
+      "title": "event-stream npm backdoor removed",
+      "summary": "npm removed a malicious dependency, flatmap-stream, from event-stream, a package with millions of weekly downloads. Its burned-out maintainer had handed the package to a stranger, who added code to steal bitcoin wallets from the Copay app.",
+      "event_date": "2018-11-26",
+      "year": 2018,
+      "url": "https://blog.npmjs.org/post/180565383195/details-about-the-event-stream-incident",
+      "category": "milestone",
+      "tags": [
+        "security",
+        "npm",
+        "javascript",
+        "supply-chain"
+      ],
+      "people": [
+        "Dominic Tarr"
+      ],
+      "related": [
+        "03-22-left-pad-unpublished-from-npm"
+      ],
+      "links": [
+        {
+          "url": "https://snyk.io/blog/a-post-mortem-of-the-malicious-event-stream-backdoor",
+          "title": "Snyk: post-mortem of the event-stream backdoor",
+          "kind": "article"
+        }
       ]
     },
     {
@@ -10292,6 +11431,59 @@
           "title": "FreeBSD ping(8) manual page",
           "kind": "article"
         }
+      ]
+    },
+    {
+      "id": "12-01-apache-http-server-1-0-released",
+      "month": 12,
+      "day": 1,
+      "title": "Apache HTTP Server 1.0 released",
+      "summary": "The Apache Group released Apache 1.0, built from patches to NCSA httpd. Within a year it overtook NCSA as the most used web server.",
+      "event_date": "1995-12-01",
+      "year": 1995,
+      "url": "https://apache.org/history/timeline.html",
+      "category": "release",
+      "tags": [
+        "apache",
+        "web-server"
+      ],
+      "people": [
+        "Brian Behlendorf"
+      ],
+      "date_note": "Brian Behlendorf posted the release on 1 December 1995 (US time); the Apache Group's formal announcement is dated 2 December.",
+      "related": [
+        "04-22-ncsa-httpd",
+        "03-25-apache-software-foundation-incorporated"
+      ],
+      "links": [
+        {
+          "url": "https://lists.w3.org/Archives/Public/www-talk/1995NovDec/0208.html",
+          "title": "The Apache 1.0 announcement on www-talk",
+          "kind": "article"
+        }
+      ]
+    },
+    {
+      "id": "12-01-openssh-first-released",
+      "month": 12,
+      "day": 1,
+      "title": "OpenSSH first released",
+      "summary": "OpenSSH 1.2.2 shipped with OpenBSD 2.6. The OpenBSD team built it in about two months from Björn Grönvall's OSSH, a fork of the last freely licensed ssh 1.2.12 by Tatu Ylönen.",
+      "event_date": "1999-12-01",
+      "year": 1999,
+      "url": "https://www.openssh.com/history.html",
+      "category": "release",
+      "tags": [
+        "openssh",
+        "ssh",
+        "openbsd",
+        "security"
+      ],
+      "people": [
+        "Theo de Raadt"
+      ],
+      "related": [
+        "05-19-birthday-of-theo-de-raadt"
       ]
     },
     {
@@ -10685,6 +11877,32 @@
       "id": "12-14-sonarqube-created"
     },
     {
+      "id": "12-14-postfix-released",
+      "month": 12,
+      "day": 14,
+      "title": "Postfix released",
+      "summary": "IBM released Wietse Venema's mail server, then called IBM Secure Mailer, as open source through IBM AlphaWorks. Renamed Postfix, it was designed as a more secure alternative to sendmail.",
+      "event_date": "1998-12-14",
+      "year": 1998,
+      "url": "https://seclists.org/bugtraq/1998/Dec/45",
+      "category": "release",
+      "tags": [
+        "postfix",
+        "email",
+        "security"
+      ],
+      "people": [
+        "Wietse Venema"
+      ],
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Postfix_(software)",
+          "title": "Postfix on Wikipedia",
+          "kind": "article"
+        }
+      ]
+    },
+    {
       "month": 12,
       "day": 15,
       "title": "Apache JMeter created",
@@ -10697,6 +11915,33 @@
       "people": [],
       "source": "Wikidata",
       "id": "12-15-apache-jmeter-created"
+    },
+    {
+      "id": "12-15-zsh-1-0-posted-to-alt-sources",
+      "month": 12,
+      "day": 15,
+      "title": "zsh 1.0 posted to alt.sources",
+      "summary": "Paul Falstad posted version 1.0 of the Z shell to alt.sources in eight parts, describing it as a shell with \"all the programming power of ksh\" and the interactive features of tcsh.",
+      "event_date": "1990-12-15",
+      "year": 1990,
+      "url": "https://www.tuhs.org/Usenet/alt.sources.d/1990-December/000984.html",
+      "category": "release",
+      "tags": [
+        "zsh",
+        "shell",
+        "unix"
+      ],
+      "people": [
+        "Paul Falstad"
+      ],
+      "date_note": "Falstad's announcement is dated 15 December 1990 (US time); the first part of the source is timestamped 14 December in US time, the date Wikipedia uses.",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Z_shell",
+          "title": "Z shell on Wikipedia",
+          "kind": "article"
+        }
+      ]
     },
     {
       "id": "12-16-creative-commons-licenses",
@@ -10778,6 +12023,31 @@
       "id": "12-20-gnu-privacy-guard-created"
     },
     {
+      "id": "12-20-ffmpeg-begins",
+      "month": 12,
+      "day": 20,
+      "title": "FFmpeg begins",
+      "summary": "Fabrice Bellard made the first commit to FFmpeg, the multimedia library and tool that now sits under most video software.",
+      "event_date": "2000-12-20",
+      "year": 2000,
+      "url": "https://en.wikipedia.org/wiki/FFmpeg",
+      "category": "founding",
+      "tags": [
+        "ffmpeg",
+        "multimedia"
+      ],
+      "people": [
+        "Fabrice Bellard"
+      ],
+      "links": [
+        {
+          "url": "https://code.ffmpeg.org/FFmpeg/FFmpeg/commits/branch/master?page=2368",
+          "title": "The first FFmpeg commits",
+          "kind": "article"
+        }
+      ]
+    },
+    {
       "id": "12-21-vyos-1-3-0-equuleus-released",
       "month": 12,
       "day": 21,
@@ -10790,6 +12060,34 @@
       "tags": [],
       "people": [],
       "date_verified": true
+    },
+    {
+      "id": "12-21-ruby-0-95-released",
+      "month": 12,
+      "day": 21,
+      "title": "Ruby 0.95 released",
+      "summary": "Yukihiro \"Matz\" Matsumoto announced Ruby 0.95, the first public release, on Japanese newsgroups. Three more versions followed within days.",
+      "event_date": "1995-12-21",
+      "year": 1995,
+      "url": "https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "category": "release",
+      "tags": [
+        "ruby",
+        "programming-language"
+      ],
+      "people": [
+        "Yukihiro Matsumoto"
+      ],
+      "related": [
+        "07-25-ruby-on-rails-first-released"
+      ],
+      "links": [
+        {
+          "url": "https://blog.jetbrains.com/ruby/2015/12/20-years-of-ruby/",
+          "title": "20 years of Ruby (JetBrains)",
+          "kind": "article"
+        }
+      ]
     },
     {
       "id": "12-22-vyos-1-0-released",
@@ -10823,7 +12121,10 @@
       "source": "Research: Wikipedia and project sources",
       "date_verified": true,
       "date_note": "Wikipedia OpenSSL version table: 0.9.1c 23 December 1998",
-      "id": "12-23-openssl-0-9-1c-first-openssl-release"
+      "id": "12-23-openssl-0-9-1c-first-openssl-release",
+      "related": [
+        "05-13-debian-openssl-weak-keys-disclosed"
+      ]
     },
     {
       "month": 12,
