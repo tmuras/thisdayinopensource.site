@@ -8,6 +8,14 @@ A calendar of open source history: releases, project foundings, milestones, conf
 
 Contributions are welcome as pull requests. Events live in [`data/events.json`](data/events.json), and each field is described in [`data/events.schema.json`](data/events.schema.json). Please include a source for the date.
 
+## Licence
+
+- Code: [MIT](LICENSE).
+- Event data: [CC0 1.0](data/LICENSE), with [exceptions for imported material](data/README.md).
+- The LibreQuake screenshot: [BSD 3-Clause](website/public/images/librequake-license.txt).
+
+By contributing, you agree to license your code under MIT and your event data under CC0.
+
 ## Running locally
 
 With Node 22.12 or newer:

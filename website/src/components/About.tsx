@@ -20,7 +20,8 @@ export default function About() {
         Contributions are welcome: add or correct an entry by sending a pull request to{' '}
         <a href="https://github.com/tmuras/thisdayinopensource.site" target="_blank" rel="noopener noreferrer">
           github.com/tmuras/thisdayinopensource.site
-        </a>.
+        </a>. The code is under the MIT licence and our event data under CC0; imported entries keep their source’s terms.
+        By contributing, you agree to license your work the same way.
       </p>
 
       <h2>What the types mean</h2>
