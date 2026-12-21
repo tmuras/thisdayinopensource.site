@@ -33,6 +33,19 @@
           "description": "Ids of other events in this file, shown as \"See also\" links that open that event's day",
           "items": { "type": "string" }
         },
+        "image": {
+          "type": "object",
+          "description": "Picture shown on the card. Use only images whose licence allows it",
+          "additionalProperties": false,
+          "required": ["src", "alt", "credit", "source_url", "license_url"],
+          "properties": {
+            "src": { "type": "string", "description": "Path under website/public/" },
+            "alt": { "type": "string" },
+            "credit": { "type": "string", "description": "Author and licence, shown under the picture" },
+            "source_url": { "type": "string", "format": "uri" },
+            "license_url": { "type": "string", "description": "Licence text: a URL or a path under website/public/" }
+          }
+        },
         "links": {
           "type": "array",
           "description": "Further reading or watching beyond the main source in `url`: documentaries, talks, articles, books",

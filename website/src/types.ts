@@ -25,10 +25,21 @@ export interface CalendarEvent {
   date_note?: string
   /** Set when only the month (not the day) is known */
   date_precision?: 'month'
+  image?: EventImage
   /** Further reading or watching beyond the main source in `url` */
   links?: ExtraLink[]
   /** Ids of other events to show as "See also" links */
   related?: string[]
+}
+
+export interface EventImage {
+  /** Path under public/ */
+  src: string
+  alt: string
+  /** Author and licence, shown under the picture */
+  credit: string
+  source_url: string
+  license_url: string
 }
 
 export interface ExtraLink {

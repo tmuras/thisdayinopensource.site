@@ -33,6 +33,15 @@ export default function EventCard({ event, refYear, showDate = false }: Props) {
         </div>
         <h3>{event.title}</h3>
         <p>{event.summary}</p>
+        {event.image && (
+          <figure className="card-image">
+            <img src={event.image.src} alt={event.image.alt} loading="lazy" />
+            <figcaption>
+              <a href={event.image.source_url} target="_blank" rel="noopener noreferrer">Image</a>: {event.image.credit}.{' '}
+              <a href={event.image.license_url} target="_blank" rel="noopener noreferrer">Licence</a>
+            </figcaption>
+          </figure>
+        )}
         <footer className="card-foot">
           {showDate && <span className="muted">{dateLabel}</span>}
           {event.date_verified && (

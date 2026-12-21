@@ -515,6 +515,27 @@
       "id": "01-06-openwrt-created"
     },
     {
+      "id": "01-07-librequake-first-test-release",
+      "month": 1,
+      "day": 7,
+      "title": "First LibreQuake test release",
+      "summary": "LibreQuake published version 0.01, its first test release on GitHub of free game data for Quake engines.",
+      "event_date": "2022-01-07",
+      "year": 2022,
+      "url": "https://github.com/lavenderdotpet/LibreQuake/releases/tag/v0.01-test",
+      "category": "release",
+      "tags": [
+        "game",
+        "free-content"
+      ],
+      "people": [],
+      "date_verified": true,
+      "related": [
+        "09-03-librequake-project-starts",
+        "12-21-quake-source-code-released"
+      ]
+    },
+    {
       "id": "01-08-mysql-windows-version",
       "month": 1,
       "day": 8,
@@ -8371,6 +8392,35 @@
       "date_note": "Most coverage cites Microsoft's blog post of 3 September 2025; I Programmer reported it on 5 September."
     },
     {
+      "id": "09-03-librequake-project-starts",
+      "month": 9,
+      "day": 3,
+      "title": "LibreQuake project starts",
+      "summary": "Work began on a free replacement for Quake's game data, so that the GPL-licensed engine could be played without id Software's proprietary files. The project was first called LibreQuartz and was later renamed LibreQuake.",
+      "event_date": "2019-09-03",
+      "year": 2019,
+      "url": "https://quakewiki.org/wiki/LibreQuake",
+      "category": "founding",
+      "tags": [
+        "game",
+        "free-content"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "Creation date of the original LibreQuartz project on GitLab; Quake Wiki says the start of September 2019",
+      "related": [
+        "12-21-quake-source-code-released",
+        "01-07-librequake-first-test-release"
+      ],
+      "image": {
+        "src": "images/librequake-maps.jpg",
+        "alt": "Seven slices of LibreQuake levels: a brick base, a castle, a tech tower, a Greek temple, a lava hall and two industrial rooms",
+        "credit": "LibreQuake contributors, BSD 3-Clause (resized)",
+        "source_url": "https://github.com/lavenderdotpet/LibreQuake/blob/main/screenshots/maps_example.png",
+        "license_url": "images/librequake-license.txt"
+      }
+    },
+    {
       "month": 9,
       "day": 4,
       "title": "WordPress 4.0 'Benny' released",
@@ -12178,7 +12228,7 @@
       "month": 12,
       "day": 21,
       "title": "id Software releases the Quake source code",
-      "summary": "id Software released the source code of Quake, covering WinQuake, GLQuake and QuakeWorld, under the GNU GPL. It let programmers change the engine itself and port it to new systems.",
+      "summary": "id Software released the source code of Quake, covering WinQuake, GLQuake and QuakeWorld, under the GNU GPL. It let programmers change the engine itself and port it to new systems. The game's art, levels and sounds stayed proprietary; the LibreQuake project later set out to make free replacements for them.",
       "event_date": "1999-12-21",
       "year": 1999,
       "url": "https://games.slashdot.org/story/99/12/21/2210251/quake-1-gpled",
@@ -12200,7 +12250,9 @@
         }
       ],
       "related": [
-        "12-23-id-software-releases-linux-doom-source-code"
+        "12-23-id-software-releases-linux-doom-source-code",
+        "09-03-librequake-project-starts",
+        "01-07-librequake-first-test-release"
       ]
     },
     {
