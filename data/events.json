@@ -7141,6 +7141,38 @@
       "source": "Open Anniversary (anniv.co)"
     },
     {
+      "id": "07-28-nethack-first-release",
+      "month": 7,
+      "day": 28,
+      "title": "NetHack First Release",
+      "summary": "Mike Stephenson's NetHack 1.3d, a new version of the dungeon-exploring game Hack, was posted to the Usenet group comp.sources.games in 16 parts. Maintained since by the volunteer DevTeam, it is one of the longest-lived open source games.",
+      "event_date": "1987-07-28",
+      "year": 1987,
+      "url": "https://nethackwiki.com/wiki/NetHack_1.3d",
+      "category": "release",
+      "tags": [
+        "game",
+        "roguelike"
+      ],
+      "people": [
+        "Mike Stephenson"
+      ],
+      "date_verified": true,
+      "date_note": "Date header of the comp.sources.games posting (v02i001, Part01/16): 28 Jul 87 17:18:57 GMT",
+      "links": [
+        {
+          "url": "https://nethackwiki.com/wiki/History",
+          "title": "NetHack Wiki: game history",
+          "kind": "article"
+        },
+        {
+          "url": "https://nethack.org/v500/release.html",
+          "title": "NetHack 5.0.0 release announcement",
+          "kind": "article"
+        }
+      ]
+    },
+    {
       "id": "07-29-kde-4-1-released",
       "month": 7,
       "day": 29,
