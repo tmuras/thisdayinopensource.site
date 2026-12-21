@@ -15,6 +15,14 @@ export default function About() {
         a “date checked” mark. Where sources disagree, the card says which date was used.
       </p>
 
+      <h2>Contributing</h2>
+      <p>
+        Contributions are welcome: add or correct an entry by sending a pull request to{' '}
+        <a href="https://github.com/tmuras/thisdayinopensource.site" target="_blank" rel="noopener noreferrer">
+          github.com/tmuras/thisdayinopensource.site
+        </a>.
+      </p>
+
       <h2>What the types mean</h2>
       <ul className="plain">
         {CATEGORY_ORDER.map((c) => (
