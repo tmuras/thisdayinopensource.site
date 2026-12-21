@@ -34,7 +34,8 @@ export default function About() {
       <h2>Sources and credits</h2>
       <ul>
         <li>
-          <a href="https://anniv.co" target="_blank" rel="noopener noreferrer">Open Anniversary</a> by Nick Vidal, MIT licence:
+          <a href="https://anniv.co" target="_blank" rel="noopener noreferrer">Open Anniversary</a> by Nick Vidal,{' '}
+          <a href="licenses/open-anniversary-MIT.txt" target="_blank" rel="noopener noreferrer">MIT licence</a>:
           open movement timelines. Entries that only give a month or year are listed under the month.
         </li>
         <li>
