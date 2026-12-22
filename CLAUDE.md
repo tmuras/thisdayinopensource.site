@@ -15,7 +15,7 @@ Run these from `website/` with Node 22.12 or newer (`nvm use` reads `.nvmrc`):
 ```
 npm install
 npm run dev          # sync data, then start Vite
-npm run build        # sync data, run tsc -b, vite build -> dist/
+npm run build        # sync data, run tsc -b, vite build, prerender -> dist/
 npm test             # Vitest (only src/**/*.test.ts)
 npm run typecheck
 npx vitest run -t "wraps around"   # run a single test by name
@@ -25,8 +25,10 @@ npx vitest run -t "wraps around"   # run a single test by name
 
 ## Architecture
 
-- The events JSON is imported at build time and bundled into the JS (`src/lib/events.ts`), so the app needs no backend or fetch. `dist/` is plain static files.
-- The router is a hash router (`src/lib/route.ts`). `#/MM-DD` shows a day, `#/about` the about page, and anything else falls back to today. Together with `base: './'` in `vite.config.ts`, the site works from any folder or sub-path.
+- The events JSON is imported at build time and bundled into the JS (`src/lib/events.ts`), so the app needs no backend or fetch. `dist/` is static files, except `feed.php`.
+- The router uses real paths (`src/lib/route.ts`): `/` is today, `/MM-DD/` a day, `/about/` the about page and `/search/?q=` a search. `App.tsx` intercepts clicks on these links and uses the History API. Old `#/MM-DD` links are redirected in `main.tsx`. Build links with the `*Href` helpers, and use `assetHref` for files under `public/`, because pages live in subfolders.
+- After `vite build`, an SSR build of `src/entry-server.tsx` and `scripts/prerender.mjs` write one HTML page per day with its own title, preview tags and content, plus `calendar.ics`, `sitemap.xml` and `feed-days.json` (all from `src/lib/feeds.ts`). The browser renders again from scratch instead of hydrating, because "today" and "years ago" depend on the visitor's date. The front page is not prerendered for the same reason.
+- `public/feed.php` is the RSS feed: it picks the last seven days from `feed-days.json`, so the feed moves on without a daily build. It needs PHP on the host; `npm run dev` doesn't run it (use `php -S 127.0.0.1:4180 -t dist` after a build).
 - The calendar has no year, so it always has 366 days including 29 February (`src/lib/dates.ts`). Day navigation wraps around the year end.
 - `src/lib/events.ts` builds an index once:
   - `exact`: events keyed by `MM-DD`.

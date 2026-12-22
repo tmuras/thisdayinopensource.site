@@ -4,18 +4,43 @@ import DayView from './components/DayView'
 import Header from './components/Header'
 import SearchView from './components/SearchView'
 import { MONTH_NAMES, shiftDay } from './lib/dates'
-import { dayHref, parseHash } from './lib/route'
+import { SITE_URL } from './lib/feeds'
+import { BASE, aboutHref, assetHref, dayHref, parsePath } from './lib/route'
 import type { Category, Route } from './types'
 
-export default function App() {
-  const [route, setRoute] = useState<Route>(() => parseHash(window.location.hash))
+export default function App({ initialRoute }: { initialRoute: Route }) {
+  const [route, setRoute] = useState<Route>(initialRoute)
   const [hidden, setHidden] = useState<Set<Category>>(new Set())
 
-  useEffect(() => {
-    const onHash = () => setRoute(parseHash(window.location.hash))
-    window.addEventListener('hashchange', onHash)
-    return () => window.removeEventListener('hashchange', onHash)
+  const navigate = useCallback((href: string) => {
+    const url = new URL(href, window.location.href)
+    const next = parsePath(url.pathname, url.search)
+    if (!next) return false
+    if (url.href !== window.location.href) window.history.pushState(null, '', url)
+    setRoute(next)
+    window.scrollTo({ top: 0 })
+    return true
   }, [])
+
+  useEffect(() => {
+    const onPop = () => {
+      const next = parsePath(window.location.pathname, window.location.search)
+      if (next) setRoute(next)
+    }
+    // Links are ordinary addresses; a plain click on one of our pages switches view without a reload.
+    const onClick = (ev: MouseEvent) => {
+      if (ev.defaultPrevented || ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return
+      const link = (ev.target as Element | null)?.closest?.('a')
+      if (!link || link.target || link.origin !== window.location.origin || link.getAttribute('href')?.startsWith('#')) return
+      if (navigate(link.href)) ev.preventDefault()
+    }
+    window.addEventListener('popstate', onPop)
+    document.addEventListener('click', onClick)
+    return () => {
+      window.removeEventListener('popstate', onPop)
+      document.removeEventListener('click', onClick)
+    }
+  }, [navigate])
 
   useEffect(() => {
     document.title =
@@ -24,12 +49,14 @@ export default function App() {
         : route.page === 'search'
         ? 'Search · Open Source Calendarium'
         : `${route.day} ${MONTH_NAMES[route.month - 1]} · Open Source Calendarium`
-    window.scrollTo({ top: 0 })
+    // Browsers share the canonical address, so keep it in step with the view.
+    const path = window.location.pathname
+    document.querySelector('link[rel="canonical"]')?.setAttribute('href', `${SITE_URL}/${path.slice(BASE.length)}`)
   }, [route])
 
   const go = useCallback((month: number, day: number) => {
-    window.location.hash = dayHref(month, day)
-  }, [])
+    navigate(dayHref(month, day))
+  }, [navigate])
 
   // Left/right arrows step through days unless the user is typing or using a control.
   useEffect(() => {
@@ -70,7 +97,11 @@ export default function App() {
       </main>
       <footer className="site-footer">
         <p>Open Source Calendarium, a tribute to the people and projects behind open source.</p>
-        <p><a href="#/about">Sources and credits</a></p>
+        <p>
+          Get each day’s events in your calendar app: <a href={`webcal://${new URL(SITE_URL).host}/calendar.ics`}>subscribe</a> or{' '}
+          <a href={assetHref('calendar.ics')} download>download</a>. Or follow the <a href={assetHref('feed.php')}>RSS feed</a>.
+        </p>
+        <p><a href={aboutHref()}>Sources and credits</a></p>
       </footer>
     </>
   )

@@ -2,9 +2,9 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// base './' + hash routing lets the built site be hosted from any folder or sub-path.
+// Pages live at /MM-DD/, so assets need absolute URLs.
 export default defineConfig({
-  base: './',
+  base: '/',
   plugins: [react()],
   test: { include: ['src/**/*.test.ts'] },
 })

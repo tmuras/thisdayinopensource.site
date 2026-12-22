@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest'
 import { ALL_EVENTS, anniversaryYears, buildIndex, eventsOn, monthOnlyEvents, nearbyEvents, yearsAgoLabel } from './events'
 import { dayDistance, isValidDay, shiftDay } from './dates'
-import { parseHash } from './route'
+import { buildIcs, dayMeta, foldIcs, headTags } from './feeds'
+import { legacyHashHref, parsePath } from './route'
 import { buildSearchIndex, searchEvents } from './search'
 import type { CalendarEvent } from '../types'
 
@@ -73,11 +74,48 @@ describe('dates', () => {
 
 describe('route', () => {
   const now = new Date(2026, 9, 16)
-  it('parses days, about and falls back to today', () => {
-    expect(parseHash('#/03-04', now)).toEqual({ page: 'day', month: 3, day: 4 })
-    expect(parseHash('#/about', now).page).toBe('about')
-    expect(parseHash('', now)).toEqual({ page: 'day', month: 10, day: 16 })
-    expect(parseHash('#/13-40', now)).toEqual({ page: 'day', month: 10, day: 16 })
+  it('parses pages and rejects other paths', () => {
+    expect(parsePath('/03-04/', '', now)).toEqual({ page: 'day', month: 3, day: 4 })
+    expect(parsePath('/03-04', '', now)).toEqual({ page: 'day', month: 3, day: 4 })
+    expect(parsePath('/about/', '', now)?.page).toBe('about')
+    expect(parsePath('/', '', now)).toEqual({ page: 'day', month: 10, day: 16 })
+    expect(parsePath('/search/', '?q=free%20software', now)).toMatchObject({ page: 'search', query: 'free software' })
+    expect(parsePath('/13-40/', '', now)).toBeNull()
+    expect(parsePath('/calendar.ics', '', now)).toBeNull()
+  })
+  it('works from a sub-path', () => {
+    expect(parsePath('/sub/03-04/', '', now, '/sub/')).toEqual({ page: 'day', month: 3, day: 4 })
+    expect(parsePath('/other/', '', now, '/sub/')).toBeNull()
+  })
+  it('maps old hash links', () => {
+    expect(legacyHashHref('#/9-03')).toBe('/09-03/')
+    expect(legacyHashHref('#/about')).toBe('/about/')
+    expect(legacyHashHref('#/search/free%20software')).toBe('/search/?q=free%20software')
+    expect(legacyHashHref('#main')).toBeNull()
+    expect(legacyHashHref('')).toBeNull()
+  })
+})
+
+describe('feeds', () => {
+  it('writes one yearly calendar entry per day, escaped and folded', () => {
+    const ics = buildIcs(new Date('2026-12-22T10:00:00Z'), (m, d) =>
+      m === 2 && d === 29 ? [ev({ title: 'One, two; three', year: 2004 }), ev({ title: 'Ünï'.repeat(40), year: 1999 })] : [])
+    expect(ics.match(/BEGIN:VEVENT/g)).toHaveLength(1)
+    expect(ics).toContain('DTSTART;VALUE=DATE:20240229\r\nRRULE:FREQ=YEARLY')
+    expect(ics).toContain('SUMMARY:2004: One\\, two\\; three (+1 more)')
+    expect(ics).toContain('DTSTAMP:20261222T100000Z')
+    for (const line of ics.split('\r\n')) expect(new TextEncoder().encode(line).length).toBeLessThanOrEqual(75)
+  })
+  it('folds without losing text', () => {
+    const line = 'é😀x'.repeat(50)
+    expect(foldIcs(line).replaceAll('\r\n ', '')).toBe(line)
+  })
+  it('escapes page metadata and uses the event picture', () => {
+    const image = { src: 'images/a.jpg', alt: '', credit: '', source_url: '', license_url: '' }
+    const head = headTags(dayMeta(3, 5, [ev({ title: 'A "quoted" <b>', image })]))
+    expect(head).toContain('2000: A &quot;quoted&quot; &lt;b&gt;.')
+    expect(head).toContain('content="https://thisdayinopensource.site/images/a.jpg"')
+    expect(head).toContain('href="https://thisdayinopensource.site/03-05/"')
   })
 })
 
@@ -105,12 +143,5 @@ describe('search', () => {
   })
   it('finds real events', () => {
     expect(searchEvents('quake').map((e) => e.id)).toContain('12-21-quake-source-code-released')
-  })
-})
-
-describe('search route', () => {
-  it('parses the query', () => {
-    expect(parseHash('#/search/free%20software')).toMatchObject({ page: 'search', query: 'free software' })
-    expect(parseHash('#/search')).toMatchObject({ page: 'search', query: '' })
   })
 })

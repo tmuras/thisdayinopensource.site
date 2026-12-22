@@ -6,7 +6,7 @@
   "scripts": {
     "sync-data": "node scripts/sync-data.mjs",
     "dev": "npm run sync-data && vite",
-    "build": "npm run sync-data && tsc -b && vite build",
+    "build": "npm run sync-data && tsc -b && vite build && vite build --ssr src/entry-server.tsx --outDir node_modules/.cache/ssr && node scripts/prerender.mjs",
     "preview": "vite preview",
     "test": "vitest run",
     "typecheck": "tsc -b"

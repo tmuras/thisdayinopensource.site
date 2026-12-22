@@ -11,7 +11,8 @@ export default function DayNav({ month, day, onGo }: Props) {
   const prev = shiftDay(month, day, -1)
   const next = shiftDay(month, day, 1)
   const t = today()
-  const isToday = t.month === month && t.day === day
+  // Prerendered pages are read on any date, so they never say "Today".
+  const isToday = !import.meta.env.SSR && t.month === month && t.day === day
 
   const setMonth = (m: number) => onGo(m, Math.min(day, daysInMonth(m)))
 

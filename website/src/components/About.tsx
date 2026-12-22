@@ -1,4 +1,5 @@
 import { ALL_EVENTS, CATEGORY_LABELS, CATEGORY_ORDER } from '../lib/events'
+import { assetHref } from '../lib/route'
 
 export default function About() {
   const checked = ALL_EVENTS.filter((e) => e.date_verified).length
@@ -35,7 +36,7 @@ export default function About() {
       <ul>
         <li>
           <a href="https://anniv.co" target="_blank" rel="noopener noreferrer">Open Anniversary</a> by Nick Vidal,{' '}
-          <a href="licenses/open-anniversary-MIT.txt" target="_blank" rel="noopener noreferrer">MIT licence</a>:
+          <a href={assetHref('licenses/open-anniversary-MIT.txt')} target="_blank" rel="noopener noreferrer">MIT licence</a>:
           open movement timelines. Many of its summaries repeat passages of Wikipedia articles, so that text is also available under{' '}
           <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA</a>.
           Entries that only give a month or year are listed under the month.

@@ -1,3 +1,5 @@
+import { BASE, aboutHref, searchHref } from '../lib/route'
+
 interface Props {
   active: 'day' | 'about' | 'search'
 }
@@ -5,7 +7,7 @@ interface Props {
 export default function Header({ active }: Props) {
   return (
     <header className="site-header">
-      <a className="brand" href="#/" aria-label="Open Source Calendarium, today">
+      <a className="brand" href={BASE} aria-label="Open Source Calendarium, today">
         <svg className="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
           <rect width="32" height="32" rx="7" />
           <path d="M9 11h14M9 16h14M9 21h9" />
@@ -15,9 +17,9 @@ export default function Header({ active }: Props) {
         </span>
       </a>
       <nav aria-label="Main">
-        <a href="#/" aria-current={active === 'day' ? 'page' : undefined}>Calendar</a>
-        <a href="#/search" aria-current={active === 'search' ? 'page' : undefined}>Search</a>
-        <a href="#/about" aria-current={active === 'about' ? 'page' : undefined}>About</a>
+        <a href={BASE} aria-current={active === 'day' ? 'page' : undefined}>Calendar</a>
+        <a href={searchHref()} aria-current={active === 'search' ? 'page' : undefined}>Search</a>
+        <a href={aboutHref()} aria-current={active === 'about' ? 'page' : undefined}>About</a>
       </nav>
     </header>
   )

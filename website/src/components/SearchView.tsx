@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { MONTH_NAMES, today } from '../lib/dates'
 import { searchEvents } from '../lib/search'
-import { dayHref } from '../lib/route'
+import { dayHref, searchHref } from '../lib/route'
 import EventCard from './EventCard'
 
 export default function SearchView({ initialQuery }: { initialQuery: string }) {
@@ -12,8 +12,7 @@ export default function SearchView({ initialQuery }: { initialQuery: string }) {
   const onChange = (value: string) => {
     setQuery(value)
     // Keep the address shareable without adding a history entry per keystroke.
-    const hash = value.trim() ? `#/search/${encodeURIComponent(value.trim())}` : '#/search'
-    window.history.replaceState(null, '', hash)
+    window.history.replaceState(null, '', searchHref(value.trim()))
   }
 
   return (

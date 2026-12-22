@@ -1,5 +1,5 @@
 import { CATEGORY_LABELS, anniversaryLabel, anniversaryYears, eventById, hostname, yearsAgoLabel } from '../lib/events'
-import { dayHref } from '../lib/route'
+import { assetHref, dayHref } from '../lib/route'
 import type { CalendarEvent, ExtraLink } from '../types'
 
 const LINK_ICONS: Record<NonNullable<ExtraLink['kind']>, string> = {
@@ -35,10 +35,10 @@ export default function EventCard({ event, refYear, showDate = false }: Props) {
         <p>{event.summary}</p>
         {event.image && (
           <figure className="card-image">
-            <img src={event.image.src} alt={event.image.alt} loading="lazy" />
+            <img src={assetHref(event.image.src)} alt={event.image.alt} loading="lazy" />
             <figcaption>
               <a href={event.image.source_url} target="_blank" rel="noopener noreferrer">Image</a>: {event.image.credit}.{' '}
-              <a href={event.image.license_url} target="_blank" rel="noopener noreferrer">Licence</a>
+              <a href={assetHref(event.image.license_url)} target="_blank" rel="noopener noreferrer">Licence</a>
             </figcaption>
           </figure>
         )}
