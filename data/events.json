@@ -1750,6 +1750,32 @@
       "source": "Open Anniversary (anniv.co)"
     },
     {
+      "id": "02-14-julia-launch-why-we-created-julia",
+      "month": 2,
+      "day": 14,
+      "title": "Julia is announced: \"Why We Created Julia\"",
+      "summary": "Four of Julia's creators published a blog post introducing the language for technical computing, with the stated wish for \"a language that's open source, with a liberal license\".",
+      "event_date": "2012-02-14",
+      "year": 2012,
+      "url": "https://julialang.org/blog/2012/02/why-we-created-julia/",
+      "category": "founding",
+      "tags": [
+        "programming-language",
+        "julia"
+      ],
+      "people": [
+        "Jeff Bezanson",
+        "Stefan Karpinski",
+        "Viral B. Shah",
+        "Alan Edelman"
+      ],
+      "date_verified": true,
+      "related": [
+        "06-19-julia-lang-0-6-major-release",
+        "12-26-birthday-of-jeff-bezanson"
+      ]
+    },
+    {
       "id": "02-15-adafruit",
       "month": 2,
       "day": 15,
@@ -2226,7 +2252,10 @@
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
-      "date_precision": "month"
+      "date_precision": "month",
+      "related": [
+        "05-27-nodejs-v0-0-1"
+      ]
     },
     {
       "id": "03-01-rss",
@@ -4516,7 +4545,10 @@
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
-      "date_precision": "month"
+      "date_precision": "month",
+      "related": [
+        "12-04-netscape-announces-javascript"
+      ]
     },
     {
       "id": "05-02-salesforce-acquires-mulesoft",
@@ -5170,6 +5202,31 @@
       "source": "Open Anniversary (anniv.co)"
     },
     {
+      "id": "05-27-nodejs-v0-0-1",
+      "month": 5,
+      "day": 27,
+      "title": "Node.js v0.0.1 tagged",
+      "summary": "The first Node.js release, v0.0.1, was tagged in the project repository by Ryan Dahl, bringing JavaScript to the server on top of Google's V8 engine.",
+      "event_date": "2009-05-27",
+      "year": 2009,
+      "url": "https://github.com/nodejs/node/releases/tag/v0.0.1",
+      "category": "release",
+      "tags": [
+        "programming-language",
+        "nodejs",
+        "javascript"
+      ],
+      "people": [
+        "Ryan Dahl"
+      ],
+      "date_verified": true,
+      "date_note": "Date of the v0.0.1 git tag in the nodejs/node repository (2009-05-27 16:19 UTC)",
+      "related": [
+        "03-01-node-js",
+        "01-22-birthday-of-ryan-dahl"
+      ]
+    },
+    {
       "id": "05-28-birthday-of-taylor-otwell",
       "month": 5,
       "day": 28,
@@ -5407,6 +5464,38 @@
       "date_precision": "month"
     },
     {
+      "id": "06-01-ballmer-calls-linux-a-cancer",
+      "month": 6,
+      "day": 1,
+      "title": "Microsoft's Ballmer calls Linux \"a cancer\"",
+      "summary": "In an interview with the Chicago Sun-Times, Microsoft CEO Steve Ballmer said \"Linux is a cancer that attaches itself in an intellectual property sense to everything it touches.\" He was criticising the GPL's requirement that software built on GPL code be released under the same licence. The remark became one of the best-known attacks on open source, and Microsoft's attitude has changed a great deal since.",
+      "event_date": "2001-06-01",
+      "year": 2001,
+      "url": "https://www.theregister.com/2001/06/02/ballmer_linux_is_a_cancer/",
+      "category": "milestone",
+      "tags": [
+        "linux",
+        "gpl",
+        "microsoft"
+      ],
+      "people": [
+        "Steve Ballmer"
+      ],
+      "date_verified": true,
+      "date_note": "Interview published by the Chicago Sun-Times on 1 June 2001 (reported the same day by Linux Today and Linux.com, and on 2 June by The Register). The original article is no longer online, so the quote is as reproduced in those reports",
+      "related": [
+        "06-04-microsoft-acquires-github",
+        "02-25-gnu-general-public-license"
+      ],
+      "links": [
+        {
+          "url": "https://www.linuxtoday.com/infrastructure/microsoft-ceo-takes-launch-break-with-the-sun-times-and-calls-linux-a-cancer/",
+          "title": "Linux Today: Microsoft CEO takes launch break with the Sun-Times (and calls Linux a 'cancer')",
+          "kind": "article"
+        }
+      ]
+    },
+    {
       "month": 6,
       "day": 2,
       "title": "Swift created",
@@ -5418,7 +5507,10 @@
       "tags": [],
       "people": [],
       "source": "Wikidata",
-      "id": "06-02-swift-created"
+      "id": "06-02-swift-created",
+      "related": [
+        "12-03-swift-open-sourced"
+      ]
     },
     {
       "id": "06-03-birthday-of-lawrence-lessig",
@@ -5857,7 +5949,10 @@
       "category": "release",
       "tags": [],
       "people": [],
-      "date_verified": true
+      "date_verified": true,
+      "related": [
+        "02-14-julia-launch-why-we-created-julia"
+      ]
     },
     {
       "id": "06-19-x-window-system-announced",
@@ -9425,6 +9520,26 @@
       "date_precision": "month"
     },
     {
+      "id": "10-01-typescript-first-public-preview",
+      "month": 10,
+      "day": 1,
+      "title": "TypeScript first public preview",
+      "summary": "Microsoft released the first public preview of TypeScript, a typed superset of JavaScript that compiles to plain JavaScript.",
+      "event_date": "2012-10-01",
+      "year": 2012,
+      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-0-8-1/",
+      "category": "release",
+      "tags": [
+        "programming-language",
+        "typescript"
+      ],
+      "people": [],
+      "date_precision": "month",
+      "related": [
+        "12-02-birthday-of-anders-hejlsberg"
+      ]
+    },
+    {
       "month": 10,
       "day": 2,
       "title": "Mattermost created",
@@ -10865,6 +10980,38 @@
       "id": "11-10-open-invention-network-founded"
     },
     {
+      "id": "11-10-go-open-sourced",
+      "month": 11,
+      "day": 10,
+      "title": "Google open sources the Go language",
+      "summary": "Google announced Go, an experimental new programming language, and released it as an open source project. It was designed by Robert Griesemer, Rob Pike and Ken Thompson to be fast to compile and simple to write.",
+      "event_date": "2009-11-10",
+      "year": 2009,
+      "url": "https://opensource.googleblog.com/2009/11/hey-ho-lets-go.html",
+      "category": "release",
+      "tags": [
+        "programming-language",
+        "go"
+      ],
+      "people": [
+        "Robert Griesemer",
+        "Rob Pike",
+        "Ken Thompson"
+      ],
+      "date_verified": true,
+      "date_note": "Google Open Source Blog post of 10 November 2009; the Go FAQ also says \"Go became a public open source project on November 10, 2009\"",
+      "related": [
+        "02-04-birthday-of-ken-thompson"
+      ],
+      "links": [
+        {
+          "url": "https://go.dev/doc/faq#history",
+          "title": "Go FAQ: history",
+          "kind": "article"
+        }
+      ]
+    },
+    {
       "month": 11,
       "day": 11,
       "title": "curl created",
@@ -11675,6 +11822,27 @@
       ]
     },
     {
+      "id": "12-03-swift-open-sourced",
+      "month": 12,
+      "day": 3,
+      "title": "Apple makes Swift open source",
+      "summary": "Apple launched the open source Swift community: the swift.org site, the compiler and libraries on GitHub, a new Swift Package Manager, and a Linux version of the toolchain.",
+      "event_date": "2015-12-03",
+      "year": 2015,
+      "url": "https://developer.apple.com/swift/blog/?id=34",
+      "category": "milestone",
+      "tags": [
+        "programming-language",
+        "swift"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "Apple's \"Swift is Open Source\" post was archived at 00:06 UTC on 4 December 2015, which is the evening of 3 December in US time; the first public commits to the Swift repository also carry 3 December",
+      "related": [
+        "06-02-swift-created"
+      ]
+    },
+    {
       "id": "12-04-birthday-of-eric-s-raymond",
       "month": 12,
       "day": 4,
@@ -11690,6 +11858,31 @@
       ],
       "people": [
         "Eric S. Raymond"
+      ]
+    },
+    {
+      "id": "12-04-netscape-announces-javascript",
+      "month": 12,
+      "day": 4,
+      "title": "Netscape and Sun announce JavaScript",
+      "summary": "Netscape Communications announced JavaScript, an open, cross-platform object scripting language for the web, as a companion to Sun's Java. Brendan Eich had written the first prototype earlier that year.",
+      "event_date": "1995-12-04",
+      "year": 1995,
+      "url": "https://web.archive.org/web/1998/http://www.netscape.com/newsref/pr/newsrelease67.html",
+      "category": "milestone",
+      "tags": [
+        "programming-language",
+        "javascript",
+        "open-web"
+      ],
+      "people": [
+        "Brendan Eich"
+      ],
+      "date_verified": true,
+      "date_note": "Netscape press release dated 4 December 1995 (Mountain View, Calif.), read in an Internet Archive copy",
+      "related": [
+        "05-01-javascript",
+        "07-04-birthday-of-brendan-eich"
       ]
     },
     {
@@ -11805,6 +11998,28 @@
       "date_verified": true,
       "date_note": "Wikipedia Jellyfin History: project began December 8, 2018",
       "id": "12-08-jellyfin-project-begins-as-a-fork-of-emby"
+    },
+    {
+      "id": "12-08-erlang-otp-open-sourced",
+      "month": 12,
+      "day": 8,
+      "title": "Ericsson releases Erlang/OTP as open source",
+      "summary": "Ericsson released Erlang/OTP, the language and platform it had built for telecom switches, as open source.",
+      "event_date": "1998-12-08",
+      "year": 1998,
+      "url": "https://www.erlang.org/news/",
+      "category": "milestone",
+      "tags": [
+        "programming-language",
+        "erlang"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "Worked out from the erlang.org news item \"December 8th 2015 marks the seventeenth year since Erlang/OTP was released as open source\"",
+      "related": [
+        "12-27-birthday-of-joe-armstrong",
+        "04-20-in-memory-of-joe-armstrong"
+      ]
     },
     {
       "month": 12,
