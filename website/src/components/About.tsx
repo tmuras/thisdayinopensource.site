@@ -36,7 +36,9 @@ export default function About() {
         <li>
           <a href="https://anniv.co" target="_blank" rel="noopener noreferrer">Open Anniversary</a> by Nick Vidal,{' '}
           <a href="licenses/open-anniversary-MIT.txt" target="_blank" rel="noopener noreferrer">MIT licence</a>:
-          open movement timelines. Entries that only give a month or year are listed under the month.
+          open movement timelines. Many of its summaries repeat passages of Wikipedia articles, so that text is also available under{' '}
+          <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA</a>.
+          Entries that only give a month or year are listed under the month.
         </li>
         <li>
           <a href="https://www.wikidata.org" target="_blank" rel="noopener noreferrer">Wikidata</a> (CC0) and{' '}

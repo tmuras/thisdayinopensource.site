@@ -11,7 +11,7 @@ Contributions are welcome as pull requests. Events live in [`data/events.json`](
 ## Licence
 
 - Code: [MIT](LICENSE).
-- Event data: [CC0 1.0](data/LICENSE), with [exceptions for imported material](data/README.md).
+- Event data: [CC0 1.0](data/LICENSE), with [exceptions for imported material](data/README.md). Many imported summaries repeat Wikipedia text and are also CC BY-SA.
 - The LibreQuake screenshot: [BSD 3-Clause](website/public/images/librequake-license.txt).
 
 By contributing, you agree to license your code under MIT and your event data under CC0.
