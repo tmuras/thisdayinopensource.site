@@ -41,6 +41,7 @@
           "properties": {
             "src": { "type": "string", "description": "Path under website/public/" },
             "alt": { "type": "string" },
+            "caption": { "type": "string", "description": "Shown under the picture, without a final full stop. Use it when the picture needs explaining, such as a later version than the event's" },
             "credit": { "type": "string", "description": "Author and licence, shown under the picture" },
             "source_url": { "type": "string", "format": "uri" },
             "license_url": { "type": "string", "description": "Licence text: a URL or a path under website/public/" }

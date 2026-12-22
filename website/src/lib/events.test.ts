@@ -35,6 +35,17 @@ describe('data', () => {
   })
 })
 
+describe('images', () => {
+  it('exist under public/ and have alt text, a credit and a licence', () => {
+    const files = new Set(Object.keys(import.meta.glob('../../public/images/**/*')).map((f) => f.replace('../../public/', '')))
+    for (const { id, image } of ALL_EVENTS) {
+      if (!image) continue
+      expect(files.has(image.src), `${id}: ${image.src}`).toBe(true)
+      for (const field of [image.alt, image.credit, image.source_url, image.license_url]) expect(field, id).toBeTruthy()
+    }
+  })
+})
+
 describe('index', () => {
   it('keeps month-only events off the day and in the month list', () => {
     const idx = buildIndex([ev({ id: 'a' }), ev({ id: 'b', day: 1, date_precision: 'month' })])

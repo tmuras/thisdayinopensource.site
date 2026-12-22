@@ -49,6 +49,12 @@ export default function About() {
           <a href="https://www.i-programmer.info/news/82-heritage.html" target="_blank" rel="noopener noreferrer">I Programmer</a>:
           heritage news that led to several entries, with dates confirmed against Microsoft, the Computer History Museum and other primary sources.
         </li>
+        <li>
+          Pictures: mostly from{' '}
+          <a href="https://commons.wikimedia.org" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, resized. Each one keeps its own
+          licence, named under the picture. Logos may be trademarks of their owners and are shown only to illustrate the event;
+          they don’t imply endorsement.
+        </li>
         <li>Project sites, press releases and court records, linked from each entry.</li>
         <li>
           <a href="https://www.acm.org/education/otd-in-computing-history" target="_blank" rel="noopener noreferrer">ACM, On This Day in Computing History</a>:

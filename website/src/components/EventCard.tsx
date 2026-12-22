@@ -37,6 +37,7 @@ export default function EventCard({ event, refYear, showDate = false }: Props) {
           <figure className="card-image">
             <img src={assetHref(event.image.src)} alt={event.image.alt} loading="lazy" />
             <figcaption>
+              {event.image.caption && <span className="caption">{event.image.caption}. </span>}
               <a href={event.image.source_url} target="_blank" rel="noopener noreferrer">Image</a>: {event.image.credit}.{' '}
               <a href={assetHref(event.image.license_url)} target="_blank" rel="noopener noreferrer">Licence</a>
             </figcaption>

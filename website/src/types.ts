@@ -35,6 +35,8 @@ export interface CalendarEvent {
 export interface EventImage {
   /** Path under public/ */
   src: string
+  /** Shown under the picture, without a final full stop */
+  caption?: string
   alt: string
   /** Author and licence, shown under the picture */
   credit: string
