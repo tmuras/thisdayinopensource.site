@@ -50,7 +50,9 @@ export interface ExtraLink {
 }
 
 export interface Route {
-  page: 'day' | 'about'
+  page: 'day' | 'about' | 'search'
   month: number
   day: number
+  /** Search text, for the search page */
+  query?: string
 }

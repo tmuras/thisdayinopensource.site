@@ -128,6 +128,8 @@ button.link { background: none; border: 0; padding: 0; min-height: 0; color: var
 .badge { background: var(--ink); color: var(--bg); }
 .card h3 { font-size: 1.15rem; margin-bottom: 4px; }
 .card p { margin: 0; color: var(--ink); }
+.search-input { width: 100%; font-size: 1.1rem; padding: 10px 14px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: var(--ink); margin: 8px 0 4px; }
+.search-day { margin: 4px 0 0 4px; font-size: 0.88rem; }
 .card-image { margin: 12px 0 0; }
 .card-image img { display: block; width: 100%; height: auto; border-radius: var(--radius); }
 .card-image figcaption { font-size: 0.8rem; color: var(--muted); margin-top: 4px; }

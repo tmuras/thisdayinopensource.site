@@ -1,5 +1,5 @@
 interface Props {
-  active: 'day' | 'about'
+  active: 'day' | 'about' | 'search'
 }
 
 export default function Header({ active }: Props) {
@@ -16,6 +16,7 @@ export default function Header({ active }: Props) {
       </a>
       <nav aria-label="Main">
         <a href="#/" aria-current={active === 'day' ? 'page' : undefined}>Calendar</a>
+        <a href="#/search" aria-current={active === 'search' ? 'page' : undefined}>Search</a>
         <a href="#/about" aria-current={active === 'about' ? 'page' : undefined}>About</a>
       </nav>
     </header>

@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react'
 import About from './components/About'
 import DayView from './components/DayView'
 import Header from './components/Header'
+import SearchView from './components/SearchView'
 import { MONTH_NAMES, shiftDay } from './lib/dates'
 import { dayHref, parseHash } from './lib/route'
 import type { Category, Route } from './types'
@@ -20,6 +21,8 @@ export default function App() {
     document.title =
       route.page === 'about'
         ? 'About · Open Source Calendarium'
+        : route.page === 'search'
+        ? 'Search · Open Source Calendarium'
         : `${route.day} ${MONTH_NAMES[route.month - 1]} · Open Source Calendarium`
     window.scrollTo({ top: 0 })
   }, [route])
@@ -59,6 +62,8 @@ export default function App() {
       <main id="main" tabIndex={-1}>
         {route.page === 'about' ? (
           <About />
+        ) : route.page === 'search' ? (
+          <SearchView initialQuery={route.query ?? ''} />
         ) : (
           <DayView month={route.month} day={route.day} hidden={hidden} onToggle={toggle} onClear={() => setHidden(new Set())} onGo={go} />
         )}

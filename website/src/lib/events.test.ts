@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { ALL_EVENTS, anniversaryYears, buildIndex, eventsOn, monthOnlyEvents, nearbyEvents, yearsAgoLabel } from './events'
 import { dayDistance, isValidDay, shiftDay } from './dates'
 import { parseHash } from './route'
+import { buildSearchIndex, searchEvents } from './search'
 import type { CalendarEvent } from '../types'
 
 const ev = (over: Partial<CalendarEvent>): CalendarEvent => ({
@@ -77,5 +78,39 @@ describe('route', () => {
     expect(parseHash('#/about', now).page).toBe('about')
     expect(parseHash('', now)).toEqual({ page: 'day', month: 10, day: 16 })
     expect(parseHash('#/13-40', now)).toEqual({ page: 'day', month: 10, day: 16 })
+  })
+})
+
+describe('search', () => {
+  const idx = buildSearchIndex([
+    ev({ id: 'body', title: 'Something else', summary: 'The Linux kernel gets a mention here.' }),
+    ev({ id: 'title', title: 'Linux is born', summary: 'A hobby project.' }),
+    ev({ id: 'tag', title: 'Other', summary: 'Other.', tags: ['linux'] }),
+    ev({ id: 'person', title: 'Café opens', summary: 'x', people: ['Grace Hopper'] }),
+  ])
+  const ids = (q: string) => searchEvents(q, idx).map((e) => e.id)
+
+  it('ranks a title hit above a tag hit above a summary hit', () => {
+    expect(ids('linux')).toEqual(['title', 'tag', 'body'])
+  })
+  it('matches prefixes, typos and accents', () => {
+    expect(ids('linu')).toContain('title')
+    expect(ids('kernal')).toContain('body')
+    expect(ids('cafe')).toEqual(['person'])
+  })
+  it('searches people, requires every word, and returns nothing for an empty query', () => {
+    expect(ids('hopper')).toEqual(['person'])
+    expect(ids('linux hobby')).toEqual(['title'])
+    expect(ids('  ')).toEqual([])
+  })
+  it('finds real events', () => {
+    expect(searchEvents('quake').map((e) => e.id)).toContain('12-21-quake-source-code-released')
+  })
+})
+
+describe('search route', () => {
+  it('parses the query', () => {
+    expect(parseHash('#/search/free%20software')).toMatchObject({ page: 'search', query: 'free software' })
+    expect(parseHash('#/search')).toMatchObject({ page: 'search', query: '' })
   })
 })
