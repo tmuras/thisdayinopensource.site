@@ -1262,6 +1262,39 @@
       "date_verified": true
     },
     {
+      "id": "01-29-tanenbaum-linux-is-obsolete",
+      "month": 1,
+      "day": 29,
+      "title": "Tanenbaum posts \"LINUX is obsolete\"",
+      "summary": "Andrew Tanenbaum, the author of Minix, posted \"LINUX is obsolete\" to comp.os.minix, arguing that Linux's monolithic kernel was a step backwards from microkernels. Linus Torvalds opened his reply with \"Well, with a subject like this, I'm afraid I'll have to reply.\" The long thread became one of the best-known arguments in operating system history.",
+      "event_date": "1992-01-29",
+      "year": 1992,
+      "url": "https://groups.google.com/g/comp.os.minix/c/wlhw16QWltI",
+      "category": "milestone",
+      "tags": [
+        "linux",
+        "minix"
+      ],
+      "people": [
+        "Andrew S. Tanenbaum",
+        "Linus Torvalds"
+      ],
+      "date_verified": true,
+      "date_note": "Tanenbaum's post carries the header date 29 Jan 92 12:12:50 GMT; one source puts Torvalds's reply on the following day",
+      "related": [
+        "01-15-minix",
+        "03-16-birthday-of-andrew-s-tanenbaum",
+        "08-25-linux-project-anniversary"
+      ],
+      "links": [
+        {
+          "url": "https://www.linfo.org/obsolete.html",
+          "title": "The original posts of the Tanenbaum–Torvalds debate",
+          "kind": "article"
+        }
+      ]
+    },
+    {
       "id": "01-30-birthday-of-brian-kernighan",
       "month": 1,
       "day": 30,
@@ -1812,6 +1845,24 @@
       "id": "02-16-jacobsen-v-katzer-settled"
     },
     {
+      "id": "02-16-fosdem-first-edition-under-its-name",
+      "month": 2,
+      "day": 16,
+      "title": "FOSDEM takes its name",
+      "summary": "The Brussels developers' meeting began as OSDEM, the Open Source Developers' European Meeting, in 2001. It was renamed FOSDEM, adding \"Free\" at Richard Stallman's request, for the edition held in 2002, which had free entrance.",
+      "event_date": "2002-02-16",
+      "year": 2002,
+      "url": "https://archive.fosdem.org/2002/about/1057.html",
+      "category": "conference",
+      "tags": [
+        "conference",
+        "fosdem"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "First day of the 2002 edition (16 and 17 February), announced on the OSDEM site as the next edition after the 2001 meeting. The date of the first OSDEM in 2001 was not found"
+    },
+    {
       "id": "02-17-apache-subversion-top-level-status",
       "month": 2,
       "day": 17,
@@ -2120,6 +2171,24 @@
       "source": "Wikidata (CC0)",
       "date_note": "Date from Wikidata initial release (beta); not independently checked.",
       "id": "02-26-atom-text-editor-first-released"
+    },
+    {
+      "id": "02-26-drupalcon-first-antwerp",
+      "month": 2,
+      "day": 26,
+      "title": "First DrupalCon",
+      "summary": "The first Drupal conference was held in Antwerp, with a developer sprint on the two days before. Some pages on drupal.org place the conference in Brussels, next to FOSDEM.",
+      "event_date": "2005-02-26",
+      "year": 2005,
+      "url": "https://www.drupal.org/association/drupalcon/locations",
+      "category": "conference",
+      "tags": [
+        "conference",
+        "drupal"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "Date of the conference; the sprint ran 24 to 25 February 2005. The location is given as Antwerp on one drupal.org page and Brussels on another"
     },
     {
       "id": "02-27-opendataplane-v1-0-0-launched",
@@ -2888,6 +2957,27 @@
       ]
     },
     {
+      "id": "03-16-guadec-first-conference",
+      "month": 3,
+      "day": 16,
+      "title": "First GUADEC, the GNOME developers' conference",
+      "summary": "The first GNOME Users and Developers European Conference was held in Paris. It has been held every year since.",
+      "event_date": "2000-03-16",
+      "year": 2000,
+      "url": "https://en.wikipedia.org/wiki/GUADEC",
+      "category": "conference",
+      "tags": [
+        "conference",
+        "gnome"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "First day of the conference, which ran 16 to 18 March 2000",
+      "related": [
+        "07-24-guadec-2025-week-begins"
+      ]
+    },
+    {
       "id": "03-17-common-open-software-environment-formed",
       "month": 3,
       "day": 17,
@@ -3213,6 +3303,28 @@
       "date_verified": true
     },
     {
+      "id": "03-26-pycon-first",
+      "month": 3,
+      "day": 26,
+      "title": "First PyCon",
+      "summary": "Python's first do-it-yourself conference was held in Washington, DC, organised by Python users unhappy with the entrance fees of professional conferences. It introduced the development sprint and about 240 people registered.",
+      "event_date": "2003-03-26",
+      "year": 2003,
+      "url": "https://wiki.python.org/moin/PyConDC2003",
+      "category": "conference",
+      "tags": [
+        "conference",
+        "python"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "First day of the conference, which ran 26 to 28 March 2003",
+      "related": [
+        "02-20-python-first-released",
+        "03-06-python-software-foundation-formed"
+      ]
+    },
+    {
       "month": 3,
       "day": 27,
       "title": "Apache ActiveMQ created",
@@ -3351,6 +3463,24 @@
       "people": [
         "Jean-Baptiste Kempf"
       ]
+    },
+    {
+      "id": "03-30-linux-kernel-summit-first",
+      "month": 3,
+      "day": 30,
+      "title": "First Linux Kernel Summit",
+      "summary": "Linux kernel developers met in San Jose for the first Kernel Summit. Later summits were held in Ottawa, next to the Ottawa Linux Symposium.",
+      "event_date": "2001-03-30",
+      "year": 2001,
+      "url": "https://www.usenix.org/legacy/event/byname/linuxkernel.html",
+      "category": "conference",
+      "tags": [
+        "conference",
+        "linux"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "First day of the summit, which ran 30 to 31 March 2001"
     },
     {
       "id": "03-31-netscape-releases-mozilla-source",
@@ -3678,7 +3808,7 @@
       "month": 4,
       "day": 7,
       "title": "Git",
-      "summary": "Git, distributed version control system, was created by Linus Torvalds in 2005 for development of the Linux kernel. Since 2005, Junio Hamano has been the core maintainer.",
+      "summary": "Git, distributed version control system, was created by Linus Torvalds in 2005 for development of the Linux kernel. Since 2005, Junio Hamano has been the core maintainer. The first commit message was \"Initial revision of 'git', the information manager from hell.\"",
       "event_date": "2005-04-07",
       "year": 2005,
       "url": "https://anniv.co/linux.html",
@@ -5810,6 +5940,29 @@
       "id": "06-14-sun-releases-opensolaris-under-the-cddl"
     },
     {
+      "id": "06-14-torvalds-on-nvidia",
+      "month": 6,
+      "day": 14,
+      "title": "Torvalds tells Nvidia what he thinks of it",
+      "summary": "Asked at a talk at Aalto University in Finland about Nvidia's support for Linux, Linus Torvalds called it \"the single worst company we've ever dealt with\", and then swore at the company on camera. The clip spread widely.",
+      "event_date": "2012-06-14",
+      "year": 2012,
+      "url": "https://techpowerup.com/167855/nvidia-is-the-single-worst-company-weve-ever-dealt-with-linus-torvalds",
+      "category": "milestone",
+      "tags": [
+        "linux",
+        "drivers"
+      ],
+      "people": [
+        "Linus Torvalds"
+      ],
+      "date_verified": true,
+      "date_note": "Date of the talk as given by most reports; a few give a day or two later",
+      "related": [
+        "12-28-birthday-of-linus-torvalds"
+      ]
+    },
+    {
       "id": "06-15-birthday-of-ettore-perazzoli",
       "month": 6,
       "day": 15,
@@ -6231,6 +6384,24 @@
       "id": "06-26-damn-small-linux-created"
     },
     {
+      "id": "06-26-europython-first",
+      "month": 6,
+      "day": 26,
+      "title": "First EuroPython",
+      "summary": "The first major European Python and Zope conference was held in Charleroi, Belgium.",
+      "event_date": "2002-06-26",
+      "year": 2002,
+      "url": "https://www.linux.com/news/europython-2002-june-26-28-belgium/",
+      "category": "conference",
+      "tags": [
+        "conference",
+        "python"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "First day of the conference, which ran 26 to 28 June 2002"
+    },
+    {
       "month": 6,
       "day": 27,
       "title": ".NET Core 1.0 released",
@@ -6608,6 +6779,24 @@
       "source": "Open Anniversary (anniv.co)"
     },
     {
+      "id": "07-05-debconf0-first-debian-conference",
+      "month": 7,
+      "day": 5,
+      "title": "DebConf0, the first Debian conference",
+      "summary": "Debian developers met in Bordeaux, France, alongside the Libre Software Meeting. It was numbered zero, and about 30 people came.",
+      "event_date": "2000-07-05",
+      "year": 2000,
+      "url": "https://wiki.debian.org/DebConf0",
+      "category": "conference",
+      "tags": [
+        "conference",
+        "debian"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "First day of the conference, which ran 5 to 9 July 2000"
+    },
+    {
       "month": 7,
       "day": 6,
       "title": "European Parliament rejects the software patents directive",
@@ -6725,6 +6914,24 @@
       "date_verified": true,
       "date_note": "Android version history",
       "id": "07-09-android-4-1-jelly-bean-released-to-aosp"
+    },
+    {
+      "id": "07-09-calu-first-australian-linux-conference",
+      "month": 7,
+      "day": 9,
+      "title": "CALU, the Conference of Australian Linux Users",
+      "summary": "The first Australian Linux conference ran in Melbourne for three days. It was renamed linux.conf.au when it returned in 2001 and has been held every year since.",
+      "event_date": "1999-07-09",
+      "year": 1999,
+      "url": "https://en.wikipedia.org/wiki/Linux.conf.au",
+      "category": "conference",
+      "tags": [
+        "conference",
+        "linux"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "First day of the conference, which ran 9 to 11 July 1999"
     },
     {
       "id": "07-10-apache-ant-1-5-released",
@@ -7618,6 +7825,24 @@
       "id": "08-04-red-hat-sues-sco-group"
     },
     {
+      "id": "08-04-wikimania-first",
+      "month": 8,
+      "day": 4,
+      "title": "First Wikimania",
+      "summary": "The first international Wikimedia conference was held in Frankfurt.",
+      "event_date": "2005-08-04",
+      "year": 2005,
+      "url": "https://meta.wikimedia.org/wiki/Wikimania/2005",
+      "category": "conference",
+      "tags": [
+        "conference",
+        "wikipedia"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "First day of the conference, which ran 4 to 8 August 2005; one registration page says 5 to 8 August"
+    },
+    {
       "id": "08-05-birthday-of-sam-hocevar",
       "month": 8,
       "day": 5,
@@ -8300,6 +8525,24 @@
       ]
     },
     {
+      "id": "08-28-kde-one-first-developer-meeting",
+      "month": 8,
+      "day": 28,
+      "title": "KDE One, the first KDE developer meeting",
+      "summary": "About 15 KDE developers met in Arnsberg, Germany, from 28 August to 1 September 1997, in the first KDE contributors conference. It was organised by Matthias Ettrich and sponsored by several companies.",
+      "event_date": "1997-08-28",
+      "year": 1997,
+      "url": "https://community.kde.org/KDE_Project_History/KDE_One_(Developer_Meeting)",
+      "category": "conference",
+      "tags": [
+        "conference",
+        "kde"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "First day of the meeting, which ran 28 August to 1 September 1997"
+    },
+    {
       "id": "08-29-linuxcon-north-america-2012-opens",
       "month": 8,
       "day": 29,
@@ -8757,6 +9000,24 @@
       "source": "Open Anniversary (anniv.co)"
     },
     {
+      "id": "09-12-foss4g-first-lausanne",
+      "month": 9,
+      "day": 12,
+      "title": "First FOSS4G conference",
+      "summary": "The first Free and Open Source Software for Geospatial conference was held at EPFL in Lausanne, Switzerland.",
+      "event_date": "2006-09-12",
+      "year": 2006,
+      "url": "https://wiki.osgeo.org/wiki/OSGeo_at_FOSS4G2006",
+      "category": "conference",
+      "tags": [
+        "conference",
+        "geospatial"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "First day of the conference as announced; the conference site lists 11 to 15 September, which includes a pre-conference day"
+    },
+    {
       "id": "09-13-government-in-the-sunshine-act",
       "month": 9,
       "day": 13,
@@ -8952,6 +9213,54 @@
       ]
     },
     {
+      "id": "09-16-torvalds-apology-and-code-of-conduct",
+      "month": 9,
+      "day": 16,
+      "title": "Torvalds apologises and steps back from the kernel",
+      "summary": "In his weekly kernel release email, Linus Torvalds apologised for his past behaviour, writing \"I need to take a break to get help on how to behave differently and fix some issues in my tooling and workflow.\" Greg Kroah-Hartman looked after the kernel during the break. The same day the old Code of Conflict was replaced by a code of conduct.",
+      "event_date": "2018-09-16",
+      "year": 2018,
+      "url": "https://lkml.rescloud.iu.edu/1809.2/00151.html",
+      "category": "milestone",
+      "tags": [
+        "linux",
+        "community"
+      ],
+      "people": [
+        "Linus Torvalds",
+        "Greg Kroah-Hartman"
+      ],
+      "date_verified": true,
+      "date_note": "Date of the mailing list message, 16 Sep 2018 12:22 -0700",
+      "related": [
+        "12-28-birthday-of-linus-torvalds"
+      ]
+    },
+    {
+      "id": "09-16-stallman-resigns-from-fsf",
+      "month": 9,
+      "day": 16,
+      "title": "Richard Stallman resigns from the Free Software Foundation",
+      "summary": "Richard Stallman resigned as president and as a board member of the Free Software Foundation, which he had founded in 1985. The resignation was controversial in the free software community.",
+      "event_date": "2019-09-16",
+      "year": 2019,
+      "url": "https://www.fsf.org/news/richard-m-stallman-resigns",
+      "category": "milestone",
+      "tags": [
+        "fsf",
+        "gnu"
+      ],
+      "people": [
+        "Richard Stallman"
+      ],
+      "date_verified": true,
+      "date_note": "Date of the FSF announcement",
+      "related": [
+        "10-04-free-software-foundation",
+        "03-16-birthday-of-richard-stallman"
+      ]
+    },
+    {
       "id": "09-17-linux-kernel-0-01-public-release",
       "month": 9,
       "day": 17,
@@ -8964,6 +9273,24 @@
       "tags": [],
       "people": [],
       "date_verified": true
+    },
+    {
+      "id": "09-17-linux-plumbers-conference-first",
+      "month": 9,
+      "day": 17,
+      "title": "First Linux Plumbers Conference",
+      "summary": "The first Linux Plumbers Conference opened in Portland, Oregon, for the developers of the layers beneath applications: the kernel interfaces, libraries and system tools.",
+      "event_date": "2008-09-17",
+      "year": 2008,
+      "url": "https://www.linux-magazine.com/Online/News/Linux-Plumbers-Conference-Officially-Begins?category=13443",
+      "category": "conference",
+      "tags": [
+        "conference",
+        "linux"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "Opening day as reported by Linux Magazine"
     },
     {
       "id": "09-18-birthday-of-mark-shuttleworth",
@@ -9829,6 +10156,27 @@
       ]
     },
     {
+      "id": "10-12-rubyconf-first",
+      "month": 10,
+      "day": 12,
+      "title": "First RubyConf",
+      "summary": "The first annual Ruby conference was held in Tampa, Florida.",
+      "event_date": "2001-10-12",
+      "year": 2001,
+      "url": "https://rubycentral.org/2001/",
+      "category": "conference",
+      "tags": [
+        "conference",
+        "ruby"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "First day of the conference, which ran 12 to 13 October 2001",
+      "related": [
+        "12-21-ruby-0-95-released"
+      ]
+    },
+    {
       "month": 10,
       "day": 13,
       "title": "Backbone.js first released",
@@ -10343,6 +10691,24 @@
       "id": "10-23-koffice-created"
     },
     {
+      "id": "10-23-all-things-open-first",
+      "month": 10,
+      "day": 23,
+      "title": "First All Things Open",
+      "summary": "The first All Things Open open source conference was held in Raleigh, North Carolina. Organisers had hoped for 300 attendees.",
+      "event_date": "2013-10-23",
+      "year": 2013,
+      "url": "https://opensource.com/business/13/10/all-things-open-conference-preview",
+      "category": "conference",
+      "tags": [
+        "conference",
+        "open-source"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "First day of the conference, which ran 23 to 24 October 2013"
+    },
+    {
       "id": "10-24-firefox-2-0-released",
       "month": 10,
       "day": 24,
@@ -10730,6 +11096,23 @@
       ]
     },
     {
+      "id": "11-02-scale-first-southern-california-linux-expo",
+      "month": 11,
+      "day": 2,
+      "title": "First Southern California Linux Expo",
+      "summary": "Three local Linux user groups organised the first SCALE at the University of Southern California. About 600 people came, and it has grown into a yearly event.",
+      "event_date": "2002-11-02",
+      "year": 2002,
+      "url": "https://www.socallinuxexpo.org/past/2002/",
+      "category": "conference",
+      "tags": [
+        "conference",
+        "linux"
+      ],
+      "people": [],
+      "date_verified": true
+    },
+    {
       "id": "11-03-birthday-of-jamie-zawinski",
       "month": 11,
       "day": 3,
@@ -10959,6 +11342,25 @@
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)"
+    },
+    {
+      "id": "11-09-kubecon-first",
+      "month": 11,
+      "day": 9,
+      "title": "First KubeCon",
+      "summary": "The first conference for the Kubernetes community was held in San Francisco. The Cloud Native Computing Foundation later took over KubeCon.",
+      "event_date": "2015-11-09",
+      "year": 2015,
+      "url": "https://ti.to/kubecon/kubecon-2015",
+      "category": "conference",
+      "tags": [
+        "conference",
+        "kubernetes",
+        "cloud-native"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "First day of the conference, which ran 9 to 11 November 2015"
     },
     {
       "month": 11,
@@ -11314,6 +11716,24 @@
           "kind": "article"
         }
       ]
+    },
+    {
+      "id": "11-20-gnome-asia-summit-2009-fossasia",
+      "month": 11,
+      "day": 20,
+      "title": "GNOME.Asia Summit 2009, the first FOSSASIA event",
+      "summary": "The first event run by the FOSSASIA team was the GNOME.Asia Summit in Ho Chi Minh City, Vietnam. The annual FOSSASIA Summit grew out of it.",
+      "event_date": "2009-11-20",
+      "year": 2009,
+      "url": "https://2009.fossasia.org/summit/",
+      "category": "conference",
+      "tags": [
+        "conference",
+        "asia"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "First day of the summit, which ran 20 to 22 November 2009"
     },
     {
       "month": 11,
@@ -11766,6 +12186,24 @@
       "related": [
         "05-19-birthday-of-theo-de-raadt"
       ]
+    },
+    {
+      "id": "12-01-chaos-communication-congress-first",
+      "month": 12,
+      "day": 1,
+      "title": "First Chaos Communication Congress",
+      "summary": "The Chaos Computer Club held the first Chaos Communication Congress in Hamburg. It has taken place at the end of the year ever since, and grew into one of the largest hacker conferences.",
+      "event_date": "1984-12-01",
+      "year": 1984,
+      "url": "https://events.ccc.de/congress/",
+      "category": "conference",
+      "tags": [
+        "conference",
+        "hacker"
+      ],
+      "people": [],
+      "date_precision": "month",
+      "date_note": "Only the year and the end-of-year timing are confirmed; the exact days of the first congress were not found"
     },
     {
       "id": "12-02-birthday-of-anders-hejlsberg",
