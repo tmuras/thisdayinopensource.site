@@ -553,6 +553,26 @@
       }
     },
     {
+      "id": "01-01-open-sources-book",
+      "month": 1,
+      "day": 1,
+      "title": "Open Sources: Voices from the Open Source Revolution",
+      "summary": "O'Reilly published a collection of essays by people who shaped the movement. The full text is free to read online.",
+      "event_date": "1999-01-01",
+      "year": 1999,
+      "url": "https://www.oreilly.com/openbook/opensources/book/",
+      "category": "milestone",
+      "tags": [
+        "book"
+      ],
+      "people": [],
+      "date_precision": "month",
+      "date_note": "The book page says \"1st Edition January 1999\" and gives no day",
+      "related": [
+        "02-09-bruce-perens-publishes-the-open-source-definition"
+      ]
+    },
+    {
       "id": "01-02-7-zip-initial-release",
       "month": 1,
       "day": 2,
@@ -1948,6 +1968,28 @@
       "date_precision": "month"
     },
     {
+      "id": "02-01-vlc-open-sourced",
+      "month": 2,
+      "day": 1,
+      "title": "VideoLAN and VLC become open source",
+      "summary": "The director of the École Centrale Paris allowed its students to release the whole VideoLAN project under the GNU GPL. VideoLAN counts this as the day VLC media player was released to the world.",
+      "event_date": "2001-02-01",
+      "year": 2001,
+      "url": "https://www.videolan.org/press/videolan-20.html",
+      "category": "release",
+      "tags": [
+        "vlc",
+        "video",
+        "gpl"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "VideoLAN's 20th anniversary press release",
+      "related": [
+        "03-30-birthday-of-jean-baptiste-kempf"
+      ]
+    },
+    {
       "month": 2,
       "day": 2,
       "title": "Jenkins first released",
@@ -2262,6 +2304,26 @@
       }
     },
     {
+      "id": "02-08-zig-introduced",
+      "month": 2,
+      "day": 8,
+      "title": "Andrew Kelley introduces Zig",
+      "summary": "Andrew Kelley published the first introduction to Zig, a programming language he wanted to be \"more pragmatic than C\".",
+      "event_date": "2016-02-08",
+      "year": 2016,
+      "url": "https://andrewkelley.me/post/intro-to-zig.html",
+      "category": "milestone",
+      "tags": [
+        "programming-language",
+        "zig"
+      ],
+      "people": [
+        "Andrew Kelley"
+      ],
+      "date_verified": true,
+      "date_note": "Dated 8 February 2016 on the author's blog"
+    },
+    {
       "month": 2,
       "day": 9,
       "title": "Bruce Perens publishes the Open Source Definition",
@@ -2437,6 +2499,27 @@
       }
     },
     {
+      "id": "02-14-kotlin-open-sourced",
+      "month": 2,
+      "day": 14,
+      "title": "JetBrains makes Kotlin open source",
+      "summary": "JetBrains released the source code of Kotlin, its programming language for Java and JavaScript platforms, under the Apache 2 licence.",
+      "event_date": "2012-02-14",
+      "year": 2012,
+      "url": "https://web.archive.org/web/20120301181435/http://blog.jetbrains.com/kotlin/2012/02/kotlin-goes-open-source-2/",
+      "category": "release",
+      "tags": [
+        "programming-language",
+        "kotlin"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "Archived JetBrains blog post of 14 February 2012",
+      "related": [
+        "02-15-kotlin-1-0"
+      ]
+    },
+    {
       "id": "02-15-adafruit",
       "month": 2,
       "day": 15,
@@ -2459,6 +2542,27 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Limor_Fried_TC2013.jpg",
         "license_url": "https://creativecommons.org/licenses/by/2.0"
       }
+    },
+    {
+      "id": "02-15-kotlin-1-0",
+      "month": 2,
+      "day": 15,
+      "title": "Kotlin 1.0 released",
+      "summary": "JetBrains released Kotlin 1.0, the first stable version of its programming language for the JVM and Android.",
+      "event_date": "2016-02-15",
+      "year": 2016,
+      "url": "https://blog.jetbrains.com/kotlin/2016/02/kotlin-1-0-released-pragmatic-language-for-jvm-and-android/",
+      "category": "release",
+      "tags": [
+        "programming-language",
+        "kotlin"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "JetBrains blog post of 15 February 2016",
+      "related": [
+        "02-14-kotlin-open-sourced"
+      ]
     },
     {
       "month": 2,
@@ -2685,6 +2789,28 @@
           "title": "CNCF catalog of supply chain compromises: Linux Mint",
           "kind": "article"
         }
+      ]
+    },
+    {
+      "id": "02-21-microsoft-interoperability-principles",
+      "month": 2,
+      "day": 21,
+      "title": "Microsoft promises not to sue open source developers over its protocols",
+      "summary": "Microsoft published interoperability principles for its main products. They included a promise not to sue open source developers for developing, or distributing non-commercially, software that implements its protocols. Commercial distributors still needed a patent licence.",
+      "event_date": "2008-02-21",
+      "year": 2008,
+      "url": "https://news.microsoft.com/source/2008/02/21/microsoft-makes-strategic-changes-in-technology-and-business-practices-to-expand-interoperability/",
+      "category": "milestone",
+      "tags": [
+        "microsoft",
+        "patents",
+        "interoperability"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "Microsoft press release of 21 February 2008",
+      "related": [
+        "06-01-ballmer-calls-linux-a-cancer"
       ]
     },
     {
@@ -3059,7 +3185,8 @@
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
-      "date_precision": "month",
+      "date_verified": true,
+      "date_note": "IDG's announcement gives 1–4 March 1999 in San Jose; this is the first day",
       "image": {
         "src": "images/events/linuxworldboston2006-agr-d668.webp",
         "alt": "The LinuxWorld show floor in Boston, 2006",
@@ -4148,6 +4275,29 @@
       }
     },
     {
+      "id": "03-20-redis-drops-bsd-licence",
+      "month": 3,
+      "day": 20,
+      "title": "Redis drops its open source licence",
+      "summary": "Redis announced that all future versions would use two source-available licences, RSALv2 and SSPLv1, instead of the three-clause BSD licence, starting with Redis 7.4. Contributors forked it as Valkey eight days later.",
+      "event_date": "2024-03-20",
+      "year": 2024,
+      "url": "https://redis.io/blog/redis-adopts-dual-source-available-licensing/",
+      "category": "milestone",
+      "tags": [
+        "redis",
+        "license",
+        "database"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "Redis blog post of 20 March 2024",
+      "related": [
+        "03-28-valkey-announced",
+        "05-01-redis-returns-to-open-source"
+      ]
+    },
+    {
       "id": "03-21-birthday-of-russ-nelson",
       "month": 3,
       "day": 21,
@@ -4562,6 +4712,29 @@
       }
     },
     {
+      "id": "03-28-valkey-announced",
+      "month": 3,
+      "day": 28,
+      "title": "Linux Foundation announces Valkey, a fork of Redis",
+      "summary": "After Redis changed its licence, contributors continued from Redis 7.2.4 as Valkey, under the BSD licence and hosted by the Linux Foundation. Amazon Web Services, Google Cloud and Oracle were among its backers.",
+      "event_date": "2024-03-28",
+      "year": 2024,
+      "url": "https://www.linuxfoundation.org/press/linux-foundation-launches-open-source-valkey-community",
+      "category": "founding",
+      "tags": [
+        "valkey",
+        "redis",
+        "fork",
+        "database"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "Linux Foundation press release of 28 March 2024",
+      "related": [
+        "03-20-redis-drops-bsd-licence"
+      ]
+    },
+    {
       "month": 3,
       "day": 29,
       "title": "Apache Derby created",
@@ -4613,6 +4786,29 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:XZ_logo_contributed_by_Jia_Tan.png",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
       }
+    },
+    {
+      "id": "03-29-wireguard-in-linux-5-6",
+      "month": 3,
+      "day": 29,
+      "title": "WireGuard ships in the Linux kernel",
+      "summary": "Linus Torvalds released Linux 5.6, the first kernel with the WireGuard VPN built in. Its author, Jason Donenfeld, announced WireGuard 1.0.0 the same evening.",
+      "event_date": "2020-03-29",
+      "year": 2020,
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2020-March/005206.html",
+      "category": "release",
+      "tags": [
+        "wireguard",
+        "linux",
+        "kernel",
+        "security"
+      ],
+      "people": [
+        "Jason A. Donenfeld",
+        "Linus Torvalds"
+      ],
+      "date_verified": true,
+      "date_note": "The announcement says Linux 5.6 came out \"earlier this evening\". It is stamped 30 March, 04:16 in central Europe, which was still 29 March in the Americas"
     },
     {
       "id": "03-30-birthday-of-brian-behlendorf",
@@ -4925,6 +5121,24 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:LinuxconNorthAmerica2016.jpg",
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
       }
+    },
+    {
+      "id": "04-01-haskell-1-0-report",
+      "month": 4,
+      "day": 1,
+      "title": "Haskell 1.0 report published",
+      "summary": "A committee of researchers published the first definition of Haskell, a purely functional programming language, after two and a half years of work.",
+      "event_date": "1990-04-01",
+      "year": 1990,
+      "url": "https://fldit-www.cs.tu-dortmund.de/~peter/HaskellHistory.pdf",
+      "category": "release",
+      "tags": [
+        "programming-language",
+        "haskell"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "\"A History of Haskell\", by the language's designers, gives 1 April 1990"
     },
     {
       "month": 4,
@@ -6278,6 +6492,29 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Logo_of_TC39.svg",
         "license_url": "https://commons.wikimedia.org/wiki/File:Logo_of_TC39.svg"
       }
+    },
+    {
+      "id": "05-01-redis-returns-to-open-source",
+      "month": 5,
+      "day": 1,
+      "title": "Redis becomes open source again",
+      "summary": "A year after leaving the BSD licence, Redis added the AGPLv3, a licence approved by the Open Source Initiative, as an option starting with Redis 8.",
+      "event_date": "2025-05-01",
+      "year": 2025,
+      "url": "https://redis.io/blog/agplv3/",
+      "category": "milestone",
+      "tags": [
+        "redis",
+        "license",
+        "agpl",
+        "database"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "Redis blog post of 1 May 2025",
+      "related": [
+        "03-20-redis-drops-bsd-licence"
+      ]
     },
     {
       "id": "05-02-salesforce-acquires-mulesoft",
@@ -7847,6 +8084,30 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:BusyBoxLogo.png",
         "license_url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html"
       }
+    },
+    {
+      "id": "06-11-matrix-1-0",
+      "month": 6,
+      "day": 11,
+      "title": "Matrix 1.0 and the Matrix.org Foundation",
+      "summary": "Matrix, an open protocol for decentralised messaging, left beta with its first stable specification. The Matrix.org Foundation was introduced as its neutral guardian.",
+      "event_date": "2019-06-11",
+      "year": 2019,
+      "url": "https://matrix.org/blog/2019/06/11/introducing-matrix-1-0-and-the-matrix-org-foundation/",
+      "category": "release",
+      "tags": [
+        "matrix",
+        "messaging",
+        "protocol"
+      ],
+      "people": [
+        "Matthew Hodgson"
+      ],
+      "date_verified": true,
+      "date_note": "Matrix.org blog post of 11 June 2019",
+      "related": [
+        "09-03-matrix-announced"
+      ]
     },
     {
       "id": "06-12-birthday-of-blake-ross",
@@ -10731,6 +10992,31 @@
       "source": "Open Anniversary (anniv.co)"
     },
     {
+      "id": "08-10-hashicorp-adopts-bsl",
+      "month": 8,
+      "day": 10,
+      "title": "HashiCorp drops the open source licence of Terraform",
+      "summary": "HashiCorp moved future releases of its products, including Terraform, from the Mozilla Public License to the source-available Business Source License. Terraform users responded with a fork, OpenTofu.",
+      "event_date": "2023-08-10",
+      "year": 2023,
+      "url": "https://web.archive.org/web/20230811223350/https://www.hashicorp.com/blog/hashicorp-adopts-business-source-license",
+      "category": "milestone",
+      "tags": [
+        "hashicorp",
+        "terraform",
+        "license"
+      ],
+      "people": [
+        "Armon Dadgar"
+      ],
+      "date_verified": true,
+      "date_note": "Archived HashiCorp blog post of 10 August 2023",
+      "related": [
+        "09-20-opentofu-announced",
+        "11-01-hashicorp"
+      ]
+    },
+    {
       "id": "08-11-birthday-of-dave-t-ht",
       "month": 8,
       "day": 11,
@@ -11729,6 +12015,30 @@
       }
     },
     {
+      "id": "09-03-matrix-announced",
+      "month": 9,
+      "day": 3,
+      "title": "Matrix introduces itself",
+      "summary": "Matthew Hodgson introduced Matrix, an open protocol for decentralised communication, in a \"Hello world\" blog post.",
+      "event_date": "2014-09-03",
+      "year": 2014,
+      "url": "https://matrix.org/blog/2014/09/03/hello-world/",
+      "category": "founding",
+      "tags": [
+        "matrix",
+        "messaging",
+        "protocol"
+      ],
+      "people": [
+        "Matthew Hodgson"
+      ],
+      "date_verified": true,
+      "date_note": "Matrix.org blog post of 3 September 2014",
+      "related": [
+        "06-11-matrix-1-0"
+      ]
+    },
+    {
       "month": 9,
       "day": 4,
       "title": "WordPress 4.0 'Benny' released",
@@ -12538,6 +12848,28 @@
       }
     },
     {
+      "id": "09-20-opentofu-announced",
+      "month": 9,
+      "day": 20,
+      "title": "Linux Foundation announces OpenTofu",
+      "summary": "OpenTofu, first called OpenTF, was announced as an open source alternative to Terraform after HashiCorp changed Terraform's licence.",
+      "event_date": "2023-09-20",
+      "year": 2023,
+      "url": "https://www.linuxfoundation.org/press/announcing-opentofu",
+      "category": "founding",
+      "tags": [
+        "opentofu",
+        "terraform",
+        "fork"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "Linux Foundation press release of 20 September 2023",
+      "related": [
+        "08-10-hashicorp-adopts-bsl"
+      ]
+    },
+    {
       "month": 9,
       "day": 21,
       "title": "GNOME 43 released",
@@ -13187,6 +13519,24 @@
       }
     },
     {
+      "id": "10-01-first-hacktoberfest",
+      "month": 10,
+      "day": 1,
+      "title": "The first Hacktoberfest",
+      "summary": "DigitalOcean offered a free T-shirt to anyone who made 50 commits to public GitHub repositories in October. Hacktoberfest became a yearly event, later based on pull requests.",
+      "event_date": "2014-10-01",
+      "year": 2014,
+      "url": "https://web.archive.org/web/20141005/https://www.digitalocean.com/company/blog/hacktoberfest/",
+      "category": "milestone",
+      "tags": [
+        "hacktoberfest",
+        "community"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "The archived announcement is dated 1 October 2014; a later copy of the post shows 30 September"
+    },
+    {
       "month": 10,
       "day": 2,
       "title": "Mattermost created",
@@ -13340,6 +13690,27 @@
       "source": "Open Anniversary (anniv.co)"
     },
     {
+      "id": "10-05-mastodon-announced",
+      "month": 10,
+      "day": 5,
+      "title": "Mastodon is shown to the public",
+      "summary": "Eugen Rochko presented Mastodon, his free and decentralised social network, on Hacker News as \"a new decentralized microblogging platform\".",
+      "event_date": "2016-10-05",
+      "year": 2016,
+      "url": "https://news.ycombinator.com/item?id=12646083",
+      "category": "release",
+      "tags": [
+        "mastodon",
+        "fediverse",
+        "social-network"
+      ],
+      "people": [
+        "Eugen Rochko"
+      ],
+      "date_verified": true,
+      "date_note": "Date of the Hacker News post"
+    },
+    {
       "id": "10-06-openstack-newton-released",
       "month": 10,
       "day": 6,
@@ -13480,6 +13851,27 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Official_CSS_Logo.svg",
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
       }
+    },
+    {
+      "id": "10-10-dart-introduced",
+      "month": 10,
+      "day": 10,
+      "title": "Google introduces Dart",
+      "summary": "Google presented an early preview of Dart, a programming language for web apps, and released the language and its first tools as open source.",
+      "event_date": "2011-10-10",
+      "year": 2011,
+      "url": "https://web.archive.org/web/20111012125718/http://googlecode.blogspot.com/2011/10/dart-language-for-structured-web.html",
+      "category": "release",
+      "tags": [
+        "programming-language",
+        "dart",
+        "google"
+      ],
+      "people": [
+        "Lars Bak"
+      ],
+      "date_verified": true,
+      "date_note": "Archived Google Code blog post of 10 October 2011"
     },
     {
       "id": "10-11-birthday-of-michael-stonebraker",
@@ -13920,6 +14312,27 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Red_Hat_Tower_--_15_February_2017_(cropped).jpeg",
         "license_url": "https://creativecommons.org/licenses/by/3.0"
       }
+    },
+    {
+      "id": "10-16-clojure-released",
+      "month": 10,
+      "day": 16,
+      "title": "Clojure released",
+      "summary": "Rich Hickey released Clojure, a modern dialect of Lisp that runs on the Java virtual machine.",
+      "event_date": "2007-10-16",
+      "year": 2007,
+      "url": "https://groups.google.com/g/clojure/c/ltVfqc65ESM",
+      "category": "release",
+      "tags": [
+        "programming-language",
+        "clojure",
+        "lisp"
+      ],
+      "people": [
+        "Rich Hickey"
+      ],
+      "date_verified": true,
+      "date_note": "On the evening of 16 October 2012, US time, Hickey wrote \"I released Clojure 5 years ago today\""
     },
     {
       "month": 10,
@@ -14446,6 +14859,28 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Red_Hat_Tower_--_15_February_2017_(cropped).jpeg",
         "license_url": "https://creativecommons.org/licenses/by/3.0"
       }
+    },
+    {
+      "id": "10-28-open-source-ai-definition",
+      "month": 10,
+      "day": 28,
+      "title": "Open Source AI Definition 1.0 released",
+      "summary": "The Open Source Initiative released the first version of its definition of open source AI, at the All Things Open conference in Raleigh. It is meant as a standard for judging whether an AI system can be called open source.",
+      "event_date": "2024-10-28",
+      "year": 2024,
+      "url": "https://opensource.org/blog/the-open-source-initiative-announces-the-release-of-the-industrys-first-open-source-ai-definition",
+      "category": "milestone",
+      "tags": [
+        "ai",
+        "osi",
+        "definition"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "OSI announcement of 28 October 2024",
+      "related": [
+        "02-09-bruce-perens-publishes-the-open-source-definition"
+      ]
     },
     {
       "id": "10-29-birthday-of-daniel-j-bernstein",
@@ -16368,6 +16803,25 @@
       }
     },
     {
+      "id": "12-03-lets-encrypt-public-beta",
+      "month": 12,
+      "day": 3,
+      "title": "Let's Encrypt opens to everyone",
+      "summary": "Let's Encrypt entered public beta, so anyone could get free HTTPS certificates without an invitation.",
+      "event_date": "2015-12-03",
+      "year": 2015,
+      "url": "https://letsencrypt.org/2015/12/03/entering-public-beta/",
+      "category": "release",
+      "tags": [
+        "security",
+        "https",
+        "web"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "Let's Encrypt blog post of 3 December 2015"
+    },
+    {
       "id": "12-04-birthday-of-eric-s-raymond",
       "month": 12,
       "day": 4,
@@ -16479,6 +16933,25 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Logo_of_TC39.svg",
         "license_url": "https://commons.wikimedia.org/wiki/File:Logo_of_TC39.svg"
       }
+    },
+    {
+      "id": "12-05-webassembly-w3c-recommendation",
+      "month": 12,
+      "day": 5,
+      "title": "WebAssembly becomes a web standard",
+      "summary": "The World Wide Web Consortium made the WebAssembly Core Specification an official standard, calling it the fourth language of the Web after HTML, CSS and JavaScript.",
+      "event_date": "2019-12-05",
+      "year": 2019,
+      "url": "https://www.w3.org/press-releases/2019/wasm/",
+      "category": "milestone",
+      "tags": [
+        "webassembly",
+        "web",
+        "standard"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "W3C press release of 5 December 2019"
     },
     {
       "id": "12-06-birthday-of-william-john-sullivan",
@@ -16984,6 +17457,34 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Zsh_5.9_demo.png",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
       }
+    },
+    {
+      "id": "12-15-godot-1-0",
+      "month": 12,
+      "day": 15,
+      "title": "Godot 1.0 released",
+      "summary": "Godot, a free game engine under the MIT licence, reached its first stable release, about ten months after its source code was opened.",
+      "event_date": "2014-12-15",
+      "year": 2014,
+      "url": "https://godotengine.org/article/godot-engine-reaches-1-0/",
+      "category": "release",
+      "tags": [
+        "godot",
+        "games",
+        "game-engine"
+      ],
+      "people": [
+        "Juan Linietsky"
+      ],
+      "date_verified": true,
+      "date_note": "Godot blog post of 15 December 2014",
+      "links": [
+        {
+          "url": "https://godotengine.org/article/first-public-release/",
+          "title": "First public release, January 2014",
+          "kind": "article"
+        }
+      ]
     },
     {
       "id": "12-16-creative-commons-licenses",
