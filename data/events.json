@@ -12244,6 +12244,10 @@
       "date_note": "21 December in US time (Slashdot story and a mailing list post of 21 Dec 1999 19:03 -0800); in UTC and Europe some reports are dated 22 December",
       "links": [
         {
+          "url": "https://github.com/id-software/quake",
+          "title": "Quake source code on GitHub"
+        },
+        {
           "url": "https://lists.debian.org/debian-devel-9912/msg01082.html",
           "title": "debian-devel: id releases Quake source under GPL",
           "kind": "article"
