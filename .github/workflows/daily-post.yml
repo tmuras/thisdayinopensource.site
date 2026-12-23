@@ -1,0 +1,42 @@
+name: Daily post
+
+# Posts the day's events to Mastodon and Bluesky.
+# The schedule does nothing until the repository variable DAILY_POST is set to "on" (see README.md).
+on:
+  schedule:
+    - cron: '17 8 * * *' # UTC
+  workflow_dispatch:
+    inputs:
+      send:
+        description: Really post (otherwise only show the text)
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency: daily-post
+
+jobs:
+  post:
+    if: github.event_name == 'workflow_dispatch' || vars.DAILY_POST == 'on'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: website
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: website/.nvmrc
+      - run: npm ci
+      - run: npm run build
+      - run: node scripts/daily-post.mjs ${{ (github.event_name == 'schedule' || inputs.send) && '--send' || '' }}
+        env:
+          MASTODON_URL: ${{ vars.MASTODON_URL }}
+          MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
+          BLUESKY_HANDLE: ${{ vars.BLUESKY_HANDLE }}
+          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}

@@ -59,9 +59,12 @@
       "url": "https://anniv.co/linux.html",
       "category": "milestone",
       "tags": [
-        "linux"
+        "linux",
+        "debian"
       ],
-      "people": [],
+      "people": [
+        "Ian Murdock"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "date_precision": "month",
       "image": {
@@ -83,9 +86,12 @@
       "url": "https://anniv.co/linux.html",
       "category": "milestone",
       "tags": [
-        "linux"
+        "linux",
+        "busybox"
       ],
-      "people": [],
+      "people": [
+        "Bruce Perens"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "date_precision": "month",
       "image": {
@@ -108,9 +114,12 @@
       "url": "https://anniv.co/linux.html",
       "category": "milestone",
       "tags": [
-        "linux"
+        "linux",
+        "redhat"
       ],
-      "people": [],
+      "people": [
+        "Marc Ewing"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "date_precision": "month",
       "image": {
@@ -325,7 +334,9 @@
       "tags": [
         "open-data"
       ],
-      "people": [],
+      "people": [
+        "Tim Berners-Lee"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "date_precision": "month",
       "image": {
@@ -465,7 +476,8 @@
       "url": "https://anniv.co/open-hardware.html",
       "category": "milestone",
       "tags": [
-        "open-hardware"
+        "open-hardware",
+        "arduino"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -516,7 +528,10 @@
       "tags": [
         "open-knowledge"
       ],
-      "people": [],
+      "people": [
+        "Aaron Swartz",
+        "Brewster Kahle"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "date_precision": "month",
       "image": {
@@ -651,7 +666,9 @@
       "year": 2001,
       "url": "https://en.wikipedia.org/wiki/Linux_kernel_version_history",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "linux"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -671,7 +688,9 @@
       "year": 2009,
       "url": "https://en.wikipedia.org/wiki/Tiny_Core_Linux",
       "category": "founding",
-      "tags": [],
+      "tags": [
+        "linux"
+      ],
       "people": [],
       "source": "Wikidata",
       "id": "01-05-tiny-core-linux-created",
@@ -736,7 +755,9 @@
       "year": 1998,
       "url": "https://en.wikipedia.org/wiki/MySQL",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "mysql"
+      ],
       "people": [],
       "date_verified": true
     },
@@ -749,7 +770,9 @@
       "year": 2011,
       "url": "https://en.wikipedia.org/wiki/Elixir_(programming_language)",
       "category": "founding",
-      "tags": [],
+      "tags": [
+        "programming-language"
+      ],
       "people": [],
       "source": "Wikidata",
       "id": "01-09-elixir-created",
@@ -823,7 +846,9 @@
         "free-culture",
         "open-data"
       ],
-      "people": [],
+      "people": [
+        "Tim Berners-Lee"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "image": {
         "src": "images/events/dbpedia-logo-44d1.webp",
@@ -895,7 +920,9 @@
       "tags": [
         "free-culture"
       ],
-      "people": [],
+      "people": [
+        "Lawrence Lessig"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "image": {
         "src": "images/events/eric-eldred-ecfe.webp",
@@ -963,7 +990,8 @@
       "url": "https://anniv.co/linux.html",
       "category": "milestone",
       "tags": [
-        "linux"
+        "linux",
+        "gpl"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -1012,7 +1040,9 @@
       "year": 2007,
       "url": "https://lists.drupal.org/pipermail/development/2007-January/021794.html",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "drupal"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -1036,7 +1066,9 @@
       "tags": [
         "free-culture",
         "open-knowledge",
-        "open-web"
+        "open-web",
+        "wikipedia",
+        "wikimedia"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -1061,9 +1093,12 @@
       "category": "milestone",
       "tags": [
         "free-culture",
-        "open-knowledge"
+        "open-knowledge",
+        "creative-commons"
       ],
-      "people": [],
+      "people": [
+        "Lawrence Lessig"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "image": {
         "src": "images/events/cc-logo-circle-442e.webp",
@@ -1084,9 +1119,12 @@
       "url": "https://anniv.co/linux.html",
       "category": "milestone",
       "tags": [
-        "linux"
+        "linux",
+        "minix"
       ],
-      "people": [],
+      "people": [
+        "Andrew S. Tanenbaum"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "image": {
         "src": "images/events/minix-3-3-0-login-prompt-2-screenshot-fc80.webp",
@@ -1107,7 +1145,9 @@
       "year": 2008,
       "url": "https://en.wikipedia.org/wiki/MySQL",
       "category": "milestone",
-      "tags": [],
+      "tags": [
+        "mysql"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -1396,9 +1436,12 @@
       "category": "milestone",
       "tags": [
         "open-source",
-        "open-web"
+        "open-web",
+        "netscape"
       ],
-      "people": [],
+      "people": [
+        "Eric S. Raymond"
+      ],
       "source": "Open Anniversary (anniv.co)"
     },
     {
@@ -1411,7 +1454,10 @@
       "year": 1996,
       "url": "https://en.wikipedia.org/wiki/Java_version_history",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "java",
+        "programming-language"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -1471,7 +1517,9 @@
       "year": 2011,
       "url": "https://en.wikipedia.org/wiki/LibreOffice",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "openoffice"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -1493,7 +1541,9 @@
       "year": 2002,
       "url": "https://en.wikipedia.org/wiki/MediaWiki",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "wikimedia"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -1534,7 +1584,9 @@
       "year": 1994,
       "url": "https://en.wikipedia.org/wiki/Debian",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "debian"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -1556,7 +1608,9 @@
       "year": 1999,
       "url": "https://en.wikipedia.org/wiki/Linux_kernel_version_history",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "linux"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -1577,7 +1631,9 @@
       "year": 2011,
       "url": "https://lwn.net/Articles/424864/",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "openoffice"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -1622,7 +1678,9 @@
       "year": 2014,
       "url": "https://en.wikipedia.org/wiki/Npm",
       "category": "founding",
-      "tags": [],
+      "tags": [
+        "npm"
+      ],
       "people": [],
       "source": "Wikidata",
       "id": "01-27-npm-created",
@@ -1709,7 +1767,9 @@
       "year": 1997,
       "url": "https://en.wikipedia.org/wiki/PostgreSQL",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "postgresql"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -1797,7 +1857,8 @@
       "url": "https://anniv.co/open-business.html",
       "category": "milestone",
       "tags": [
-        "open-business"
+        "open-business",
+        "redhat"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -1938,7 +1999,9 @@
         "open-access",
         "open-data"
       ],
-      "people": [],
+      "people": [
+        "Rufus Pollock"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "date_precision": "month",
       "image": {
@@ -2096,7 +2159,9 @@
       "year": 2002,
       "url": "https://www.postgresql.org/docs/release/7.2/",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "postgresql"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -2243,7 +2308,9 @@
       "year": 1998,
       "url": "https://en.wikipedia.org/wiki/Open_Source_Initiative",
       "category": "founding",
-      "tags": [],
+      "tags": [
+        "osi"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -2291,9 +2358,12 @@
       "url": "https://anniv.co/open-business.html",
       "category": "milestone",
       "tags": [
-        "open-business"
+        "open-business",
+        "github"
       ],
-      "people": [],
+      "people": [
+        "Tom Preston-Werner"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "image": {
         "src": "images/events/github-invertocat-logo-bc61.webp",
@@ -2337,7 +2407,10 @@
         "open-source-definition",
         "perens"
       ],
-      "people": [],
+      "people": [
+        "Bruce Perens",
+        "Eric S. Raymond"
+      ],
       "source": "Research: Wikipedia and project sources",
       "date_verified": true,
       "date_note": "The Register states Perens dates his OSD announcement to Feb 9, 1998; OSI itself dates the term's coining to Feb 3.",
@@ -2598,7 +2671,9 @@
         "conference",
         "fosdem"
       ],
-      "people": [],
+      "people": [
+        "Richard Stallman"
+      ],
       "date_verified": true,
       "date_note": "First day of the 2002 edition (16 and 17 February), announced on the OSDEM site as the next edition after the 2001 meeting. The date of the first OSDEM in 2001 was not found",
       "image": {
@@ -2620,7 +2695,10 @@
       "year": 2010,
       "url": "https://incubator.apache.org/projects/subversion.html",
       "category": "milestone",
-      "tags": [],
+      "tags": [
+        "subversion",
+        "apache"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -2668,7 +2746,9 @@
       "tags": [
         "licence",
         "cddl",
-        "gpl"
+        "gpl",
+        "ubuntu",
+        "canonical"
       ],
       "people": [],
       "source": "Research: Wikipedia, court and press sources",
@@ -2775,7 +2855,8 @@
       "tags": [
         "security",
         "linux-mint",
-        "supply-chain"
+        "supply-chain",
+        "linux"
       ],
       "people": [
         "Clement Lefebvre"
@@ -2823,7 +2904,9 @@
       "year": 2017,
       "url": "https://www.eweek.com/de/cloud/openstack-ocata-improves-cloud-usability-and-federation/",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "openstack"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -2879,7 +2962,9 @@
       "url": "https://anniv.co/open-business.html",
       "category": "milestone",
       "tags": [
-        "open-business"
+        "open-business",
+        "linux",
+        "redhat"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -2902,7 +2987,10 @@
       "year": 2004,
       "url": "https://en.wikipedia.org/wiki/Apache_Subversion",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "subversion",
+        "apache"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -2950,7 +3038,8 @@
       "url": "https://anniv.co/free-culture.html",
       "category": "milestone",
       "tags": [
-        "free-culture"
+        "free-culture",
+        "creative-commons"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -2974,7 +3063,9 @@
       "tags": [
         "toml"
       ],
-      "people": [],
+      "people": [
+        "Tom Preston-Werner"
+      ],
       "source": "Wikidata (CC0)",
       "date_note": "Date from Wikidata initial release; not independently checked.",
       "id": "02-24-toml-configuration-format-first-released",
@@ -2997,9 +3088,13 @@
       "url": "https://anniv.co/free-software.html",
       "category": "milestone",
       "tags": [
-        "free-software"
+        "free-software",
+        "gnu",
+        "gpl"
       ],
-      "people": [],
+      "people": [
+        "Richard Stallman"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "image": {
         "src": "images/events/gplv3-logo-1a66.webp",
@@ -3132,9 +3227,12 @@
       "category": "milestone",
       "tags": [
         "linux",
-        "open-business"
+        "open-business",
+        "redhat"
       ],
-      "people": [],
+      "people": [
+        "Marc Ewing"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "date_precision": "month",
       "image": {
@@ -3159,7 +3257,9 @@
       "tags": [
         "linux"
       ],
-      "people": [],
+      "people": [
+        "Linus Torvalds"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "date_precision": "month",
       "image": {
@@ -3234,7 +3334,9 @@
         "linux",
         "open-web"
       ],
-      "people": [],
+      "people": [
+        "Ryan Dahl"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "date_precision": "month",
       "related": [
@@ -3260,7 +3362,8 @@
       "category": "milestone",
       "tags": [
         "open-data",
-        "open-web"
+        "open-web",
+        "rss"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -3351,7 +3454,9 @@
       "year": 1999,
       "url": "https://en.wikipedia.org/wiki/GNOME",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "gnome"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -3423,7 +3528,9 @@
       "year": 2008,
       "url": "https://gcc.gnu.org/gcc-4.3/",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "gcc"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -3474,7 +3581,9 @@
         "canonical",
         "ubuntu"
       ],
-      "people": [],
+      "people": [
+        "Mark Shuttleworth"
+      ],
       "source": "Research: Wikipedia and organisation sources",
       "date_verified": true,
       "date_note": "Founding date from Wikipedia infobox.",
@@ -3525,7 +3634,8 @@
       "url": "https://anniv.co/linux.html",
       "category": "milestone",
       "tags": [
-        "linux"
+        "linux",
+        "sco"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -3651,7 +3761,10 @@
       "tags": [
         "free-culture"
       ],
-      "people": [],
+      "people": [
+        "Jimmy Wales",
+        "Larry Sanger"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "image": {
         "src": "images/events/nupedia-20030808-screenshot-d45c.webp",
@@ -3760,7 +3873,8 @@
       "category": "founding",
       "tags": [
         "fsfe",
-        "foundation"
+        "foundation",
+        "fsf"
       ],
       "people": [],
       "source": "Research: Wikipedia and organisation sources",
@@ -3801,7 +3915,9 @@
       "year": 2002,
       "url": "https://archlinux.org/retro/2002/",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "linux"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -3838,7 +3954,8 @@
       "url": "https://anniv.co/open-business.html",
       "category": "milestone",
       "tags": [
-        "open-business"
+        "open-business",
+        "nginx"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -3889,7 +4006,9 @@
       "tags": [
         "open-web"
       ],
-      "people": [],
+      "people": [
+        "Tim Berners-Lee"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "image": {
         "src": "images/events/worldwideweb-icon-da99.webp",
@@ -3910,7 +4029,9 @@
       "year": 2013,
       "url": "https://www.offsec.com/kali-linux/kali-linux-released/",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "linux"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -4208,7 +4329,9 @@
       "year": 2013,
       "url": "https://en.wikipedia.org/wiki/Docker_(software)",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "docker"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -4286,7 +4409,7 @@
       "category": "milestone",
       "tags": [
         "redis",
-        "license",
+        "licence",
         "database"
       ],
       "people": [],
@@ -4335,7 +4458,9 @@
         "gnu",
         "compiler"
       ],
-      "people": [],
+      "people": [
+        "Richard Stallman"
+      ],
       "source": "Research: Wikipedia and project sources",
       "date_verified": true,
       "date_note": "Wikipedia infobox initial release March 22, 1987",
@@ -4419,7 +4544,10 @@
       "year": 1998,
       "url": "https://en.opensuse.org/Archive:S.u.S.E._Linux_5.2",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "suse",
+        "linux"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -4502,7 +4630,9 @@
       "year": 2014,
       "url": "https://en.wikipedia.org/wiki/MX_Linux",
       "category": "founding",
-      "tags": [],
+      "tags": [
+        "linux"
+      ],
       "people": [],
       "source": "Wikidata",
       "id": "03-24-mx-linux-created",
@@ -4570,7 +4700,9 @@
       "tags": [
         "free-culture"
       ],
-      "people": [],
+      "people": [
+        "Lawrence Lessig"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "image": {
         "src": "images/events/lessig-in-2024-1e20.webp",
@@ -4639,7 +4771,9 @@
       "year": 2006,
       "url": "https://en.wikipedia.org/wiki/Apache_ActiveMQ",
       "category": "founding",
-      "tags": [],
+      "tags": [
+        "apache"
+      ],
       "people": [],
       "source": "Wikidata",
       "id": "03-27-apache-activemq-created",
@@ -4743,7 +4877,9 @@
       "year": 2006,
       "url": "https://en.wikipedia.org/wiki/Apache_Derby",
       "category": "founding",
-      "tags": [],
+      "tags": [
+        "apache"
+      ],
       "people": [],
       "source": "Wikidata",
       "id": "03-29-apache-derby-created"
@@ -4845,8 +4981,7 @@
       "category": "birthday",
       "url": "https://en.wikipedia.org/wiki/Jean-Baptiste_Kempf",
       "tags": [
-        "vlc",
-        "videolan"
+        "vlc"
       ],
       "people": [
         "Jean-Baptiste Kempf"
@@ -4894,7 +5029,10 @@
       "year": 1998,
       "url": "https://www.oreilly.com/library/view/open-sources-2-0/0596008023/ch01.html",
       "category": "milestone",
-      "tags": [],
+      "tags": [
+        "mozilla",
+        "netscape"
+      ],
       "people": [],
       "date_verified": true
     },
@@ -4908,7 +5046,10 @@
       "year": 2002,
       "url": "https://en.wikipedia.org/wiki/Gentoo_Linux",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "gentoo",
+        "linux"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -5003,7 +5144,9 @@
       "tags": [
         "linux"
       ],
-      "people": [],
+      "people": [
+        "Marc Ewing"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "date_precision": "month"
     },
@@ -5019,7 +5162,8 @@
       "category": "milestone",
       "tags": [
         "linux",
-        "open-business"
+        "open-business",
+        "hadoop"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -5110,7 +5254,17 @@
       "tags": [
         "open-source"
       ],
-      "people": [],
+      "people": [
+        "Brian Behlendorf",
+        "Eric Allman",
+        "Guido van Rossum",
+        "Jamie Zawinski",
+        "Larry Wall",
+        "Linus Torvalds",
+        "Paul Vixie",
+        "Tim O'Reilly",
+        "Eric S. Raymond"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "date_precision": "month",
       "image": {
@@ -5149,7 +5303,9 @@
       "year": 2011,
       "url": "https://en.wikipedia.org/wiki/ROSA_Linux",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "linux"
+      ],
       "people": [],
       "source": "Wikidata",
       "id": "04-02-rosa-linux-first-released",
@@ -5207,7 +5363,9 @@
       "year": 2012,
       "url": "https://lists.openstack.org/pipermail/openstack/2012-April/029058.html",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "openstack"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -5230,7 +5388,9 @@
       "tags": [
         "lawsuit",
         "copyright",
-        "api"
+        "api",
+        "oracle",
+        "google"
       ],
       "people": [],
       "source": "Research: Wikipedia, court and press sources",
@@ -5257,7 +5417,8 @@
       "url": "https://anniv.co/open-business.html",
       "category": "milestone",
       "tags": [
-        "open-business"
+        "open-business",
+        "redhat"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -5352,9 +5513,12 @@
       "url": "https://anniv.co/linux.html",
       "category": "milestone",
       "tags": [
-        "linux"
+        "linux",
+        "git"
       ],
-      "people": [],
+      "people": [
+        "Linus Torvalds"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "image": {
         "src": "images/events/git-logo-b9b3.webp",
@@ -5469,7 +5633,7 @@
       "category": "birthday",
       "url": "https://en.wikipedia.org/wiki/Len_Sassaman",
       "tags": [
-        "crypto",
+        "cryptography",
         "privacy",
         "memorial"
       ],
@@ -5494,7 +5658,9 @@
       "year": 2008,
       "url": "https://en.wikipedia.org/wiki/GitHub",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "github"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -5693,7 +5859,8 @@
       "url": "https://anniv.co/open-source.html",
       "category": "milestone",
       "tags": [
-        "open-source"
+        "open-source",
+        "osi"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)"
@@ -5709,7 +5876,7 @@
       "category": "milestone",
       "tags": [
         "lawsuit",
-        "crypto",
+        "cryptography",
         "free-speech"
       ],
       "people": [],
@@ -5811,7 +5978,9 @@
         "git",
         "linux"
       ],
-      "people": [],
+      "people": [
+        "Linus Torvalds"
+      ],
       "source": "I Programmer",
       "date_verified": true,
       "date_note": "Date stated in the I Programmer article ('20 years ago today, on April 18th, 2005').",
@@ -5833,7 +6002,9 @@
       "year": 1993,
       "url": "https://en.wikipedia.org/wiki/NetBSD",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "netbsd"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -5902,7 +6073,8 @@
       "url": "https://anniv.co/open-business.html",
       "category": "milestone",
       "tags": [
-        "open-business"
+        "open-business",
+        "oracle"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -5991,7 +6163,10 @@
       "year": 2002,
       "url": "https://en.wikipedia.org/wiki/OpenSUSE",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "suse",
+        "linux"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -6013,7 +6188,9 @@
       "year": 2009,
       "url": "https://hadoop.apache.org/release/0.20.0.html",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "hadoop"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -6097,7 +6274,9 @@
       "year": 2013,
       "url": "https://en.wikipedia.org/wiki/Ubuntu_Kylin",
       "category": "founding",
-      "tags": [],
+      "tags": [
+        "ubuntu"
+      ],
       "people": [],
       "source": "Wikidata",
       "id": "04-25-ubuntu-kylin-created",
@@ -6453,7 +6632,9 @@
       "tags": [
         "open-web"
       ],
-      "people": [],
+      "people": [
+        "Robert Cailliau"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "date_precision": "month",
       "image": {
@@ -6476,9 +6657,14 @@
       "url": "https://anniv.co/open-web.html",
       "category": "milestone",
       "tags": [
-        "open-web"
+        "open-web",
+        "javascript",
+        "programming-language"
       ],
-      "people": [],
+      "people": [
+        "Brendan Eich",
+        "Marc Andreessen"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "date_precision": "month",
       "related": [
@@ -6505,7 +6691,7 @@
       "category": "milestone",
       "tags": [
         "redis",
-        "license",
+        "licence",
         "agpl",
         "database"
       ],
@@ -6551,9 +6737,12 @@
       "tags": [
         "git",
         "linus-torvalds",
-        "vcs"
+        "vcs",
+        "google"
       ],
-      "people": [],
+      "people": [
+        "Linus Torvalds"
+      ],
       "source": "Research: Wikipedia and project sources",
       "date_verified": true,
       "date_note": "Wikipedia Git article cites the talk dated 3 May 2007; weaker than a release date",
@@ -6609,7 +6798,8 @@
       "url": "https://anniv.co/open-business.html",
       "category": "milestone",
       "tags": [
-        "open-business"
+        "open-business",
+        "redhat"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -6658,7 +6848,7 @@
       "category": "milestone",
       "tags": [
         "lawsuit",
-        "crypto",
+        "cryptography",
         "free-speech"
       ],
       "people": [],
@@ -6677,7 +6867,9 @@
       "year": 2025,
       "url": "https://blog.python.org/2025/05/python-3140-beta-1-is-here",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "python"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -6698,7 +6890,10 @@
       "year": 2012,
       "url": "https://en.wikipedia.org/wiki/Apache_OpenOffice",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "openoffice",
+        "apache"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -6771,7 +6966,9 @@
       "tags": [
         "linux"
       ],
-      "people": [],
+      "people": [
+        "Linus Torvalds"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "image": {
         "src": "images/events/tux-3255.webp",
@@ -6832,7 +7029,9 @@
       "year": 2004,
       "url": "https://en.wikipedia.org/wiki/Scientific_Linux",
       "category": "founding",
-      "tags": [],
+      "tags": [
+        "linux"
+      ],
       "people": [],
       "source": "Wikidata",
       "id": "05-10-scientific-linux-created",
@@ -6858,7 +7057,9 @@
         "internetarchive",
         "archive"
       ],
-      "people": [],
+      "people": [
+        "Brewster Kahle"
+      ],
       "source": "Research: Wikipedia and organisation sources",
       "date_verified": true,
       "date_note": "Date as stated on the cited page.",
@@ -7016,7 +7217,9 @@
       "year": 1997,
       "url": "https://metacpan.org/pod/perlhist",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "perl"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -7038,7 +7241,8 @@
       "url": "https://anniv.co/free-culture.html",
       "category": "milestone",
       "tags": [
-        "free-culture"
+        "free-culture",
+        "creative-commons"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -7137,7 +7341,9 @@
       "url": "https://anniv.co/open-business.html",
       "category": "milestone",
       "tags": [
-        "open-business"
+        "open-business",
+        "suse",
+        "ipo"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -7163,7 +7369,9 @@
       "tags": [
         "open-knowledge"
       ],
-      "people": [],
+      "people": [
+        "Rufus Pollock"
+      ],
       "source": "Open Anniversary (anniv.co)"
     },
     {
@@ -7238,7 +7446,10 @@
       "year": 2005,
       "url": "https://svn.haxx.se/dev/archive-2005-05/1106.shtml",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "subversion",
+        "apache"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -7285,9 +7496,12 @@
       "url": "https://anniv.co/linux.html",
       "category": "milestone",
       "tags": [
-        "linux"
+        "linux",
+        "mysql"
       ],
-      "people": [],
+      "people": [
+        "Michael Widenius"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "image": {
         "src": "images/events/mysql-screenshot-1af7.webp",
@@ -7334,7 +7548,8 @@
       "url": "https://anniv.co/free-culture.html",
       "category": "milestone",
       "tags": [
-        "free-culture"
+        "free-culture",
+        "creative-commons"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -7397,7 +7612,9 @@
       "tags": [
         "open-source"
       ],
-      "people": [],
+      "people": [
+        "Eric S. Raymond"
+      ],
       "source": "Open Anniversary (anniv.co)"
     },
     {
@@ -7481,7 +7698,10 @@
       "year": 2007,
       "url": "https://fedoraproject.org/wiki/LinuxTag_2007",
       "category": "conference",
-      "tags": [],
+      "tags": [
+        "linux",
+        "conference"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -7527,9 +7747,12 @@
       "url": "https://anniv.co/linux.html",
       "category": "milestone",
       "tags": [
-        "linux"
+        "linux",
+        "slackware"
       ],
-      "people": [],
+      "people": [
+        "Patrick Volkerding"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "date_precision": "month",
       "image": {
@@ -7577,7 +7800,8 @@
       "category": "milestone",
       "tags": [
         "linux",
-        "open-business"
+        "open-business",
+        "docker"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -7620,7 +7844,8 @@
       "url": "https://anniv.co/open-business.html",
       "category": "milestone",
       "tags": [
-        "open-business"
+        "open-business",
+        "linux"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -7685,7 +7910,8 @@
       "url": "https://anniv.co/open-source.html",
       "category": "milestone",
       "tags": [
-        "open-source"
+        "open-source",
+        "osi"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -7704,7 +7930,9 @@
       "tags": [
         "open-web"
       ],
-      "people": [],
+      "people": [
+        "Paul Vixie"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "date_precision": "month",
       "related": [
@@ -7731,7 +7959,9 @@
       "tags": [
         "open-web"
       ],
-      "people": [],
+      "people": [
+        "Marc Andreessen"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "date_precision": "month"
     },
@@ -7783,7 +8013,9 @@
       "year": 2014,
       "url": "https://en.wikipedia.org/wiki/Swift_(programming_language)",
       "category": "founding",
-      "tags": [],
+      "tags": [
+        "programming-language"
+      ],
       "people": [],
       "source": "Wikidata",
       "id": "06-02-swift-created",
@@ -7833,7 +8065,9 @@
       "url": "https://anniv.co/open-business.html",
       "category": "milestone",
       "tags": [
-        "open-business"
+        "open-business",
+        "github",
+        "microsoft"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -7878,7 +8112,9 @@
       "year": 2002,
       "url": "https://www.wired.com/2009/06/dayintech-0605",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "mozilla"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -7937,7 +8173,9 @@
       "year": 1998,
       "url": "https://www.php.net/archive/1998.php",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "php"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -8000,7 +8238,9 @@
       "category": "milestone",
       "tags": [
         "linux",
-        "open-business"
+        "open-business",
+        "kubernetes",
+        "google"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -8024,9 +8264,13 @@
       "category": "milestone",
       "tags": [
         "linux",
-        "open-web"
+        "open-web",
+        "php",
+        "programming-language"
       ],
-      "people": [],
+      "people": [
+        "Rasmus Lerdorf"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "image": {
         "src": "images/events/php-logo-f42b.webp",
@@ -8144,7 +8388,9 @@
       "year": 2005,
       "url": "https://en.wikipedia.org/wiki/Fedora_Linux_release_history",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "fedora"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -8219,7 +8465,8 @@
       "tags": [
         "cddl",
         "licence",
-        "solaris"
+        "solaris",
+        "opensolaris"
       ],
       "people": [],
       "source": "Research: Wikipedia, court and press sources",
@@ -8447,7 +8694,9 @@
       "year": 2017,
       "url": "https://discourse.julialang.org/t/julia-0-6-0-released/4351",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "julia"
+      ],
       "people": [],
       "date_verified": true,
       "related": [
@@ -8535,9 +8784,12 @@
       "category": "milestone",
       "tags": [
         "free-culture",
-        "open-knowledge"
+        "open-knowledge",
+        "wikimedia"
       ],
-      "people": [],
+      "people": [
+        "Jimmy Wales"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "image": {
         "src": "images/events/wikimedia-foundation-logo-vertical-581f.webp",
@@ -8657,7 +8909,8 @@
       "tags": [
         "licence",
         "gpl",
-        "rhel"
+        "rhel",
+        "redhat"
       ],
       "people": [],
       "source": "Research: Wikipedia, court and press sources",
@@ -8753,7 +9006,9 @@
       "year": 2006,
       "url": "https://listman.redhat.com/archives/fedora-list/2006-March/177244.html",
       "category": "conference",
-      "tags": [],
+      "tags": [
+        "conference"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -8776,7 +9031,8 @@
       "url": "https://anniv.co/open-business.html",
       "category": "milestone",
       "tags": [
-        "open-business"
+        "open-business",
+        "microsoft"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)"
@@ -8811,7 +9067,9 @@
       "year": 2003,
       "url": "https://en.wikipedia.org/wiki/Damn_Small_Linux",
       "category": "founding",
-      "tags": [],
+      "tags": [
+        "linux"
+      ],
       "people": [],
       "source": "Wikidata",
       "id": "06-26-damn-small-linux-created",
@@ -8884,7 +9142,10 @@
       "year": 2000,
       "url": "https://static.lwn.net/2000/0629/",
       "category": "milestone",
-      "tags": [],
+      "tags": [
+        "gpl",
+        "mysql"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -8909,7 +9170,8 @@
       "tags": [
         "security",
         "gentoo",
-        "supply-chain"
+        "supply-chain",
+        "github"
       ],
       "people": [],
       "related": [
@@ -8934,9 +9196,13 @@
       "url": "https://anniv.co/free-software.html",
       "category": "milestone",
       "tags": [
-        "free-software"
+        "free-software",
+        "gpl"
       ],
-      "people": [],
+      "people": [
+        "Eben Moglen",
+        "Richard Stallman"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "image": {
         "src": "images/events/gplv3-logo-1a66.webp",
@@ -8956,7 +9222,9 @@
       "year": 2005,
       "url": "https://lvee.org/en/conference/history",
       "category": "conference",
-      "tags": [],
+      "tags": [
+        "conference"
+      ],
       "people": [],
       "date_verified": true
     },
@@ -9023,9 +9291,12 @@
       "url": "https://anniv.co/free-culture.html",
       "category": "milestone",
       "tags": [
-        "free-culture"
+        "free-culture",
+        "wikimedia"
       ],
-      "people": [],
+      "people": [
+        "Evan Prodromou"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "date_precision": "month",
       "image": {
@@ -9072,7 +9343,9 @@
       "category": "milestone",
       "tags": [
         "linux",
-        "open-business"
+        "open-business",
+        "google",
+        "android"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -9140,7 +9413,9 @@
       "tags": [
         "open-access"
       ],
-      "people": [],
+      "people": [
+        "Aaron Swartz"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "date_precision": "month",
       "image": {
@@ -9187,7 +9462,8 @@
       "url": "https://anniv.co/open-knowledge.html",
       "category": "milestone",
       "tags": [
-        "open-knowledge"
+        "open-knowledge",
+        "openstreetmap"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -9230,7 +9506,8 @@
       "url": "https://anniv.co/open-business.html",
       "category": "milestone",
       "tags": [
-        "open-business"
+        "open-business",
+        "suse"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -9253,7 +9530,9 @@
       "year": 2013,
       "url": "https://en.wikipedia.org/wiki/F%C3%B3rum_Internacional_Software_Livre",
       "category": "conference",
-      "tags": [],
+      "tags": [
+        "conference"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -9275,7 +9554,7 @@
       "category": "memorial",
       "url": "https://en.wikipedia.org/wiki/Len_Sassaman",
       "tags": [
-        "crypto",
+        "cryptography",
         "privacy",
         "memorial"
       ],
@@ -9402,7 +9681,10 @@
       "year": 2010,
       "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "rust",
+        "programming-language"
+      ],
       "people": [],
       "source": "Wikidata",
       "id": "07-07-rust-first-released",
@@ -9424,7 +9706,9 @@
       "year": 1996,
       "url": "https://pigsty.io/blog/pg/happy-30-birthday/",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "postgresql"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -9467,7 +9751,8 @@
       "url": "https://anniv.co/open-business.html",
       "category": "milestone",
       "tags": [
-        "open-business"
+        "open-business",
+        "suse"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -9519,8 +9804,7 @@
       "url": "https://en.wikipedia.org/wiki/Android_version_history",
       "category": "release",
       "tags": [
-        "android",
-        "aosp"
+        "android"
       ],
       "people": [],
       "source": "Research: Wikipedia and project sources",
@@ -9571,7 +9855,9 @@
       "year": 2002,
       "url": "https://svn.apache.org/repos/asf/ant/core/tags/ANT_161/docs/antnews.html",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "apache"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -9593,7 +9879,8 @@
       "url": "https://anniv.co/free-culture.html",
       "category": "milestone",
       "tags": [
-        "free-culture"
+        "free-culture",
+        "wikimedia"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -9616,9 +9903,12 @@
       "url": "https://anniv.co/free-culture.html",
       "category": "milestone",
       "tags": [
-        "free-culture"
+        "free-culture",
+        "wikimedia"
       ],
-      "people": [],
+      "people": [
+        "Daniel Alston"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "image": {
         "src": "images/events/wikiquote-logo-en-4650.webp",
@@ -9640,7 +9930,7 @@
       "url": "https://en.wikipedia.org/wiki/Werner_Koch",
       "tags": [
         "gnupg",
-        "crypto"
+        "cryptography"
       ],
       "people": [
         "Werner Koch"
@@ -9715,7 +10005,9 @@
         "python",
         "governance"
       ],
-      "people": [],
+      "people": [
+        "Guido van Rossum"
+      ],
       "source": "Research: Wikipedia and project sources",
       "date_verified": true,
       "date_note": "History of Python article",
@@ -9738,7 +10030,10 @@
       "year": 2010,
       "url": "https://wiki.openstack.org/wiki/Summit/Austin",
       "category": "conference",
-      "tags": [],
+      "tags": [
+        "openstack",
+        "conference"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -9787,7 +10082,10 @@
       "tags": [
         "free-culture"
       ],
-      "people": [],
+      "people": [
+        "Eric S. Raymond",
+        "Tim O'Reilly"
+      ],
       "source": "Open Anniversary (anniv.co)"
     },
     {
@@ -9859,7 +10157,8 @@
       "url": "https://anniv.co/open-web.html",
       "category": "milestone",
       "tags": [
-        "open-web"
+        "open-web",
+        "mozilla"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -9981,7 +10280,9 @@
       "year": 2010,
       "url": "https://www.datacenterknowledge.com/business/roundup-is-openstack-a-game-changer-",
       "category": "founding",
-      "tags": [],
+      "tags": [
+        "openstack"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -10028,7 +10329,8 @@
       "url": "https://anniv.co/linux.html",
       "category": "milestone",
       "tags": [
-        "linux"
+        "linux",
+        "openoffice"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -10072,7 +10374,8 @@
       "category": "founding",
       "tags": [
         "fsfindia",
-        "foundation"
+        "foundation",
+        "fsf"
       ],
       "people": [],
       "source": "Research: Wikipedia and organisation sources",
@@ -10197,7 +10500,8 @@
       "url": "https://anniv.co/open-business.html",
       "category": "milestone",
       "tags": [
-        "open-business"
+        "open-business",
+        "cisco"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -10219,7 +10523,9 @@
       "year": 2025,
       "url": "https://discourse.gnome.org/t/guadec-2025-registrations-are-open/28022",
       "category": "conference",
-      "tags": [],
+      "tags": [
+        "conference"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -10239,7 +10545,9 @@
       "year": 2004,
       "url": "https://en.wikipedia.org/wiki/Ruby_on_Rails",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "ruby"
+      ],
       "people": [],
       "source": "Wikidata",
       "id": "07-25-ruby-on-rails-first-released",
@@ -10262,7 +10570,8 @@
       "url": "https://anniv.co/linux.html",
       "category": "milestone",
       "tags": [
-        "linux"
+        "linux",
+        "gentoo"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -10287,7 +10596,9 @@
       "tags": [
         "open-data"
       ],
-      "people": [],
+      "people": [
+        "Tim Berners-Lee"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "image": {
         "src": "images/events/lod-cloud-2014-08-592e.webp",
@@ -10397,7 +10708,9 @@
       "year": 2008,
       "url": "https://kde.org/info/4/4.1.0",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "kde"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -10419,7 +10732,8 @@
       "url": "https://anniv.co/free-software.html",
       "category": "milestone",
       "tags": [
-        "free-software"
+        "free-software",
+        "gnu"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -10483,7 +10797,10 @@
       "tags": [
         "linux"
       ],
-      "people": [],
+      "people": [
+        "Dennis Ritchie",
+        "Ken Thompson"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "date_precision": "month",
       "image": {
@@ -10523,7 +10840,9 @@
       "url": "https://anniv.co/open-business.html",
       "category": "milestone",
       "tags": [
-        "open-business"
+        "open-business",
+        "redhat",
+        "ipo"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -10574,7 +10893,9 @@
       "tags": [
         "open-web"
       ],
-      "people": [],
+      "people": [
+        "John Resig"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "date_precision": "month",
       "image": {
@@ -10598,7 +10919,9 @@
         "linux",
         "kernel"
       ],
-      "people": [],
+      "people": [
+        "Linus Torvalds"
+      ],
       "source": "Research: Wikipedia and project sources",
       "date_verified": true,
       "date_note": "Date stated on the Wikipedia page",
@@ -10689,7 +11012,9 @@
       "tags": [
         "open-source"
       ],
-      "people": [],
+      "people": [
+        "Eric S. Raymond"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "image": {
         "src": "images/events/eric-steven-raymond-cut-8351.webp",
@@ -10730,7 +11055,8 @@
       "tags": [
         "lawsuit",
         "sco",
-        "linux"
+        "linux",
+        "redhat"
       ],
       "people": [],
       "source": "Research: Wikipedia, court and press sources",
@@ -10758,7 +11084,8 @@
       "category": "conference",
       "tags": [
         "conference",
-        "wikipedia"
+        "wikipedia",
+        "wikimedia"
       ],
       "people": [],
       "date_verified": true,
@@ -10807,7 +11134,8 @@
       "url": "https://anniv.co/free-culture.html",
       "category": "milestone",
       "tags": [
-        "free-culture"
+        "free-culture",
+        "wikimedia"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -10855,7 +11183,9 @@
       "tags": [
         "open-web"
       ],
-      "people": [],
+      "people": [
+        "Tim Berners-Lee"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "image": {
         "src": "images/events/nextcube-first-webserver-3899.webp",
@@ -10918,7 +11248,9 @@
       "tags": [
         "open-business"
       ],
-      "people": [],
+      "people": [
+        "Matt Mullenweg"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "image": {
         "src": "images/events/matt-mullenweg-f117.webp",
@@ -10937,7 +11269,9 @@
       "year": 2004,
       "url": "https://en.wikipedia.org/wiki/OpenStreetMap",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "openstreetmap"
+      ],
       "people": [],
       "source": "Wikidata",
       "id": "08-09-openstreetmap-first-released",
@@ -11004,7 +11338,7 @@
       "tags": [
         "hashicorp",
         "terraform",
-        "license"
+        "licence"
       ],
       "people": [
         "Armon Dadgar"
@@ -11080,7 +11414,10 @@
       "tags": [
         "lawsuit",
         "copyright",
-        "java"
+        "java",
+        "oracle",
+        "google",
+        "android"
       ],
       "people": [],
       "source": "Research: Wikipedia, court and press sources",
@@ -11149,7 +11486,8 @@
       "url": "https://anniv.co/free-culture.html",
       "category": "milestone",
       "tags": [
-        "free-culture"
+        "free-culture",
+        "wikimedia"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -11172,9 +11510,12 @@
       "url": "https://anniv.co/linux.html",
       "category": "milestone",
       "tags": [
-        "linux"
+        "linux",
+        "gnome"
       ],
-      "people": [],
+      "people": [
+        "Miguel de Icaza"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "image": {
         "src": "images/events/gnomelogo-d060.webp",
@@ -11215,7 +11556,9 @@
         "debian",
         "distribution"
       ],
-      "people": [],
+      "people": [
+        "Ian Murdock"
+      ],
       "source": "Research: Wikipedia and organisation sources",
       "date_verified": true,
       "date_note": "Date as stated on the cited page.",
@@ -11389,7 +11732,9 @@
       "year": 1999,
       "url": "https://mail.python.org/archives/list/python-announce-list@python.org/thread/T7WK3RQXNFDMMW3Z2K3Q7PH6GUN45324/?sort=date",
       "category": "conference",
-      "tags": [],
+      "tags": [
+        "conference"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -11411,7 +11756,9 @@
       "year": 2013,
       "url": "https://fuchsia.googlesource.com/third_party/github.com/moby/moby/+/refs/tags/v0.6.0/CHANGELOG.md",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "docker"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -11459,7 +11806,7 @@
       "url": "https://en.wikipedia.org/wiki/OpenStreetMap_Foundation",
       "category": "founding",
       "tags": [
-        "osm",
+        "openstreetmap",
         "foundation"
       ],
       "people": [],
@@ -11517,13 +11864,17 @@
       "month": 8,
       "day": 25,
       "title": "Linux Project Anniversary",
-      "summary": "Linus Torvalds first announced his work on the Linux kernel to the world, launching what became the foundational open-source",
+      "summary": "Linus Torvalds announced on the comp.os.minix newsgroup that he was writing a free operating system, \"just a hobby, won't be big and professional like gnu\". It became Linux.",
       "event_date": "1991-08-25",
       "year": 1991,
       "url": "https://en.wikipedia.org/wiki/History_of_Linux",
       "category": "milestone",
-      "tags": [],
-      "people": [],
+      "tags": [
+        "linux"
+      ],
+      "people": [
+        "Linus Torvalds"
+      ],
       "date_verified": true,
       "image": {
         "src": "images/events/tux-3255.webp",
@@ -11590,7 +11941,8 @@
       "url": "https://anniv.co/linux.html",
       "category": "milestone",
       "tags": [
-        "linux"
+        "linux",
+        "linux-mint"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)"
@@ -11713,7 +12065,9 @@
         "conference",
         "kde"
       ],
-      "people": [],
+      "people": [
+        "Matthias Ettrich"
+      ],
       "date_verified": true,
       "date_note": "First day of the meeting, which ran 28 August to 1 September 1997",
       "image": {
@@ -11734,7 +12088,10 @@
       "year": 2012,
       "url": "https://fedoraproject.org/wiki/LinuxCon_NA_2012",
       "category": "conference",
-      "tags": [],
+      "tags": [
+        "linux",
+        "conference"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -11759,7 +12116,10 @@
       "tags": [
         "linux"
       ],
-      "people": [],
+      "people": [
+        "Andrew Morton",
+        "Linus Torvalds"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "image": {
         "src": "images/events/linux-foundation-logo-2013-3d7a.webp",
@@ -11978,7 +12338,8 @@
       "category": "milestone",
       "tags": [
         "basic",
-        "microsoft"
+        "microsoft",
+        "github"
       ],
       "people": [],
       "source": "Microsoft blog, via news coverage",
@@ -12077,7 +12438,8 @@
       "url": "https://anniv.co/linux.html",
       "category": "milestone",
       "tags": [
-        "linux"
+        "linux",
+        "gpl"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -12146,7 +12508,8 @@
       "url": "https://anniv.co/free-culture.html",
       "category": "milestone",
       "tags": [
-        "free-culture"
+        "free-culture",
+        "wikimedia"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -12201,7 +12564,6 @@
       "category": "release",
       "tags": [
         "android",
-        "aosp",
         "mobile"
       ],
       "people": [],
@@ -12284,9 +12646,12 @@
       "url": "https://anniv.co/open-web.html",
       "category": "milestone",
       "tags": [
-        "open-web"
+        "open-web",
+        "netscape"
       ],
-      "people": [],
+      "people": [
+        "Marc Andreessen"
+      ],
       "source": "Open Anniversary (anniv.co)"
     },
     {
@@ -12299,7 +12664,9 @@
       "year": 2006,
       "url": "https://subversion.apache.org/docs/release-notes/release-history.html",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "subversion"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -12341,7 +12708,8 @@
       "url": "https://anniv.co/free-culture.html",
       "category": "milestone",
       "tags": [
-        "free-culture"
+        "free-culture",
+        "gnu"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -12450,7 +12818,8 @@
       "category": "founding",
       "tags": [
         "linuxfoundation",
-        "europe"
+        "europe",
+        "linux"
       ],
       "people": [],
       "source": "Research: Wikipedia and organisation sources",
@@ -12476,7 +12845,8 @@
       "url": "https://anniv.co/free-culture.html",
       "category": "milestone",
       "tags": [
-        "free-culture"
+        "free-culture",
+        "wikimedia"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -12516,7 +12886,6 @@
       "category": "release",
       "tags": [
         "android",
-        "aosp",
         "mobile"
       ],
       "people": [],
@@ -12698,8 +13067,12 @@
       "year": 1991,
       "url": "https://lkml.iu.edu/hypermail/linux/kernel/2109.2/03485.html",
       "category": "release",
-      "tags": [],
-      "people": [],
+      "tags": [
+        "linux"
+      ],
+      "people": [
+        "Linus Torvalds"
+      ],
       "date_verified": true,
       "image": {
         "src": "images/events/tux-3255.webp",
@@ -12936,7 +13309,9 @@
         "open-data",
         "open-web"
       ],
-      "people": [],
+      "people": [
+        "Tim Berners-Lee"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "image": {
         "src": "images/events/rdf-graph2-9fb2.webp",
@@ -13006,7 +13381,9 @@
       "tags": [
         "open-business"
       ],
-      "people": [],
+      "people": [
+        "Dries Buytaert"
+      ],
       "source": "Open Anniversary (anniv.co)"
     },
     {
@@ -13110,7 +13487,10 @@
       "year": 2024,
       "url": "https://www.theregister.com/2024/09/26/tor_project_tails_merger/",
       "category": "milestone",
-      "tags": [],
+      "tags": [
+        "tails",
+        "tor"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -13131,7 +13511,9 @@
       "year": 2013,
       "url": "https://guix.gnu.org/blog/2013/gnu-guix-04-released-happy-birthday-gnu",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "gnu"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -13152,8 +13534,12 @@
       "year": 1983,
       "url": "https://www.gnu.org/gnu/initial-announcement",
       "category": "founding",
-      "tags": [],
-      "people": [],
+      "tags": [
+        "gnu"
+      ],
+      "people": [
+        "Richard Stallman"
+      ],
       "date_verified": true,
       "image": {
         "src": "images/events/heckert-gnu-white-d3bf.webp",
@@ -13222,7 +13608,9 @@
       "year": 2010,
       "url": "https://en.wikipedia.org/wiki/The_Document_Foundation",
       "category": "founding",
-      "tags": [],
+      "tags": [
+        "openoffice"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -13262,7 +13650,10 @@
       "year": 2025,
       "url": "https://github.blog/open-source/git/20-years-of-git-2-days-at-github-hq-git-merge-2025-highlights/",
       "category": "conference",
-      "tags": [],
+      "tags": [
+        "git",
+        "conference"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -13455,7 +13846,9 @@
         "open-data",
         "open-web"
       ],
-      "people": [],
+      "people": [
+        "Tim Berners-Lee"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "date_precision": "month",
       "image": {
@@ -13609,9 +14002,13 @@
       "url": "https://anniv.co/free-software.html",
       "category": "milestone",
       "tags": [
-        "free-software"
+        "free-software",
+        "fsf",
+        "gnu"
       ],
-      "people": [],
+      "people": [
+        "Richard Stallman"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "image": {
         "src": "images/events/free-software-foundation-logo-and-wordmark-853b.webp",
@@ -13684,7 +14081,9 @@
       "url": "https://anniv.co/open-business.html",
       "category": "milestone",
       "tags": [
-        "open-business"
+        "open-business",
+        "elastic",
+        "ipo"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)"
@@ -13720,7 +14119,9 @@
       "year": 2016,
       "url": "https://www.openstack.org/software/newton/press-release/",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "openstack"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -13741,7 +14142,9 @@
       "year": 2005,
       "url": "https://wiki.opensuse.org/Archive:SUSE_Linux_10.0",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "opensuse"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -13764,7 +14167,9 @@
       "tags": [
         "lawsuit",
         "copyright",
-        "api"
+        "api",
+        "oracle",
+        "google"
       ],
       "people": [],
       "source": "Research: Wikipedia, court and press sources",
@@ -13842,7 +14247,9 @@
       "tags": [
         "open-web"
       ],
-      "people": [],
+      "people": [
+        "Tim Berners-Lee"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "image": {
         "src": "images/events/official-css-logo-111d.webp",
@@ -14025,7 +14432,9 @@
       "year": 2008,
       "url": "https://blogs.biomedcentral.com/bmcblog/2008/10/01/celebrating-open-access-day/",
       "category": "observance",
-      "tags": [],
+      "tags": [
+        "open-access"
+      ],
       "people": [],
       "date_verified": true
     },
@@ -14090,9 +14499,12 @@
       "url": "https://anniv.co/linux.html",
       "category": "milestone",
       "tags": [
-        "linux"
+        "linux",
+        "kde"
       ],
-      "people": [],
+      "people": [
+        "Matthias Ettrich"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "links": [
         {
@@ -14196,7 +14608,8 @@
       "url": "https://anniv.co/open-business.html",
       "category": "milestone",
       "tags": [
-        "open-business"
+        "open-business",
+        "redhat"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -14252,7 +14665,9 @@
       "year": 2014,
       "url": "https://openstack.org/software/juno/press-release",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "openstack"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -14300,7 +14715,8 @@
       "url": "https://anniv.co/open-business.html",
       "category": "milestone",
       "tags": [
-        "open-business"
+        "open-business",
+        "redhat"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -14442,7 +14858,9 @@
       "year": 2005,
       "url": "https://maven.apache.org/docs/history.html",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "apache"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -14515,7 +14933,8 @@
       "url": "https://anniv.co/open-business.html",
       "category": "milestone",
       "tags": [
-        "open-business"
+        "open-business",
+        "ipo"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)"
@@ -14570,7 +14989,8 @@
       "category": "milestone",
       "tags": [
         "linux",
-        "open-business"
+        "open-business",
+        "openstack"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -14633,7 +15053,9 @@
       "year": 2012,
       "url": "https://www.infodocket.com/2012/08/27/sparc-and-the-world-bank-announce-open-access-week-kickoff-event-webcast-october-22nd/",
       "category": "observance",
-      "tags": [],
+      "tags": [
+        "open-access"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -14730,7 +15152,10 @@
       "year": 2006,
       "url": "https://en.wikipedia.org/wiki/Firefox_2",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "firefox",
+        "mozilla"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -14775,7 +15200,8 @@
       "category": "founding",
       "tags": [
         "lpi",
-        "certification"
+        "certification",
+        "linux"
       ],
       "people": [],
       "source": "Research: Wikipedia and organisation sources",
@@ -14800,7 +15226,9 @@
       "year": 1994,
       "url": "https://www.netbsd.org/releases/formal-1.0",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "netbsd"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -14847,7 +15275,8 @@
       "url": "https://anniv.co/open-business.html",
       "category": "milestone",
       "tags": [
-        "open-business"
+        "open-business",
+        "redhat"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -14893,7 +15322,7 @@
       "category": "birthday",
       "url": "https://en.wikipedia.org/wiki/Daniel_J._Bernstein",
       "tags": [
-        "crypto",
+        "cryptography",
         "qmail"
       ],
       "people": [
@@ -14919,7 +15348,8 @@
       "category": "milestone",
       "tags": [
         "free-culture",
-        "open-data"
+        "open-data",
+        "wikimedia"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -14960,7 +15390,10 @@
       "year": 1994,
       "url": "https://en.wikipedia.org/wiki/Red_Hat_Linux",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "linux",
+        "redhat"
+      ],
       "people": [],
       "source": "Wikidata",
       "id": "10-31-red-hat-linux-first-released",
@@ -15043,7 +15476,8 @@
       "url": "https://anniv.co/free-culture.html",
       "category": "milestone",
       "tags": [
-        "free-culture"
+        "free-culture",
+        "creative-commons"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -15133,9 +15567,12 @@
       "url": "https://anniv.co/open-business.html",
       "category": "milestone",
       "tags": [
-        "open-business"
+        "open-business",
+        "hashicorp"
       ],
-      "people": [],
+      "people": [
+        "Armon Dadgar"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "date_precision": "month",
       "image": {
@@ -15176,7 +15613,9 @@
       "tags": [
         "open-web"
       ],
-      "people": [],
+      "people": [
+        "Tim Berners-Lee"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "date_precision": "month"
     },
@@ -15217,7 +15656,9 @@
       "year": 1991,
       "url": "https://en.wikipedia.org/wiki/Vim_(text_editor)",
       "category": "founding",
-      "tags": [],
+      "tags": [
+        "vim"
+      ],
       "people": [],
       "source": "Wikidata",
       "id": "11-02-vim-created",
@@ -15310,7 +15751,8 @@
       "tags": [
         "lawsuit",
         "ai",
-        "licence"
+        "licence",
+        "github"
       ],
       "people": [],
       "source": "Research: Wikipedia, court and press sources",
@@ -15330,7 +15772,8 @@
       "tags": [
         "gfdl",
         "licence",
-        "documentation"
+        "documentation",
+        "gnu"
       ],
       "people": [],
       "source": "Research: Wikipedia, court and press sources",
@@ -15356,7 +15799,8 @@
       "url": "https://anniv.co/open-business.html",
       "category": "milestone",
       "tags": [
-        "open-business"
+        "open-business",
+        "suse"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -15379,7 +15823,8 @@
       "url": "https://www.acm.org/education/otd-in-computing-history",
       "category": "milestone",
       "tags": [
-        "android"
+        "android",
+        "google"
       ],
       "people": [],
       "source": "ACM On This Day in Computing History",
@@ -15440,7 +15885,8 @@
       "url": "https://anniv.co/linux.html",
       "category": "milestone",
       "tags": [
-        "linux"
+        "linux",
+        "fedora"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -15463,7 +15909,10 @@
       "year": 2009,
       "url": "https://incubator.apache.org/projects/subversion.html",
       "category": "founding",
-      "tags": [],
+      "tags": [
+        "subversion",
+        "apache"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -15535,9 +15984,12 @@
       "url": "https://anniv.co/free-culture.html",
       "category": "milestone",
       "tags": [
-        "free-culture"
+        "free-culture",
+        "wikimedia"
       ],
-      "people": [],
+      "people": [
+        "Daniel Alston"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "image": {
         "src": "images/events/wikinews-logo-en-e1b6.webp",
@@ -15557,7 +16009,10 @@
       "year": 2004,
       "url": "https://en.wikipedia.org/wiki/Firefox_version_history",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "firefox",
+        "mozilla"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -15579,7 +16034,8 @@
       "url": "https://anniv.co/open-business.html",
       "category": "milestone",
       "tags": [
-        "open-business"
+        "open-business",
+        "google"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -15655,7 +16111,8 @@
       "category": "release",
       "tags": [
         "programming-language",
-        "go"
+        "go",
+        "google"
       ],
       "people": [
         "Robert Griesemer",
@@ -15761,7 +16218,9 @@
       "year": 2019,
       "url": "https://www.datacenterknowledge.com/open-source/githubs-arctic-vault-makes-sure-open-source-code-survives-apocalypse",
       "category": "milestone",
-      "tags": [],
+      "tags": [
+        "github"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -15864,7 +16323,9 @@
       "tags": [
         "lawsuit",
         "copyright",
-        "api"
+        "api",
+        "oracle",
+        "google"
       ],
       "people": [],
       "source": "Research: Wikipedia, court and press sources",
@@ -15910,7 +16371,9 @@
       "tags": [
         "open-web"
       ],
-      "people": [],
+      "people": [
+        "Tim Berners-Lee"
+      ],
       "source": "Open Anniversary (anniv.co)"
     },
     {
@@ -15967,7 +16430,9 @@
       "tags": [
         "agpl",
         "licence",
-        "copyleft"
+        "copyleft",
+        "gpl",
+        "gnu"
       ],
       "people": [],
       "source": "Research: Wikipedia, court and press sources",
@@ -16091,7 +16556,8 @@
       "category": "conference",
       "tags": [
         "conference",
-        "asia"
+        "asia",
+        "gnome"
       ],
       "people": [],
       "date_verified": true,
@@ -16211,7 +16677,8 @@
       "category": "founding",
       "tags": [
         "fsfla",
-        "foundation"
+        "foundation",
+        "fsf"
       ],
       "people": [],
       "source": "Research: Wikipedia and organisation sources",
@@ -16237,7 +16704,8 @@
       "url": "https://anniv.co/free-culture.html",
       "category": "milestone",
       "tags": [
-        "free-culture"
+        "free-culture",
+        "wikimedia"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -16284,7 +16752,9 @@
       "year": 2007,
       "url": "https://en.wikipedia.org/wiki/Open_Source_Developers%27_Conference",
       "category": "conference",
-      "tags": [],
+      "tags": [
+        "conference"
+      ],
       "people": [],
       "date_verified": true
     },
@@ -16392,7 +16862,9 @@
       "year": 2005,
       "url": "https://en.wikipedia.org/wiki/Sabayon_Linux",
       "category": "founding",
-      "tags": [],
+      "tags": [
+        "linux"
+      ],
       "people": [],
       "source": "Wikidata",
       "id": "11-28-sabayon-linux-created",
@@ -16415,7 +16887,9 @@
       "year": 2005,
       "url": "https://en.wikipedia.org/wiki/FOSS.IN",
       "category": "conference",
-      "tags": [],
+      "tags": [
+        "conference"
+      ],
       "people": [],
       "date_verified": true
     },
@@ -16458,9 +16932,14 @@
       "url": "https://anniv.co/free-culture.html",
       "category": "milestone",
       "tags": [
-        "free-culture"
+        "free-culture",
+        "wikipedia",
+        "creative-commons",
+        "wikimedia"
       ],
-      "people": [],
+      "people": [
+        "Jimmy Wales"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "image": {
         "src": "images/events/wikipedia-logo-v2-52bc.webp",
@@ -16506,9 +16985,12 @@
       "url": "https://anniv.co/open-knowledge.html",
       "category": "milestone",
       "tags": [
-        "open-knowledge"
+        "open-knowledge",
+        "project-gutenberg"
       ],
-      "people": [],
+      "people": [
+        "Michael S. Hart"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "date_precision": "month"
     },
@@ -16859,7 +17341,8 @@
       "tags": [
         "programming-language",
         "javascript",
-        "open-web"
+        "open-web",
+        "netscape"
       ],
       "people": [
         "Brendan Eich"
@@ -16991,7 +17474,10 @@
       "tags": [
         "open-data"
       ],
-      "people": [],
+      "people": [
+        "Aaron Swartz",
+        "Lawrence Lessig"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "image": {
         "src": "images/events/lod-2d0e.webp",
@@ -17014,7 +17500,8 @@
       "tags": [
         "yggdrasil",
         "linux",
-        "distribution"
+        "distribution",
+        "gnu"
       ],
       "people": [],
       "source": "Research: Wikipedia and project sources",
@@ -17218,7 +17705,9 @@
       "tags": [
         "lawsuit",
         "gpl",
-        "enforcement"
+        "enforcement",
+        "cisco",
+        "fsf"
       ],
       "people": [],
       "source": "Research: Wikipedia, court and press sources",
@@ -17243,7 +17732,9 @@
       "year": 2016,
       "url": "https://kubernetes.io/blog/2016/12/Kubernetes-1-5-Supporting-Production-Workloads/",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "kubernetes"
+      ],
       "people": [],
       "date_verified": true,
       "image": {
@@ -17267,7 +17758,10 @@
       "tags": [
         "free-culture"
       ],
-      "people": [],
+      "people": [
+        "Daniel Alston",
+        "Larry Sanger"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "image": {
         "src": "images/events/wiktionaryen-eea7.webp",
@@ -17334,7 +17828,9 @@
       "year": 2009,
       "url": "https://en.wikipedia.org/wiki/CoffeeScript",
       "category": "founding",
-      "tags": [],
+      "tags": [
+        "programming-language"
+      ],
       "people": [],
       "source": "Wikidata",
       "id": "12-13-coffeescript-created",
@@ -17410,7 +17906,9 @@
       "year": 1998,
       "url": "https://en.wikipedia.org/wiki/Apache_JMeter",
       "category": "founding",
-      "tags": [],
+      "tags": [
+        "apache"
+      ],
       "people": [],
       "source": "Wikidata",
       "id": "12-15-apache-jmeter-created",
@@ -17470,7 +17968,7 @@
       "category": "release",
       "tags": [
         "godot",
-        "games",
+        "game",
         "game-engine"
       ],
       "people": [
@@ -17497,7 +17995,8 @@
       "url": "https://anniv.co/free-culture.html",
       "category": "milestone",
       "tags": [
-        "free-culture"
+        "free-culture",
+        "creative-commons"
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)",
@@ -17537,7 +18036,10 @@
       "year": 1987,
       "url": "https://en.wikipedia.org/wiki/Perl",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "perl",
+        "programming-language"
+      ],
       "people": [],
       "source": "Wikidata",
       "id": "12-18-perl-first-released",
@@ -17560,9 +18062,12 @@
       "url": "https://anniv.co/free-culture.html",
       "category": "milestone",
       "tags": [
-        "free-culture"
+        "free-culture",
+        "creative-commons"
       ],
-      "people": [],
+      "people": [
+        "Lawrence Lessig"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "image": {
         "src": "images/events/cc-logo-circle-442e.webp",
@@ -17581,7 +18086,9 @@
       "year": 1997,
       "url": "https://en.wikipedia.org/wiki/GNU_Privacy_Guard",
       "category": "founding",
-      "tags": [],
+      "tags": [
+        "gnu"
+      ],
       "people": [],
       "source": "Wikidata",
       "id": "12-20-gnu-privacy-guard-created",
@@ -17781,7 +18288,8 @@
       "tags": [
         "doom",
         "id-software",
-        "source-release"
+        "source-release",
+        "linux"
       ],
       "people": [],
       "source": "Research: Wikipedia and project sources",
@@ -17861,7 +18369,9 @@
       "tags": [
         "open-web"
       ],
-      "people": [],
+      "people": [
+        "Robert Cailliau"
+      ],
       "source": "Open Anniversary (anniv.co)",
       "image": {
         "src": "images/events/nextcube-first-webserver-3899.webp",
@@ -17998,7 +18508,8 @@
       "tags": [
         "doom",
         "id-software",
-        "source-release"
+        "source-release",
+        "linux"
       ],
       "people": [],
       "source": "Research: Wikipedia and project sources",

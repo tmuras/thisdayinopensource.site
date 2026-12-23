@@ -107,7 +107,7 @@ export default function App({ initialRoute }: { initialRoute: Route }) {
         <p>Open Source Calendarium, a tribute to the people and projects behind open source.</p>
         <p>
           Get each day’s events in your calendar app: <a href={`webcal://${new URL(SITE_URL).host}/calendar.ics`}>subscribe</a> or{' '}
-          <a href={assetHref('calendar.ics')} download>download</a>. Or follow the <a href={assetHref('feed.php')}>RSS feed</a>.
+          <a href={assetHref('calendar.ics')} download>download</a>. Or follow the <a href={assetHref('feed.xml')}>RSS feed</a>.
         </p>
         <p><a href={topicsHref()}>Topics and people</a> · <a href={aboutHref()}>Sources and credits</a></p>
       </footer>

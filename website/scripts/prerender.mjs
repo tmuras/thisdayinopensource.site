@@ -1,5 +1,5 @@
-// Runs after `vite build`: writes one HTML page per day, topic and person, plus the calendar, feed data and sitemap into dist/.
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+// Runs after `vite build`: writes one HTML page per day, topic and person, plus the calendar, RSS feeds and sitemap into dist/.
+import { mkdirSync, readFileSync, utimesSync, writeFileSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 
@@ -25,6 +25,20 @@ for (const { meta, html } of pages) {
   writeFileSync(resolve(dir, 'index.html'), page)
 }
 writeFileSync(resolve(dist, 'calendar.ics'), app.buildIcs(now))
-writeFileSync(resolve(dist, 'feed-days.json'), JSON.stringify(app.buildFeedDays(now.getFullYear())))
+
+// public/.htaccess answers /feed.xml with the file for today. Each file is dated on its own day, because feed readers
+// ask "changed since?" and a shared build date would hide the new day. The build's minutes and seconds
+// are added so that rsync notices an edit that keeps the size.
+const feeds = app.buildDailyFeeds(now)
+mkdirSync(resolve(dist, 'feeds'), { recursive: true })
+for (const { key, date, xml } of feeds) {
+  const file = resolve(dist, 'feeds', `${key}.xml`)
+  writeFileSync(file, xml)
+  const mtime = new Date(date.getTime() + (now.getTime() % 3_600_000))
+  utimesSync(file, mtime, mtime)
+}
+// For servers that ignore .htaccess: the feed as of the build.
+writeFileSync(resolve(dist, 'feed.xml'), feeds[1].xml)
+
 writeFileSync(resolve(dist, 'sitemap.xml'), app.buildSitemap())
-console.log(`wrote ${pages.length} pages, calendar.ics, feed-days.json and sitemap.xml`)
+console.log(`wrote ${pages.length} pages, ${feeds.length} daily feeds, calendar.ics and sitemap.xml`)

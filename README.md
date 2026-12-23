@@ -26,3 +26,17 @@ cd website
 npm install
 npm run dev
 ```
+
+## Daily post
+
+`.github/workflows/daily-post.yml` can post each day's events to Mastodon and Bluesky at 08:17 UTC. It is off until you set it up under Settings → Secrets and variables → Actions:
+
+| Kind | Name | Value |
+|---|---|---|
+| Variable | `MASTODON_URL` | Your server, such as `https://mastodon.social` |
+| Secret | `MASTODON_TOKEN` | Access token with `read:accounts`, `read:statuses` and `write:statuses` |
+| Variable | `BLUESKY_HANDLE` | Your handle, such as `name.bsky.social` |
+| Secret | `BLUESKY_APP_PASSWORD` | An app password, not your main password |
+| Variable | `DAILY_POST` | `on` starts the schedule |
+
+You can use one network or both. To see the text without posting, run the workflow by hand from the Actions tab, or run `npm run build && node scripts/daily-post.mjs` in `website/`. GitHub pauses schedules in public repositories after 60 days without activity.

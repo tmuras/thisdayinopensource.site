@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { ALL_EVENTS, anniversaryYears, buildIndex, eventsOn, monthOnlyEvents, nearbyEvents, yearsAgoLabel } from './events'
 import { dayDistance, isValidDay, shiftDay } from './dates'
-import { buildIcs, buildPost, dayMeta, foldIcs, headTags } from './feeds'
+import { buildDailyFeeds, buildIcs, buildPost, buildRss, dayMeta, foldIcs, headTags } from './feeds'
 import { legacyHashHref, parsePath } from './route'
 import { buildSearchIndex, searchEvents } from './search'
 import { TOPICS, buildTopics, findTopic, slugify, topicsOf } from './topics'
@@ -125,6 +125,25 @@ describe('feeds', () => {
   it('folds without losing text', () => {
     const line = 'é😀x'.repeat(50)
     expect(foldIcs(line).replaceAll('\r\n ', '')).toBe(line)
+  })
+  it('lists the last seven days that have events, newest first, across the year end', () => {
+    const xml = buildRss(new Date('2027-01-02T00:00:00Z'), (m, d) =>
+      (m === 1 && d === 2) || (m === 12 && (d === 27 || d === 26)) ? [ev({ title: 'A & <b>' }), ev({})] : [])
+    expect(xml.match(/<guid[^>]*>[^<]*/g)).toEqual([
+      '<guid isPermaLink="false">https://thisdayinopensource.site/01-02/2027',
+      '<guid isPermaLink="false">https://thisdayinopensource.site/12-27/2026',
+    ])
+    expect(xml).toContain('<title>2 January: A &amp; &lt;b&gt; and 1 more</title>')
+    expect(xml).toContain('<pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>')
+    expect(xml).toContain('&lt;h3&gt;2000: A &amp;amp; &amp;lt;b&amp;gt;&lt;/h3&gt;')
+  })
+  it('writes a feed for every day of the coming year, starting yesterday', () => {
+    const feeds = buildDailyFeeds(new Date('2026-12-23T09:00:00Z'))
+    expect(feeds).toHaveLength(365)
+    expect([feeds[0]!.key, feeds[1]!.key, feeds.at(-1)!.key]).toEqual(['12-22', '12-23', '12-21'])
+    expect(feeds[1]!.xml).toContain('/12-23/2026</guid>')
+    const leap = buildDailyFeeds(new Date('2027-12-23T09:00:00Z'))
+    expect(new Set(leap.map((f) => f.key)).size).toBe(366)
   })
   it('escapes page metadata and uses the event picture', () => {
     const image = { src: 'images/a.jpg', alt: '', credit: '', source_url: '', license_url: '' }

@@ -1,4 +1,4 @@
-// Text built once per release: page metadata, the calendar feed, the RSS data and the sitemap.
+// Text built once per release: page metadata, the calendar feed, the RSS feeds and the sitemap.
 import type { CalendarEvent } from '../types'
 import { MONTH_NAMES, dayKey, daysInMonth } from './dates'
 import { eventsOn } from './events'
@@ -142,19 +142,51 @@ export function buildIcs(now: Date, getEvents = (m: number, d: number) => events
   return lines.map(foldIcs).join('\r\n') + '\r\n'
 }
 
-/** Data for `public/feed.php`, which picks the entries for the last few days. */
-export function buildFeedDays(refYear: number): Record<string, { title: string; html: string }> {
-  const out: Record<string, { title: string; html: string }> = {}
-  for (const { month, day } of allDays()) {
-    const events = eventsOn(month, day, refYear)
-    if (events.length === 0) continue
+const RSS_DAYS = 7
+const DAY_MS = 24 * 60 * 60 * 1000
+
+/** The RSS feed as it should read on `date` (midnight UTC): one entry for each of the last seven days with events. */
+export function buildRss(date: Date, getEvents = eventsOn): string {
+  const items: string[] = []
+  for (let i = 0; i < RSS_DAYS; i++) {
+    const d = new Date(date.getTime() - i * DAY_MS)
+    const [year, month, day] = [d.getUTCFullYear(), d.getUTCMonth() + 1, d.getUTCDate()]
+    const events = getEvents(month, day, year)
+    const first = events[0]
+    if (!first) continue
+    const url = `${SITE_URL}/${dayKey(month, day)}/`
     const more = events.length > 1 ? ` and ${events.length - 1} more` : ''
-    out[dayKey(month, day)] = {
-      title: `${dayName(month, day)}: ${events[0]!.title}${more}`,
-      html: events
-        .map((e) => `<h3>${e.year}: ${escapeHtml(e.title)}</h3><p>${escapeHtml(e.summary)}</p>`)
-        .join(''),
-    }
+    const html = events.map((e) => `<h3>${e.year}: ${escapeHtml(e.title)}</h3><p>${escapeHtml(e.summary)}</p>`).join('')
+    items.push(
+      `<item><title>${escapeHtml(`${dayName(month, day)}: ${first.title}${more}`)}</title><link>${url}</link>` +
+        // The year keeps the entry new when the day comes round again.
+        `<guid isPermaLink="false">${url}${year}</guid><pubDate>${d.toUTCString()}</pubDate>` +
+        `<description>${escapeHtml(html)}</description></item>`,
+    )
+  }
+  return [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>',
+    `<title>This day in open source</title><link>${SITE_URL}/</link>`,
+    '<description>Open source history for each day.</description><language>en</language>',
+    `<atom:link href="${SITE_URL}/feed.xml" rel="self" type="application/rss+xml"/>`,
+    ...items,
+    '</channel></rss>', '',
+  ].join('\n')
+}
+
+/**
+ * The feed for each day of the coming year. `public/.htaccess` serves the one for today, so the feed moves on
+ * without a rebuild. It starts a day early because the server's clock may be behind UTC.
+ */
+export function buildDailyFeeds(now: Date): { key: string; date: Date; xml: string }[] {
+  const start = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()) - DAY_MS
+  const end = new Date(start)
+  end.setUTCFullYear(end.getUTCFullYear() + 1)
+  const out = []
+  for (let t = start; t < end.getTime(); t += DAY_MS) {
+    const date = new Date(t)
+    out.push({ key: dayKey(date.getUTCMonth() + 1, date.getUTCDate()), date, xml: buildRss(date) })
   }
   return out
 }

@@ -6,7 +6,7 @@ import { SITE_DESCRIPTION, SITE_NAME, allDays, dayMeta, topicMeta, type PageMeta
 import { TOPICS } from './lib/topics'
 import type { Route } from './types'
 
-export { buildFeedDays, buildIcs, buildPost, buildSitemap, escapeHtml, headTags } from './lib/feeds'
+export { buildDailyFeeds, buildIcs, buildPost, buildSitemap, escapeHtml, headTags } from './lib/feeds'
 
 export interface Page {
   meta: PageMeta
