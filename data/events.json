@@ -18443,6 +18443,36 @@
       "id": "12-17-hyperledger-project-announced"
     },
     {
+      "id": "12-17-anthropic-releases-rattle",
+      "month": 12,
+      "day": 17,
+      "title": "Anthropic releases Rattle",
+      "summary": "Anthropic published Rattle, a Rust-like programming language in which developers write proofs that their code does what it should, checked down to the bytes of the finished program. It was released under the Apache 2.0 licence as a research preview, with known holes and a note that it is \"not maintained and not accepting contributions\". The release also includes a formal model of an x86 processor, complete enough to boot Linux and run Doom.",
+      "event_date": "2026-12-17",
+      "year": 2026,
+      "url": "https://github.com/anthropics/rattle",
+      "category": "release",
+      "tags": [
+        "ai",
+        "apache",
+        "programming-language",
+        "rust"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "The repository's only commit, \"Initial release\", is dated 17 December 2026 at 18:59 UTC",
+      "links": [
+        {
+          "url": "https://news.ycombinator.com/item?id=50953345",
+          "title": "Discussion on Hacker News",
+          "kind": "article"
+        }
+      ],
+      "related": [
+        "07-07-rust-first-released"
+      ]
+    },
+    {
       "month": 12,
       "day": 18,
       "title": "Perl first released",
