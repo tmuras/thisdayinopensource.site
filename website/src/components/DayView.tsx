@@ -1,10 +1,12 @@
 import { MONTH_NAMES, today } from '../lib/dates'
 import { CATEGORY_LABELS, CATEGORY_ORDER, eventsOn, monthOnlyEvents, nearbyEvents } from '../lib/events'
+import { dayMeta } from '../lib/feeds'
 import { dayHref } from '../lib/route'
 import type { Category } from '../types'
 import DayNav from './DayNav'
 import EventCard from './EventCard'
 import MonthGrid from './MonthGrid'
+import ShareButton from './ShareButton'
 
 interface Props {
   month: number
@@ -24,6 +26,7 @@ export default function DayView({ month, day, hidden, onToggle, onClear, onGo }:
   const present = CATEGORY_ORDER.filter((c) => all.some((e) => e.category === c))
   const nearby = all.length === 0 ? nearbyEvents(month, day, t.year) : []
   const monthly = monthOnlyEvents(month)
+  const meta = dayMeta(month, day, all)
 
   return (
     <div className="day-layout">
@@ -37,6 +40,7 @@ export default function DayView({ month, day, hidden, onToggle, onClear, onGo }:
             {isToday && <span className="today-tag">Today</span>}
             {all.length === 0 ? 'Nothing recorded for this day yet' : `${all.length} ${all.length === 1 ? 'event' : 'events'} on this day`}
           </p>
+          <ShareButton key={meta.path} path={meta.path} title={meta.title} />
         </div>
 
         {present.length > 1 && (

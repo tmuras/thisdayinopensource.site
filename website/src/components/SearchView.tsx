@@ -1,13 +1,11 @@
 import { useMemo, useState } from 'react'
-import { MONTH_NAMES, today } from '../lib/dates'
 import { searchEvents } from '../lib/search'
-import { dayHref, searchHref } from '../lib/route'
-import EventCard from './EventCard'
+import { searchHref } from '../lib/route'
+import EventList from './EventList'
 
 export default function SearchView({ initialQuery }: { initialQuery: string }) {
   const [query, setQuery] = useState(initialQuery)
   const results = useMemo(() => searchEvents(query), [query])
-  const t = today()
 
   const onChange = (value: string) => {
     setQuery(value)
@@ -29,18 +27,7 @@ export default function SearchView({ initialQuery }: { initialQuery: string }) {
           : results.length === 0 ? 'No events found.'
           : `${results.length} ${results.length === 1 ? 'event' : 'events'}, best match first`}
       </p>
-      <div className="cards">
-        {results.map((e) => (
-          <div key={e.id}>
-            <EventCard event={e} refYear={t.year} showDate />
-            <p className="search-day">
-              <a href={dayHref(e.month, e.day)}>
-                {e.date_precision === 'month' ? `See ${MONTH_NAMES[e.month - 1]}` : `See ${e.day} ${MONTH_NAMES[e.month - 1]}`}
-              </a>
-            </p>
-          </div>
-        ))}
-      </div>
+      <EventList events={results} />
     </section>
   )
 }

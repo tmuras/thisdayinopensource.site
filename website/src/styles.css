@@ -135,6 +135,7 @@ button.link { background: none; border: 0; padding: 0; min-height: 0; color: var
 .card-image .caption { color: var(--ink); }
 .card-image figcaption { font-size: 0.8rem; color: var(--muted); margin-top: 4px; }
 .card-foot { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: center; margin-top: 10px; font-size: 0.88rem; }
+.card p.card-topics { margin-top: 6px; font-size: 0.88rem; }
 .verified { color: var(--muted); cursor: help; }
 .card.cat-memorial { border-left-style: double; }
 
@@ -170,6 +171,14 @@ button.link { background: none; border: 0; padding: 0; min-height: 0; color: var
 .dcount { font-size: 0.45rem; letter-spacing: 1px; color: var(--accent); height: 8px; }
 .month-grid a[aria-current='date'] .dcount { color: var(--accent-ink); }
 @media (max-width: 860px) { .month-grid { position: static; } }
+
+/* sharing, topics and people */
+.day-head p.share, .share { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 0 0 16px; overflow-wrap: anywhere; }
+.topic { max-width: 760px; padding-top: 12px; }
+.topic h1 { font-family: var(--serif); font-size: 2.4rem; }
+.topic h2 { margin: 28px 0 8px; font-size: 1.25rem; }
+.topic-list { list-style: none; padding: 0; margin: 0; columns: 3 200px; column-gap: 24px; }
+.topic-list li { padding: 5px 0; break-inside: avoid; }
 
 /* about */
 .about { max-width: 680px; padding-top: 12px; }

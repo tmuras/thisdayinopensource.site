@@ -1,4 +1,4 @@
-// Runs after `vite build`: writes one HTML page per day plus the calendar, feed data and sitemap into dist/.
+// Runs after `vite build`: writes one HTML page per day, topic and person, plus the calendar, feed data and sitemap into dist/.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'

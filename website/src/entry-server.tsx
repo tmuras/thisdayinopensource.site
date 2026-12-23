@@ -2,10 +2,11 @@
 import { renderToString } from 'react-dom/server'
 import App from './App'
 import { eventsOn } from './lib/events'
-import { SITE_DESCRIPTION, SITE_NAME, allDays, dayMeta, type PageMeta } from './lib/feeds'
+import { SITE_DESCRIPTION, SITE_NAME, allDays, dayMeta, topicMeta, type PageMeta } from './lib/feeds'
+import { TOPICS } from './lib/topics'
 import type { Route } from './types'
 
-export { buildFeedDays, buildIcs, buildSitemap, escapeHtml, headTags } from './lib/feeds'
+export { buildFeedDays, buildIcs, buildPost, buildSitemap, escapeHtml, headTags } from './lib/feeds'
 
 export interface Page {
   meta: PageMeta
@@ -26,6 +27,14 @@ export function buildPages(refYear: number): Page[] {
       meta: { title: `Search · ${SITE_NAME}`, description: 'Search open source history by title, person, tag or summary.', path: '/search/' },
       html: render({ page: 'search', query: '', ...extra }),
     },
+    {
+      meta: { title: `Topics and people · ${SITE_NAME}`, description: 'Browse open source history by topic or person, from Linux and the GPL to Linus Torvalds.', path: '/topics/' },
+      html: render({ page: 'topics', ...extra }),
+    },
+    ...[...TOPICS.topics, ...TOPICS.people].map((t) => ({
+      meta: topicMeta(t),
+      html: render({ page: t.kind, slug: t.slug, ...extra }),
+    })),
     ...allDays().map(({ month, day }) => ({
       meta: dayMeta(month, day, eventsOn(month, day, refYear)),
       html: render({ page: 'day', month, day }),

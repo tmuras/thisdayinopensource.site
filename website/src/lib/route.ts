@@ -5,7 +5,8 @@ import type { Route } from '../types'
 export const BASE = import.meta.env.BASE_URL
 
 /**
- * `/` is today, `/10-16/` a day, `/about/` the about page and `/search/?q=text` a search.
+ * `/` is today, `/10-16/` a day, `/about/` the about page, `/search/?q=text` a search,
+ * `/topics/` the list of topics, `/topics/linux/` a topic and `/people/linus-torvalds/` a person.
  * Returns null for any other path, such as a file under `public/`.
  */
 export function parsePath(pathname: string, search = '', now: Date = new Date(), base: string = BASE): Route | null {
@@ -17,6 +18,9 @@ export function parsePath(pathname: string, search = '', now: Date = new Date(),
   if (path === 'search') {
     return { page: 'search', month: t.month, day: t.day, query: new URLSearchParams(search).get('q') ?? '' }
   }
+  if (path === 'topics') return { page: 'topics', month: t.month, day: t.day }
+  const s = /^(topics|people)\/([a-z0-9-]+)$/.exec(path)
+  if (s) return { page: s[1] === 'topics' ? 'topic' : 'person', month: t.month, day: t.day, slug: s[2] }
   const m = /^(\d{2})-(\d{2})$/.exec(path)
   if (m && isValidDay(Number(m[1]), Number(m[2]))) return { page: 'day', month: Number(m[1]), day: Number(m[2]) }
   return null
@@ -44,6 +48,14 @@ export function dayHref(month: number, day: number): string {
 
 export function aboutHref(): string {
   return `${BASE}about/`
+}
+
+export function topicsHref(): string {
+  return `${BASE}topics/`
+}
+
+export function topicHref(kind: 'topic' | 'person', slug: string): string {
+  return `${BASE}${kind === 'topic' ? 'topics' : 'people'}/${slug}/`
 }
 
 export function searchHref(query = ''): string {

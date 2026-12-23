@@ -3,9 +3,12 @@ import About from './components/About'
 import DayView from './components/DayView'
 import Header from './components/Header'
 import SearchView from './components/SearchView'
+import TopicView from './components/TopicView'
+import TopicsView from './components/TopicsView'
 import { MONTH_NAMES, shiftDay } from './lib/dates'
-import { SITE_URL } from './lib/feeds'
-import { BASE, aboutHref, assetHref, dayHref, parsePath } from './lib/route'
+import { SITE_NAME, SITE_URL } from './lib/feeds'
+import { BASE, aboutHref, assetHref, dayHref, parsePath, topicsHref } from './lib/route'
+import { findTopic } from './lib/topics'
 import type { Category, Route } from './types'
 
 export default function App({ initialRoute }: { initialRoute: Route }) {
@@ -43,12 +46,13 @@ export default function App({ initialRoute }: { initialRoute: Route }) {
   }, [navigate])
 
   useEffect(() => {
-    document.title =
-      route.page === 'about'
-        ? 'About · Open Source Calendarium'
-        : route.page === 'search'
-        ? 'Search · Open Source Calendarium'
-        : `${route.day} ${MONTH_NAMES[route.month - 1]} · Open Source Calendarium`
+    const name =
+      route.page === 'about' ? 'About'
+      : route.page === 'search' ? 'Search'
+      : route.page === 'topics' ? 'Topics and people'
+      : route.page === 'day' ? `${route.day} ${MONTH_NAMES[route.month - 1]}`
+      : findTopic(route.page, route.slug ?? '')?.name ?? 'Page not found'
+    document.title = `${name} · ${SITE_NAME}`
     // Browsers share the canonical address, so keep it in step with the view.
     const path = window.location.pathname
     document.querySelector('link[rel="canonical"]')?.setAttribute('href', `${SITE_URL}/${path.slice(BASE.length)}`)
@@ -91,6 +95,10 @@ export default function App({ initialRoute }: { initialRoute: Route }) {
           <About />
         ) : route.page === 'search' ? (
           <SearchView initialQuery={route.query ?? ''} />
+        ) : route.page === 'topics' ? (
+          <TopicsView />
+        ) : route.page === 'topic' || route.page === 'person' ? (
+          <TopicView kind={route.page} slug={route.slug ?? ''} />
         ) : (
           <DayView month={route.month} day={route.day} hidden={hidden} onToggle={toggle} onClear={() => setHidden(new Set())} onGo={go} />
         )}
@@ -101,7 +109,7 @@ export default function App({ initialRoute }: { initialRoute: Route }) {
           Get each day’s events in your calendar app: <a href={`webcal://${new URL(SITE_URL).host}/calendar.ics`}>subscribe</a> or{' '}
           <a href={assetHref('calendar.ics')} download>download</a>. Or follow the <a href={assetHref('feed.php')}>RSS feed</a>.
         </p>
-        <p><a href={aboutHref()}>Sources and credits</a></p>
+        <p><a href={topicsHref()}>Topics and people</a> · <a href={aboutHref()}>Sources and credits</a></p>
       </footer>
     </>
   )

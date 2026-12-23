@@ -2,6 +2,7 @@
 import type { CalendarEvent } from '../types'
 import { MONTH_NAMES, dayKey, daysInMonth } from './dates'
 import { eventsOn } from './events'
+import { TOPICS, type Topic } from './topics'
 
 export const SITE_URL = 'https://thisdayinopensource.site'
 export const SITE_NAME = 'Open Source Calendarium'
@@ -43,6 +44,40 @@ export function dayMeta(month: number, day: number, events: CalendarEvent[]): Pa
     path: `/${dayKey(month, day)}/`,
     image: events.find((e) => e.image)?.image?.src,
   }
+}
+
+export function topicMeta({ kind, slug, name, events }: Topic): PageMeta {
+  return {
+    title: `${name} in open source history · ${SITE_NAME}`,
+    description: truncate(`${events.length} events: ${events.map((e) => `${e.title} (${e.year})`).join(', ')}.`, 200),
+    path: `/${kind === 'topic' ? 'topics' : 'people'}/${slug}/`,
+    image: events.find((e) => e.image)?.image?.src,
+  }
+}
+
+/**
+ * Text for the daily post: as many events as fit, then the link and a hashtag.
+ * The limit counts characters as people see them, which is how Bluesky counts.
+ */
+export function buildPost(
+  month: number, day: number, refYear: number, limit = 300, events = eventsOn(month, day, refYear),
+): { text: string; url: string; title: string } | null {
+  if (events.length === 0) return null
+  const url = `${SITE_URL}/${dayKey(month, day)}/`
+  const title = `${dayName(month, day)} in open source history`
+  const segmenter = new Intl.Segmenter('en')
+  const length = (s: string) => [...segmenter.segment(s)].length
+  const compose = (n: number) => {
+    // The best events are picked first, then shown oldest first.
+    const lines = events.slice(0, n).sort((a, b) => a.year - b.year).map((e) => `• ${e.year}: ${e.title}`)
+    const rest = events.length - n
+    if (rest > 0) lines.push(`…and ${rest} more`)
+    return `${title}:\n\n${lines.join('\n')}\n\n${url}\n#OpenSource`
+  }
+  let n = events.length
+  while (n > 1 && length(compose(n)) > limit) n--
+  const text = compose(n)
+  return { text: length(text) <= limit ? text : `${title}\n\n${url}\n#OpenSource`, url, title }
 }
 
 export function headTags(meta: PageMeta): string {
@@ -125,7 +160,8 @@ export function buildFeedDays(refYear: number): Record<string, { title: string; 
 }
 
 export function buildSitemap(): string {
-  const paths = ['/', '/about/', ...allDays().map(({ month, day }) => `/${dayKey(month, day)}/`)]
+  const topics = [...TOPICS.topics, ...TOPICS.people].map((t) => topicMeta(t).path)
+  const paths = ['/', '/about/', '/topics/', ...topics, ...allDays().map(({ month, day }) => `/${dayKey(month, day)}/`)]
   return [
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',

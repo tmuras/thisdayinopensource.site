@@ -52,9 +52,11 @@ export interface ExtraLink {
 }
 
 export interface Route {
-  page: 'day' | 'about' | 'search'
+  page: 'day' | 'about' | 'search' | 'topics' | 'topic' | 'person'
   month: number
   day: number
   /** Search text, for the search page */
   query?: string
+  /** Which topic or person, for their pages */
+  slug?: string
 }

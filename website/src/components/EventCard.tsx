@@ -1,5 +1,6 @@
 import { CATEGORY_LABELS, anniversaryLabel, anniversaryYears, eventById, hostname, yearsAgoLabel } from '../lib/events'
-import { assetHref, dayHref } from '../lib/route'
+import { assetHref, dayHref, topicHref } from '../lib/route'
+import { topicsOf } from '../lib/topics'
 import type { CalendarEvent, ExtraLink } from '../types'
 
 const LINK_ICONS: Record<NonNullable<ExtraLink['kind']>, string> = {
@@ -17,7 +18,8 @@ interface Props {
 
 export default function EventCard({ event, refYear, showDate = false }: Props) {
   const anniversary = anniversaryYears(event, refYear)
-  const dateLabel = new Date(`${event.event_date}T12:00:00Z`).toLocaleDateString('en-GB', {
+  const topics = topicsOf(event)
+  const dateLabel = event.date_precision === 'month' ? `${event.year}, exact day unknown` : new Date(`${event.event_date}T12:00:00Z`).toLocaleDateString('en-GB', {
     day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC',
   })
   return (
@@ -75,6 +77,14 @@ export default function EventCard({ event, refYear, showDate = false }: Props) {
             )
           })}
         </footer>
+        {topics.length > 0 && (
+          <p className="card-topics">
+            <span className="muted">More on: </span>
+            {topics.map((t, i) => (
+              <span key={`${t.kind}:${t.slug}`}>{i > 0 && ', '}<a href={topicHref(t.kind, t.slug)}>{t.name}</a></span>
+            ))}
+          </p>
+        )}
       </div>
     </article>
   )

@@ -1,0 +1,11 @@
+# The build writes one RSS feed per day of the year; /feed.xml is the one for today (server time).
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^feed\.xml$ feeds/%{TIME_MON}-%{TIME_DAY}.xml [L]
+  # The feed's first address
+  RewriteRule ^feed\.php$ https://thisdayinopensource.site/feed.xml [R=301,L]
+</IfModule>
+
+<FilesMatch "^(feed|[0-9][0-9]-[0-9][0-9])\.xml$">
+  ForceType "application/rss+xml; charset=utf-8"
+</FilesMatch>

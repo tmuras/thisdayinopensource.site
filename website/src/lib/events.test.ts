@@ -1,9 +1,10 @@
 import { describe, expect, it } from 'vitest'
 import { ALL_EVENTS, anniversaryYears, buildIndex, eventsOn, monthOnlyEvents, nearbyEvents, yearsAgoLabel } from './events'
 import { dayDistance, isValidDay, shiftDay } from './dates'
-import { buildIcs, dayMeta, foldIcs, headTags } from './feeds'
+import { buildIcs, buildPost, dayMeta, foldIcs, headTags } from './feeds'
 import { legacyHashHref, parsePath } from './route'
 import { buildSearchIndex, searchEvents } from './search'
+import { TOPICS, buildTopics, findTopic, slugify, topicsOf } from './topics'
 import type { CalendarEvent } from '../types'
 
 const ev = (over: Partial<CalendarEvent>): CalendarEvent => ({
@@ -93,6 +94,10 @@ describe('route', () => {
     expect(parsePath('/search/', '?q=free%20software', now)).toMatchObject({ page: 'search', query: 'free software' })
     expect(parsePath('/13-40/', '', now)).toBeNull()
     expect(parsePath('/calendar.ics', '', now)).toBeNull()
+    expect(parsePath('/topics/', '', now)?.page).toBe('topics')
+    expect(parsePath('/topics/open-data/', '', now)).toMatchObject({ page: 'topic', slug: 'open-data' })
+    expect(parsePath('/people/linus-torvalds/', '', now)).toMatchObject({ page: 'person', slug: 'linus-torvalds' })
+    expect(parsePath('/people/', '', now)).toBeNull()
   })
   it('works from a sub-path', () => {
     expect(parsePath('/sub/03-04/', '', now, '/sub/')).toEqual({ page: 'day', month: 3, day: 4 })
@@ -127,6 +132,41 @@ describe('feeds', () => {
     expect(head).toContain('2000: A &quot;quoted&quot; &lt;b&gt;.')
     expect(head).toContain('content="https://thisdayinopensource.site/images/a.jpg"')
     expect(head).toContain('href="https://thisdayinopensource.site/03-05/"')
+  })
+})
+
+describe('topics', () => {
+  it('groups events by tag and person, oldest first, and skips small groups', () => {
+    const events = [2003, 2001, 2002].map((year) =>
+      ev({ id: `e${year}`, year, event_date: `${year}-01-01`, tags: ['gnu', 'memorial', ...(year > 2001 ? ['rare'] : [])], people: year > 2001 ? ['Dave Täht'] : [] }))
+    const index = buildTopics(events)
+    expect(index.topics.map((t) => t.name)).toEqual(['GNU'])
+    expect(findTopic('topic', 'gnu', index)?.events.map((e) => e.year)).toEqual([2001, 2002, 2003])
+    expect(topicsOf(events[0]!, index).map((t) => t.slug)).toEqual(['dave-taht', 'gnu'])
+  })
+  it('has unique, valid addresses in the real data', () => {
+    const all = [...TOPICS.topics, ...TOPICS.people]
+    expect(TOPICS.bySlug.size).toBe(all.length)
+    for (const t of all) expect(t.slug).toMatch(/^[a-z0-9]+(-[a-z0-9]+)*$/)
+    // Two spellings of one name would merge into one page under the first spelling.
+    const names = new Map<string, string>()
+    for (const p of ALL_EVENTS.flatMap((e) => e.people)) expect(names.set(slugify(p), names.get(slugify(p)) ?? p).get(slugify(p))).toBe(p)
+  })
+})
+
+describe('daily post', () => {
+  const length = (s: string) => [...new Intl.Segmenter('en').segment(s)].length
+  it('lists events oldest first and says how many were left out', () => {
+    const many = [1999, 1998, 1997, 1996].map((year) => ev({ year, title: 'x'.repeat(60) }))
+    const post = buildPost(3, 5, 2026, 300, many)!
+    expect(length(post.text)).toBeLessThanOrEqual(300)
+    expect(post.text).toMatch(/1998: x+\n• 1999: x+\n…and 2 more\n\nhttps:\/\/thisdayinopensource\.site\/03-05\/\n#OpenSource$/)
+  })
+  it('fits the limit on every day of the year', () => {
+    for (let m = 1; m <= 12; m++) for (let d = 1; d <= 31; d++) {
+      const post = isValidDay(m, d) ? buildPost(m, d, 2026) : null
+      if (post) expect(length(post.text)).toBeLessThanOrEqual(300)
+    }
   })
 })
 
