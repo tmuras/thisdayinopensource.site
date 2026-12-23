@@ -585,7 +585,15 @@
       "date_note": "The book page says \"1st Edition January 1999\" and gives no day",
       "related": [
         "02-09-bruce-perens-publishes-the-open-source-definition"
-      ]
+      ],
+      "image": {
+        "src": "images/events/tim-o-reilly-2017-38700700672-cropped-5411.webp",
+        "alt": "Tim O'Reilly, whose company published the book",
+        "caption": "Tim O'Reilly, whose company published the book",
+        "credit": "Christopher Michel from San Francisco, USA, CC BY 2.0, via Wikimedia Commons (resized)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tim_O%27Reilly_-_2017_(38700700672)_(cropped).jpg",
+        "license_url": "https://creativecommons.org/licenses/by/2.0"
+      }
     },
     {
       "id": "01-02-7-zip-initial-release",
@@ -1036,7 +1044,14 @@
       "related": [
         "12-23-id-software-releases-linux-doom-source-code",
         "09-07-doom-runs-on-a-pregnancy-test"
-      ]
+      ],
+      "image": {
+        "src": "images/events/pdf-file-icon-e751.webp",
+        "alt": "PDF file icon",
+        "credit": "Adobe Systems and CMetalCore, Public domain, via Wikimedia Commons (resized)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:PDF_file_icon.svg",
+        "license_url": "https://commons.wikimedia.org/wiki/File:PDF_file_icon.svg"
+      }
     },
     {
       "month": 1,
@@ -2085,7 +2100,15 @@
       "date_note": "VideoLAN's 20th anniversary press release",
       "related": [
         "03-30-birthday-of-jean-baptiste-kempf"
-      ]
+      ],
+      "image": {
+        "src": "images/events/vlc-3-0-21-on-debian-kde-837f.webp",
+        "alt": "Screenshot of VLC 3.0.21, a much later version",
+        "caption": "Screenshot of VLC 3.0.21, a much later version",
+        "credit": "The GNOME Project, VLC media player, Blender Foundation, CC BY 4.0, via Wikimedia Commons (resized)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:VLC_3.0.21_on_Debian_-_KDE.png",
+        "license_url": "https://creativecommons.org/licenses/by/4.0"
+      }
     },
     {
       "month": 2,
@@ -2426,7 +2449,15 @@
         "Andrew Kelley"
       ],
       "date_verified": true,
-      "date_note": "Dated 8 February 2016 on the author's blog"
+      "date_note": "Dated 8 February 2016 on the author's blog",
+      "image": {
+        "src": "images/events/zig-logo-2020-7861.webp",
+        "alt": "Zig logo from 2020",
+        "caption": "Zig logo from 2020",
+        "credit": "KeyboardRage, CC BY-SA 4.0, via Wikimedia Commons (resized)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Zig_logo_2020.svg",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "month": 2,
@@ -2625,7 +2656,15 @@
       "date_note": "Archived JetBrains blog post of 14 February 2012",
       "related": [
         "02-15-kotlin-1-0"
-      ]
+      ],
+      "image": {
+        "src": "images/events/kotlin-logo-2025-4791.webp",
+        "alt": "Kotlin's current logo",
+        "caption": "Kotlin's current logo",
+        "credit": "JetBrains s.r.o., Public domain, via Wikimedia Commons (resized)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kotlin_logo_(2025).svg",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Kotlin_logo_(2025).svg"
+      }
     },
     {
       "id": "02-15-adafruit",
@@ -2670,7 +2709,15 @@
       "date_note": "JetBrains blog post of 15 February 2016",
       "related": [
         "02-14-kotlin-open-sourced"
-      ]
+      ],
+      "image": {
+        "src": "images/events/kotlin-logo-2025-4791.webp",
+        "alt": "Kotlin's current logo",
+        "caption": "Kotlin's current logo",
+        "credit": "JetBrains s.r.o., Public domain, via Wikimedia Commons (resized)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kotlin_logo_(2025).svg",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Kotlin_logo_(2025).svg"
+      }
     },
     {
       "month": 2,
@@ -2927,7 +2974,15 @@
       "date_note": "Microsoft press release of 21 February 2008",
       "related": [
         "06-01-ballmer-calls-linux-a-cancer"
-      ]
+      ],
+      "image": {
+        "src": "images/events/aerial-microsoft-west-campus-august-2009-eff4.webp",
+        "alt": "Microsoft's west campus in Redmond in 2009",
+        "caption": "Microsoft's west campus in Redmond in 2009",
+        "credit": "Jelson25, Public domain, via Wikimedia Commons (resized)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_Microsoft_West_Campus_August_2009.jpg",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Aerial_Microsoft_West_Campus_August_2009.jpg"
+      }
     },
     {
       "id": "02-22-openstack-ocata-release",
@@ -4453,7 +4508,14 @@
       "related": [
         "03-28-valkey-announced",
         "05-01-redis-returns-to-open-source"
-      ]
+      ],
+      "image": {
+        "src": "images/events/redis-logo-a28b.webp",
+        "alt": "Redis logo",
+        "credit": "Redis Ltd, Public domain, via Wikimedia Commons (resized)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Redis_logo.svg",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Redis_logo.svg"
+      }
     },
     {
       "id": "03-21-birthday-of-russ-nelson",
@@ -4901,7 +4963,14 @@
       "date_note": "Linux Foundation press release of 28 March 2024",
       "related": [
         "03-20-redis-drops-bsd-licence"
-      ]
+      ],
+      "image": {
+        "src": "images/events/valkey-logo-7d9c.webp",
+        "alt": "Valkey logo",
+        "credit": "Valkey, Public domain, via Wikimedia Commons (resized)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Valkey_logo.svg",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Valkey_logo.svg"
+      }
     },
     {
       "month": 3,
@@ -4979,7 +5048,14 @@
         "Linus Torvalds"
       ],
       "date_verified": true,
-      "date_note": "The announcement says Linux 5.6 came out \"earlier this evening\". It is stamped 30 March, 04:16 in central Europe, which was still 29 March in the Americas"
+      "date_note": "The announcement says Linux 5.6 came out \"earlier this evening\". It is stamped 30 March, 04:16 in central Europe, which was still 29 March in the Americas",
+      "image": {
+        "src": "images/events/logo-of-wireguard-3e70.webp",
+        "alt": "WireGuard logo",
+        "credit": "WireGuard LLC, Public domain, via Wikimedia Commons (resized)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Logo_of_WireGuard.svg",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Logo_of_WireGuard.svg"
+      }
     },
     {
       "id": "03-30-birthday-of-brian-behlendorf",
@@ -5327,7 +5403,14 @@
       ],
       "people": [],
       "date_verified": true,
-      "date_note": "\"A History of Haskell\", by the language's designers, gives 1 April 1990"
+      "date_note": "\"A History of Haskell\", by the language's designers, gives 1 April 1990",
+      "image": {
+        "src": "images/events/logo-of-the-haskell-programming-language-3582.webp",
+        "alt": "Haskell logo",
+        "credit": "Author not stated, Public domain, via Wikimedia Commons (resized)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Haskell_programming_language.svg",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Haskell_programming_language.svg"
+      }
     },
     {
       "month": 4,
@@ -5990,7 +6073,15 @@
       "related": [
         "10-03-doom-source-code-relicensed-under-the-gpl",
         "09-03-librequake-project-starts"
-      ]
+      ],
+      "image": {
+        "src": "images/events/freedoom-0-11-3-83eb.webp",
+        "alt": "Screenshot of Freedoom 0.11.3, a much later version",
+        "caption": "Screenshot of Freedoom 0.11.3, a much later version",
+        "credit": "Hugo Locurcio, BSD, via Wikimedia Commons (resized)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Freedoom_0.11.3.png",
+        "license_url": "https://opensource.org/licenses/bsd-license.php"
+      }
     },
     {
       "id": "04-17-classified-national-security-documents",
@@ -6765,7 +6856,15 @@
       "date_note": "Redis blog post of 1 May 2025",
       "related": [
         "03-20-redis-drops-bsd-licence"
-      ]
+      ],
+      "image": {
+        "src": "images/events/salvatore-sanfilippo-0497.webp",
+        "alt": "Salvatore Sanfilippo, who created Redis",
+        "caption": "Salvatore Sanfilippo, who created Redis",
+        "credit": "dotconferences, CC BY 3.0, via Wikimedia Commons (resized)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Salvatore_Sanfilippo.png",
+        "license_url": "https://creativecommons.org/licenses/by/3.0"
+      }
     },
     {
       "id": "05-02-salesforce-acquires-mulesoft",
@@ -8416,7 +8515,14 @@
       "date_note": "Matrix.org blog post of 11 June 2019",
       "related": [
         "09-03-matrix-announced"
-      ]
+      ],
+      "image": {
+        "src": "images/events/matrix-logo-5725.webp",
+        "alt": "Matrix logo",
+        "credit": "Matrix.org, Public domain, via Wikimedia Commons (resized)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Matrix_logo.svg",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Matrix_logo.svg"
+      }
     },
     {
       "id": "06-12-birthday-of-blake-ross",
@@ -11413,7 +11519,14 @@
       "related": [
         "09-20-opentofu-announced",
         "11-01-hashicorp"
-      ]
+      ],
+      "image": {
+        "src": "images/events/hashicorp-horizontal-logo-26f7.webp",
+        "alt": "HashiCorp logo",
+        "credit": "HashiCorp, Public domain, via Wikimedia Commons (resized)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:HashiCorp_horizontal_logo.svg",
+        "license_url": "https://commons.wikimedia.org/wiki/File:HashiCorp_horizontal_logo.svg"
+      }
     },
     {
       "id": "08-11-birthday-of-dave-t-ht",
@@ -11541,7 +11654,15 @@
       "related": [
         "12-23-id-software-releases-linux-doom-source-code",
         "09-12-doom-runs-on-a-canon-printer"
-      ]
+      ],
+      "image": {
+        "src": "images/events/john-deere-8345-r-a0fb.webp",
+        "alt": "A John Deere tractor, not the hardware from the demo",
+        "caption": "A John Deere tractor, not the hardware from the demo",
+        "credit": "HCQ, CC BY-SA 3.0, via Wikimedia Commons (resized)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:John_Deere_8345_R.jpg",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "08-14-arxiv",
@@ -12490,7 +12611,14 @@
       "date_note": "Matrix.org blog post of 3 September 2014",
       "related": [
         "06-11-matrix-1-0"
-      ]
+      ],
+      "image": {
+        "src": "images/events/matrix-logo-5725.webp",
+        "alt": "Matrix logo",
+        "credit": "Matrix.org, Public domain, via Wikimedia Commons (resized)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Matrix_logo.svg",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Matrix_logo.svg"
+      }
     },
     {
       "month": 9,
@@ -12670,7 +12798,15 @@
       "related": [
         "12-23-id-software-releases-linux-doom-source-code",
         "01-13-doom-runs-inside-a-pdf-file"
-      ]
+      ],
+      "image": {
+        "src": "images/events/pregnancy-test-positive-8e81.webp",
+        "alt": "An ordinary pregnancy test, not the one that was modified",
+        "caption": "An ordinary pregnancy test, not the one that was modified",
+        "credit": "Joe Goldberg, CC BY 2.0, via Wikimedia Commons (resized)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pregnancy_Test_Positive.jpg",
+        "license_url": "https://creativecommons.org/licenses/by/2.0"
+      }
     },
     {
       "month": 9,
@@ -12890,7 +13026,15 @@
       "related": [
         "12-23-id-software-releases-linux-doom-source-code",
         "08-13-doom-runs-on-a-john-deere-tractor-display"
-      ]
+      ],
+      "image": {
+        "src": "images/events/canon-pixma-ts207-printer-picture-ea69.webp",
+        "alt": "A Canon Pixma printer, not the model from the demo",
+        "caption": "A Canon Pixma printer, not the model from the demo",
+        "credit": "Paowee, CC BY-SA 4.0, via Wikimedia Commons (resized)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Canon_PIXMA_TS207_Printer_picture.jpg",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "09-13-government-in-the-sunshine-act",
@@ -13385,7 +13529,14 @@
       "date_note": "Linux Foundation press release of 20 September 2023",
       "related": [
         "08-10-hashicorp-adopts-bsl"
-      ]
+      ],
+      "image": {
+        "src": "images/events/logo-of-opentofu-148a.webp",
+        "alt": "OpenTofu logo",
+        "credit": "Linux Foundation, Public domain, via Wikimedia Commons (resized)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Logo_of_OpenTofu.svg",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Logo_of_OpenTofu.svg"
+      }
     },
     {
       "month": 9,
@@ -14072,7 +14223,15 @@
       ],
       "people": [],
       "date_verified": true,
-      "date_note": "The archived announcement is dated 1 October 2014; a later copy of the post shows 30 September"
+      "date_note": "The archived announcement is dated 1 October 2014; a later copy of the post shows 30 September",
+      "image": {
+        "src": "images/events/digitalocean-logo-4628.webp",
+        "alt": "Logo of DigitalOcean, which started Hacktoberfest",
+        "caption": "Logo of DigitalOcean, which started Hacktoberfest",
+        "credit": "DigitalOcean, Public domain, via Wikimedia Commons (resized)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DigitalOcean_logo.svg",
+        "license_url": "https://commons.wikimedia.org/wiki/File:DigitalOcean_logo.svg"
+      }
     },
     {
       "month": 10,
@@ -14143,7 +14302,15 @@
         "12-23-id-software-releases-linux-doom-source-code",
         "04-16-freedoom-0-1-released",
         "12-21-quake-source-code-released"
-      ]
+      ],
+      "image": {
+        "src": "images/events/john-carmack-e3-2006-f02a.webp",
+        "alt": "John Carmack in 2006",
+        "caption": "John Carmack in 2006",
+        "credit": "Rob Fahey, CC BY-SA 2.0, via Wikimedia Commons (resized)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:John_Carmack_E3_2006.jpg",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
     },
     {
       "id": "10-04-in-memory-of-pieter-hintjens",
@@ -14286,7 +14453,15 @@
         "Eugen Rochko"
       ],
       "date_verified": true,
-      "date_note": "Date of the Hacker News post"
+      "date_note": "Date of the Hacker News post",
+      "image": {
+        "src": "images/events/mastodon-mascot-alternative-934e.webp",
+        "alt": "Mastodon's mascot",
+        "caption": "Mastodon's mascot",
+        "credit": "Dopatwo, AGPL, via Wikimedia Commons (resized)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mastodon_Mascot_(Alternative).png",
+        "license_url": "https://www.gnu.org/licenses/agpl.html"
+      }
     },
     {
       "id": "10-06-openstack-newton-released",
@@ -14457,7 +14632,14 @@
         "Lars Bak"
       ],
       "date_verified": true,
-      "date_note": "Archived Google Code blog post of 10 October 2011"
+      "date_note": "Archived Google Code blog post of 10 October 2011",
+      "image": {
+        "src": "images/events/dart-programming-language-logo-4baf.webp",
+        "alt": "Dart logo",
+        "credit": "Google, CC BY 4.0, via Wikimedia Commons (resized)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dart_programming_language_logo.svg",
+        "license_url": "https://creativecommons.org/licenses/by/4.0"
+      }
     },
     {
       "id": "10-11-birthday-of-michael-stonebraker",
@@ -14927,7 +15109,15 @@
         "Rich Hickey"
       ],
       "date_verified": true,
-      "date_note": "On the evening of 16 October 2012, US time, Hickey wrote \"I released Clojure 5 years ago today\""
+      "date_note": "On the evening of 16 October 2012, US time, Hickey wrote \"I released Clojure 5 years ago today\"",
+      "image": {
+        "src": "images/events/rich-hickey-e6b8.webp",
+        "alt": "Rich Hickey, who created Clojure",
+        "caption": "Rich Hickey, who created Clojure",
+        "credit": "Tapestry Dude, CC BY-SA 2.0, via Wikimedia Commons (resized)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rich_Hickey.jpg",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
     },
     {
       "month": 10,
@@ -15488,7 +15678,14 @@
       "date_note": "OSI announcement of 28 October 2024",
       "related": [
         "02-09-bruce-perens-publishes-the-open-source-definition"
-      ]
+      ],
+      "image": {
+        "src": "images/events/open-source-initiative-9653.webp",
+        "alt": "Open Source Initiative logo",
+        "credit": "Colin Viebrock, Public domain, via Wikimedia Commons (resized)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Open_Source_Initiative.svg",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Open_Source_Initiative.svg"
+      }
     },
     {
       "id": "10-29-birthday-of-daniel-j-bernstein",
@@ -17480,7 +17677,15 @@
       ],
       "people": [],
       "date_verified": true,
-      "date_note": "Let's Encrypt blog post of 3 December 2015"
+      "date_note": "Let's Encrypt blog post of 3 December 2015",
+      "image": {
+        "src": "images/events/letsencrypt-screenshot-2-domain-choice-bc14.webp",
+        "alt": "Screenshot of the Let's Encrypt client asking which sites should use HTTPS",
+        "caption": "Screenshot of the Let's Encrypt client asking which sites should use HTTPS",
+        "credit": "Peter Eckersley, CC BY 3.0, via Wikimedia Commons (resized)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Letsencrypt_screenshot_2_domain_choice.png",
+        "license_url": "https://creativecommons.org/licenses/by/3.0"
+      }
     },
     {
       "id": "12-04-birthday-of-eric-s-raymond",
@@ -17613,7 +17818,14 @@
       ],
       "people": [],
       "date_verified": true,
-      "date_note": "W3C press release of 5 December 2019"
+      "date_note": "W3C press release of 5 December 2019",
+      "image": {
+        "src": "images/events/webassembly-logo-3b8a.webp",
+        "alt": "WebAssembly logo",
+        "credit": "Carlos Baraza, CC0, via Wikimedia Commons (resized)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:WebAssembly_Logo.svg",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
     },
     {
       "id": "12-06-birthday-of-william-john-sullivan",
@@ -18178,7 +18390,14 @@
           "title": "First public release, January 2014",
           "kind": "article"
         }
-      ]
+      ],
+      "image": {
+        "src": "images/events/godot-logo-6580.webp",
+        "alt": "Godot logo",
+        "credit": "Andrea Calabró, CC BY 4.0, via Wikimedia Commons (resized)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Godot_logo.svg",
+        "license_url": "https://creativecommons.org/licenses/by/4.0"
+      }
     },
     {
       "id": "12-16-creative-commons-licenses",
@@ -18512,7 +18731,15 @@
         "09-07-doom-runs-on-a-pregnancy-test",
         "08-13-doom-runs-on-a-john-deere-tractor-display",
         "01-13-doom-runs-inside-a-pdf-file"
-      ]
+      ],
+      "image": {
+        "src": "images/events/john-carmack-e3-2006-f02a.webp",
+        "alt": "John Carmack in 2006",
+        "caption": "John Carmack in 2006",
+        "credit": "Rob Fahey, CC BY-SA 2.0, via Wikimedia Commons (resized)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:John_Carmack_E3_2006.jpg",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
     },
     {
       "id": "12-23-xonotic-first-preview",
