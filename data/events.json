@@ -1004,6 +1004,41 @@
       }
     },
     {
+      "id": "01-13-doom-runs-inside-a-pdf-file",
+      "month": 1,
+      "day": 13,
+      "title": "Doom runs inside a PDF file",
+      "summary": "A high school student known as ading2210 published DoomPDF, a version of Doom that plays inside a PDF document in Chromium-based browsers. It uses the JavaScript that PDF files may contain and draws the picture with rows of text characters. The code is GPL-licensed and builds on doomgeneric, a version of Doom made to be easy to port.",
+      "event_date": "2025-01-13",
+      "year": 2025,
+      "url": "https://github.com/ading2210/doompdf",
+      "category": "release",
+      "tags": [
+        "doom",
+        "game",
+        "gpl",
+        "javascript"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "Announced on Hacker News on 13 January 2025 at 00:50 UTC, still 12 January in US time",
+      "links": [
+        {
+          "url": "https://news.ycombinator.com/item?id=42678754",
+          "title": "Show HN: Doom (1993) in a PDF",
+          "kind": "article"
+        },
+        {
+          "url": "https://github.com/ozkl/doomgeneric",
+          "title": "doomgeneric on GitHub"
+        }
+      ],
+      "related": [
+        "12-23-id-software-releases-linux-doom-source-code",
+        "09-07-doom-runs-on-a-pregnancy-test"
+      ]
+    },
+    {
       "month": 1,
       "day": 14,
       "title": "Elastic moves Elasticsearch and Kibana away from Apache 2.0",
@@ -5926,6 +5961,36 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Alexandra_Elbakyan_at_Sochi_in_2021_(cropped).jpg",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
       }
+    },
+    {
+      "id": "04-16-freedoom-0-1-released",
+      "month": 4,
+      "day": 16,
+      "title": "Freedoom 0.1 released",
+      "summary": "The first proper release of Freedoom, a project making free replacements for Doom's levels, art and sounds. The Doom engine was already open source, but its game data was not, so Freedoom lets people play a complete game made only of free content.",
+      "event_date": "2003-04-16",
+      "year": 2003,
+      "url": "https://freedoom.github.io/",
+      "category": "release",
+      "tags": [
+        "doom",
+        "game",
+        "free-content"
+      ],
+      "people": [],
+      "date_verified": true,
+      "date_note": "Date as given by Wikipedia, Libregamewiki and the Doom Wiki",
+      "links": [
+        {
+          "url": "https://libregamewiki.org/Freedoom",
+          "title": "Libregamewiki: Freedoom",
+          "kind": "article"
+        }
+      ],
+      "related": [
+        "10-03-doom-source-code-relicensed-under-the-gpl",
+        "09-03-librequake-project-starts"
+      ]
     },
     {
       "id": "04-17-classified-national-security-documents",
@@ -11452,6 +11517,33 @@
       ]
     },
     {
+      "id": "08-13-doom-runs-on-a-john-deere-tractor-display",
+      "month": 8,
+      "day": 13,
+      "title": "Doom runs on a John Deere tractor display",
+      "summary": "At DEF CON 30 the security researcher known as Sick Codes showed a corn-themed Doom, made with the modder Skelegant, running on a jailbroken John Deere tractor display. Behind the joke was a serious point about the right to repair: who controls the software in a machine that a farmer has bought.",
+      "event_date": "2022-08-13",
+      "year": 2022,
+      "url": "https://www.theregister.com/2022/08/16/john_deere_doom",
+      "category": "milestone",
+      "tags": [
+        "doom",
+        "game",
+        "security",
+        "hardware"
+      ],
+      "people": [
+        "Sick Codes"
+      ],
+      "date_verified": true,
+      "date_note": "The Register (16 August 2022) says it was shown \"on Saturday\", which was 13 August",
+      "links": [],
+      "related": [
+        "12-23-id-software-releases-linux-doom-source-code",
+        "09-12-doom-runs-on-a-canon-printer"
+      ]
+    },
+    {
       "id": "08-14-arxiv",
       "month": 8,
       "day": 14,
@@ -12365,7 +12457,8 @@
       "date_note": "Creation date of the original LibreQuartz project on GitLab; Quake Wiki says the start of September 2019",
       "related": [
         "12-21-quake-source-code-released",
-        "01-07-librequake-first-test-release"
+        "01-07-librequake-first-test-release",
+        "04-16-freedoom-0-1-released"
       ],
       "image": {
         "src": "images/librequake-maps.jpg",
@@ -12552,6 +12645,32 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:GPG_keys_generation.png",
         "license_url": "https://opensource.org/licenses/mit-license.php"
       }
+    },
+    {
+      "id": "09-07-doom-runs-on-a-pregnancy-test",
+      "month": 9,
+      "day": 7,
+      "title": "Doom is played on a pregnancy test",
+      "summary": "Programmer Foone Turing showed a playable Doom on a digital pregnancy test, days after posting a clip that was only a video. It came with a catch: the test's own chip can't be reprogrammed, so the screen and processor had been replaced and only the case was original. It is still one of the best-known answers to \"Can it run Doom?\"",
+      "event_date": "2020-09-07",
+      "year": 2020,
+      "url": "https://www.pcgamer.com/heres-doom-running-on-a-pregnancy-test/",
+      "category": "milestone",
+      "tags": [
+        "doom",
+        "game",
+        "hardware"
+      ],
+      "people": [
+        "Foone Turing"
+      ],
+      "date_verified": true,
+      "date_note": "Date of Foone Turing's post, as quoted by PC Gamer",
+      "links": [],
+      "related": [
+        "12-23-id-software-releases-linux-doom-source-code",
+        "01-13-doom-runs-inside-a-pdf-file"
+      ]
     },
     {
       "month": 9,
@@ -12746,6 +12865,32 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:FOSS4G-Ribbon.png",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
       }
+    },
+    {
+      "id": "09-12-doom-runs-on-a-canon-printer",
+      "month": 9,
+      "day": 12,
+      "title": "A hacked Canon printer runs Doom",
+      "summary": "At the 44CON security conference in London, Michael Jordon of Context Information Security showed Doom running on the small screen of a Canon Pixma printer. The printer's web page asked for no password and its firmware was poorly protected, so an attacker could install their own code. Doom was the proof.",
+      "event_date": "2014-09-12",
+      "year": 2014,
+      "url": "https://www.theregister.com/2014/09/15/hacking_printers_to_play_doom/",
+      "category": "milestone",
+      "tags": [
+        "doom",
+        "game",
+        "security"
+      ],
+      "people": [
+        "Michael Jordon"
+      ],
+      "date_verified": true,
+      "date_note": "The Register (Monday 15 September 2014) says it was presented \"on Friday\", which was 12 September",
+      "links": [],
+      "related": [
+        "12-23-id-software-releases-linux-doom-source-code",
+        "08-13-doom-runs-on-a-john-deere-tractor-display"
+      ]
     },
     {
       "id": "09-13-government-in-the-sunshine-act",
@@ -13965,6 +14110,40 @@
       ],
       "people": [],
       "source": "Open Anniversary (anniv.co)"
+    },
+    {
+      "id": "10-03-doom-source-code-relicensed-under-the-gpl",
+      "month": 10,
+      "day": 3,
+      "title": "Doom's source code is relicensed under the GPL",
+      "summary": "John Carmack of id Software moved the Doom source code from its original non-commercial licence to the GNU General Public License. Anyone could now change, share and even sell their own version as long as the source stayed available, which put the many Doom ports that followed on a proper open source footing.",
+      "event_date": "1999-10-03",
+      "year": 1999,
+      "url": "https://www.linuxtoday.com/developer/doomworld-doom-source-now-gpl/",
+      "category": "milestone",
+      "tags": [
+        "doom",
+        "id-software",
+        "game",
+        "gpl",
+        "licence"
+      ],
+      "people": [
+        "John Carmack"
+      ],
+      "date_verified": true,
+      "date_note": "Reported by Linux Today, quoting Doomworld, on 3 October 1999",
+      "links": [
+        {
+          "url": "https://github.com/id-Software/DOOM",
+          "title": "Doom source code on GitHub"
+        }
+      ],
+      "related": [
+        "12-23-id-software-releases-linux-doom-source-code",
+        "04-16-freedoom-0-1-released",
+        "12-21-quake-source-code-released"
+      ]
     },
     {
       "id": "10-04-in-memory-of-pieter-hintjens",
@@ -17649,16 +17828,20 @@
     {
       "month": 12,
       "day": 10,
-      "title": "id Tech 1 first released",
-      "summary": "id Tech 1 is a game engine developed by id Software. It was first released on 10 December 1993.",
+      "title": "Doom first released",
+      "summary": "id Software uploaded the first episode of Doom for players to copy and share freely. So many people were waiting on the University of Wisconsin's file server that the team at first couldn't connect to upload it. The game was proprietary, but its engine, later named id Tech 1, became open source and has since been ported to almost everything with a screen.",
       "event_date": "1993-12-10",
       "year": 1993,
-      "url": "https://en.wikipedia.org/wiki/Doom_engine",
+      "url": "https://en.wikipedia.org/wiki/Doom_(1993_video_game)",
       "category": "release",
-      "tags": [],
+      "tags": [
+        "doom",
+        "id-software",
+        "game"
+      ],
       "people": [],
-      "source": "Wikidata",
-      "id": "12-10-id-tech-1-first-released",
+      "source": "Research: Wikipedia",
+      "id": "12-10-doom-first-released",
       "image": {
         "src": "images/events/quake-family-tree-2-8d66.webp",
         "alt": "A family tree of game engines descended from id Tech",
@@ -17666,7 +17849,20 @@
         "credit": "Authors listed on the image page, Public domain, via Wikimedia Commons (resized)",
         "source_url": "https://commons.wikimedia.org/wiki/File:Quake_-_family_tree_2.svg",
         "license_url": "https://commons.wikimedia.org/wiki/File:Quake_-_family_tree_2.svg"
-      }
+      },
+      "date_verified": true,
+      "date_note": "Wikipedia: uploaded at midnight on December 10, 1993",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Doom_engine",
+          "title": "Doom engine (id Tech 1) on Wikipedia",
+          "kind": "article"
+        }
+      ],
+      "related": [
+        "12-23-id-software-releases-linux-doom-source-code",
+        "10-03-doom-source-code-relicensed-under-the-gpl"
+      ]
     },
     {
       "id": "12-11-birthday-of-brian-fox",
@@ -18280,7 +18476,7 @@
       "month": 12,
       "day": 23,
       "title": "id Software releases Linux Doom source code",
-      "summary": "id Software published the source of the Linux version of Doom for non-commercial use, later relicensed under the GPL, inspiring many source ports.",
+      "summary": "id Software published the source of the Linux version of Doom for non-profit use. In the README, John Carmack explained that the DOS version was held back \"because of a copyrighted sound library we used (wow, was that a mistake...)\", and the first project idea he listed was \"Port it to your favorite operating system.\" People took him at his word: \"Can it run Doom?\" became a running joke, answered by printers, tractors and even a PDF file. The code moved to the GPL in 1999.",
       "event_date": "1997-12-23",
       "year": 1997,
       "url": "https://en.wikipedia.org/wiki/Doom_engine",
@@ -18289,13 +18485,34 @@
         "doom",
         "id-software",
         "source-release",
-        "linux"
+        "linux",
+        "game"
       ],
-      "people": [],
+      "people": [
+        "John Carmack"
+      ],
       "source": "Research: Wikipedia and project sources",
       "date_verified": true,
-      "date_note": "Wikipedia Doom engine: Linux Doom source released December 23, 1997",
-      "id": "12-23-id-software-releases-linux-doom-source-code"
+      "date_note": "Carmack's README is dated 12-23-97",
+      "id": "12-23-id-software-releases-linux-doom-source-code",
+      "links": [
+        {
+          "url": "https://raw.githubusercontent.com/id-Software/DOOM/master/README.TXT",
+          "title": "John Carmack's README"
+        },
+        {
+          "url": "https://github.com/id-Software/DOOM",
+          "title": "Doom source code on GitHub"
+        }
+      ],
+      "related": [
+        "12-10-doom-first-released",
+        "10-03-doom-source-code-relicensed-under-the-gpl",
+        "09-12-doom-runs-on-a-canon-printer",
+        "09-07-doom-runs-on-a-pregnancy-test",
+        "08-13-doom-runs-on-a-john-deere-tractor-display",
+        "01-13-doom-runs-inside-a-pdf-file"
+      ]
     },
     {
       "id": "12-23-xonotic-first-preview",
