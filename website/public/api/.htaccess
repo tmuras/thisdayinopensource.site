@@ -1,0 +1,4 @@
+# Lets scripts on other sites read these files.
+<IfModule mod_headers.c>
+  Header set Access-Control-Allow-Origin "*"
+</IfModule>

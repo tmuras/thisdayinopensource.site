@@ -1,5 +1,5 @@
 import { MONTH_NAMES, today } from '../lib/dates'
-import { dayHref } from '../lib/route'
+import { eventHref } from '../lib/route'
 import type { CalendarEvent } from '../types'
 import EventCard from './EventCard'
 
@@ -12,7 +12,7 @@ export default function EventList({ events }: { events: CalendarEvent[] }) {
         <div key={e.id}>
           <EventCard event={e} refYear={year} showDate />
           <p className="search-day">
-            <a href={dayHref(e.month, e.day)}>
+            <a href={eventHref(e)}>
               {e.date_precision === 'month' ? `See ${MONTH_NAMES[e.month - 1]}` : `See ${e.day} ${MONTH_NAMES[e.month - 1]}`}
             </a>
           </p>

@@ -1,8 +1,10 @@
 // Text built once per release: page metadata, the calendar feed, the RSS feeds and the sitemap.
 import type { CalendarEvent } from '../types'
-import { MONTH_NAMES, dayKey, daysInMonth } from './dates'
+import { MONTH_NAMES, dayKey, daysInMonth, ordinal } from './dates'
 import { eventsOn } from './events'
+import { eventPath } from './route'
 import { TOPICS, type Topic } from './topics'
+import { ANNIVERSARY_YEARS, BY_YEAR, DECADES, YEARS, anniversariesIn, decadeOf } from './years'
 
 export const SITE_URL = 'https://thisdayinopensource.site'
 export const SITE_NAME = 'Open Source Calendarium'
@@ -52,6 +54,34 @@ export function topicMeta({ kind, slug, name, events }: Topic): PageMeta {
     description: truncate(`${events.length} events: ${events.map((e) => `${e.title} (${e.year})`).join(', ')}.`, 200),
     path: `/${kind === 'topic' ? 'topics' : 'people'}/${slug}/`,
     image: events.find((e) => e.image)?.image?.src,
+  }
+}
+
+function listMeta(title: string, path: string, events: CalendarEvent[], describe: (e: CalendarEvent) => string): PageMeta {
+  return {
+    title: `${title} · ${SITE_NAME}`,
+    description: truncate(`${events.length} ${events.length === 1 ? 'event' : 'events'}: ${events.map(describe).join(', ')}.`, 200),
+    path,
+    image: events.find((e) => e.image)?.image?.src,
+  }
+}
+
+export function yearMeta(year: number, events = BY_YEAR.get(year) ?? []): PageMeta {
+  return listMeta(`${year} in open source history`, `/year/${year}/`, events, (e) => e.title)
+}
+
+export function decadeMeta(decade: number): PageMeta {
+  const events = YEARS.filter((y) => decadeOf(y) === decade).flatMap((y) => BY_YEAR.get(y)!)
+  return listMeta(`The ${decade}s in open source history`, `/year/${decade}s/`, events, (e) => `${e.title} (${e.year})`)
+}
+
+export function anniversariesMeta(year: number): PageMeta {
+  const { big, other } = anniversariesIn(year)
+  // The biggest numbers make the best summary.
+  const events = [...big, ...other].sort((a, b) => a.year - b.year)
+  return {
+    ...listMeta(`Open source anniversaries in ${year}`, `/anniversaries/${year}/`, events, (e) => e.title),
+    description: truncate(`${events.length} round anniversaries: ${big.map((e) => `${e.title} (${year - e.year} years)`).join(', ')}.`, 200),
   }
 }
 
@@ -115,13 +145,20 @@ export function foldIcs(line: string): string {
   return out
 }
 
+const icsStamp = (now: Date) => now.toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '')
+
+function icsCalendar(name: string, entries: string[]): string {
+  return [
+    'BEGIN:VCALENDAR', 'VERSION:2.0', `PRODID:-//thisdayinopensource.site//${SITE_NAME}//EN`, 'CALSCALE:GREGORIAN',
+    'METHOD:PUBLISH', `X-WR-CALNAME:${name}`, 'REFRESH-INTERVAL;VALUE=DURATION:P7D', 'X-PUBLISHED-TTL:P7D',
+    ...entries, 'END:VCALENDAR',
+  ].map(foldIcs).join('\r\n') + '\r\n'
+}
+
 /** One all-day entry for each day that has events, repeating every year. */
 export function buildIcs(now: Date, getEvents = (m: number, d: number) => eventsOn(m, d, now.getUTCFullYear())): string {
-  const stamp = now.toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '')
-  const lines = [
-    'BEGIN:VCALENDAR', 'VERSION:2.0', `PRODID:-//thisdayinopensource.site//${SITE_NAME}//EN`, 'CALSCALE:GREGORIAN',
-    'METHOD:PUBLISH', 'X-WR-CALNAME:This day in open source', 'REFRESH-INTERVAL;VALUE=DURATION:P7D', 'X-PUBLISHED-TTL:P7D',
-  ]
+  const stamp = icsStamp(now)
+  const lines: string[] = []
   for (const { month, day } of allDays()) {
     const events = getEvents(month, day)
     const first = events[0]
@@ -138,8 +175,33 @@ export function buildIcs(now: Date, getEvents = (m: number, d: number) => events
       `DESCRIPTION:${icsText([...list, '', url].join('\n'))}`, `URL:${url}`, 'END:VEVENT',
     )
   }
-  lines.push('END:VCALENDAR')
-  return lines.map(foldIcs).join('\r\n') + '\r\n'
+  return icsCalendar('This day in open source', lines)
+}
+
+const ANNIVERSARY_ICS_YEARS = 3
+
+/**
+ * One all-day entry for each big anniversary from this year on. It covers three years, so that it stays useful
+ * between builds. Events without a known day are left out.
+ */
+export function buildAnniversariesIcs(now: Date, events?: CalendarEvent[]): string {
+  const lines: string[] = []
+  for (let i = 0; i < ANNIVERSARY_ICS_YEARS; i++) {
+    const year = now.getUTCFullYear() + i
+    for (const e of anniversariesIn(year, events).big) {
+      if (e.date_precision === 'month') continue
+      // 29 February is marked on the 28th in years that don't have it.
+      const day = Math.min(e.day, new Date(Date.UTC(year, e.month, 0)).getUTCDate())
+      const url = SITE_URL + eventPath(e)
+      lines.push(
+        'BEGIN:VEVENT', `UID:${e.id}-${year}@thisdayinopensource.site`, `DTSTAMP:${icsStamp(now)}`,
+        `DTSTART;VALUE=DATE:${year}${dayKey(e.month, day).replace('-', '')}`, 'TRANSP:TRANSPARENT',
+        `SUMMARY:${icsText(`${ordinal(year - e.year)} anniversary: ${e.title}`)}`,
+        `DESCRIPTION:${icsText(`${e.event_date}: ${e.summary}\n\n${url}`)}`, `URL:${url}`, 'END:VEVENT',
+      )
+    }
+  }
+  return icsCalendar('Open source anniversaries', lines)
 }
 
 const RSS_DAYS = 7
@@ -193,7 +255,11 @@ export function buildDailyFeeds(now: Date): { key: string; date: Date; xml: stri
 
 export function buildSitemap(): string {
   const topics = [...TOPICS.topics, ...TOPICS.people].map((t) => topicMeta(t).path)
-  const paths = ['/', '/about/', '/topics/', ...topics, ...allDays().map(({ month, day }) => `/${dayKey(month, day)}/`)]
+  const years = [
+    '/year/', ...DECADES.map((d) => `/year/${d}s/`), ...YEARS.map((y) => `/year/${y}/`),
+    ...ANNIVERSARY_YEARS.map((y) => `/anniversaries/${y}/`),
+  ]
+  const paths = ['/', '/about/', '/topics/', ...topics, ...years, ...allDays().map(({ month, day }) => `/${dayKey(month, day)}/`)]
   return [
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',

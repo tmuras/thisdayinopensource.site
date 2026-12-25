@@ -1,5 +1,5 @@
 import type { Route } from '../types'
-import { BASE, aboutHref, searchHref, topicsHref } from '../lib/route'
+import { BASE, aboutHref, anniversariesHref, searchHref, topicsHref, yearsHref } from '../lib/route'
 
 interface Props {
   active: Route['page']
@@ -19,6 +19,8 @@ export default function Header({ active }: Props) {
       </a>
       <nav aria-label="Main">
         <a href={BASE} aria-current={active === 'day' ? 'page' : undefined}>Calendar</a>
+        <a href={yearsHref()} aria-current={active === 'years' ? 'page' : active === 'year' || active === 'decade' ? 'true' : undefined}>Years</a>
+        <a href={anniversariesHref()} aria-current={active === 'anniversaries' ? 'page' : undefined}>Anniversaries</a>
         <a href={topicsHref()} aria-current={active === 'topics' ? 'page' : active === 'topic' || active === 'person' ? 'true' : undefined}>Topics</a>
         <a href={searchHref()} aria-current={active === 'search' ? 'page' : undefined}>Search</a>
         <a href={aboutHref()} aria-current={active === 'about' ? 'page' : undefined}>About</a>

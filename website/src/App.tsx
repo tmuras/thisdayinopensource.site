@@ -1,34 +1,76 @@
 import { useCallback, useEffect, useState } from 'react'
 import About from './components/About'
+import AnniversariesView from './components/AnniversariesView'
 import DayView from './components/DayView'
+import DecadeView from './components/DecadeView'
 import Header from './components/Header'
 import SearchView from './components/SearchView'
 import TopicView from './components/TopicView'
 import TopicsView from './components/TopicsView'
+import YearView from './components/YearView'
+import YearsView from './components/YearsView'
 import { MONTH_NAMES, shiftDay } from './lib/dates'
 import { SITE_NAME, SITE_URL } from './lib/feeds'
 import { BASE, aboutHref, assetHref, dayHref, parsePath, topicsHref } from './lib/route'
 import { findTopic } from './lib/topics'
 import type { Category, Route } from './types'
 
-export default function App({ initialRoute }: { initialRoute: Route }) {
+/** The id in a `#...` part of an address, or an empty string. */
+export function anchorOf(hash: string): string {
+  try {
+    return decodeURIComponent(hash.slice(1))
+  } catch {
+    return ''
+  }
+}
+
+const PAGE_TITLES: Partial<Record<Route['page'], string>> = {
+  about: 'About', search: 'Search', topics: 'Topics and people', years: 'Years',
+}
+
+function pageTitle(route: Route): string {
+  switch (route.page) {
+    case 'day': return `${route.day} ${MONTH_NAMES[route.month - 1]}`
+    case 'year': return `${route.year}`
+    case 'decade': return `The ${route.year}s`
+    case 'anniversaries': return `Anniversaries in ${route.year}`
+    case 'topic':
+    case 'person': return findTopic(route.page, route.slug ?? '')?.name ?? 'Page not found'
+    default: return PAGE_TITLES[route.page] ?? SITE_NAME
+  }
+}
+
+export default function App({ initialRoute, initialAnchor = '' }: { initialRoute: Route; initialAnchor?: string }) {
   const [route, setRoute] = useState<Route>(initialRoute)
   const [hidden, setHidden] = useState<Set<Category>>(new Set())
+  // The event that the address points at. An object, so that following the same link again scrolls again.
+  const [target, setTarget] = useState({ anchor: initialAnchor })
+
+  // Runs after the view has rendered. The browser can't do this itself, because the cards are not there when it looks.
+  useEffect(() => {
+    if (target.anchor) document.getElementById(target.anchor)?.scrollIntoView()
+  }, [target])
 
   const navigate = useCallback((href: string) => {
     const url = new URL(href, window.location.href)
     const next = parsePath(url.pathname, url.search)
     if (!next) return false
     if (url.href !== window.location.href) window.history.pushState(null, '', url)
+    const anchor = anchorOf(url.hash)
     setRoute(next)
-    window.scrollTo({ top: 0 })
+    setTarget({ anchor })
+    // The event may be of a type that the visitor has filtered out.
+    if (anchor) setHidden(new Set())
+    else window.scrollTo({ top: 0 })
     return true
   }, [])
 
   useEffect(() => {
     const onPop = () => {
       const next = parsePath(window.location.pathname, window.location.search)
-      if (next) setRoute(next)
+      if (!next) return
+      setRoute(next)
+      setTarget({ anchor: anchorOf(window.location.hash) })
     }
     // Links are ordinary addresses; a plain click on one of our pages switches view without a reload.
     const onClick = (ev: MouseEvent) => {
@@ -46,13 +88,7 @@ export default function App({ initialRoute }: { initialRoute: Route }) {
   }, [navigate])
 
   useEffect(() => {
-    const name =
-      route.page === 'about' ? 'About'
-      : route.page === 'search' ? 'Search'
-      : route.page === 'topics' ? 'Topics and people'
-      : route.page === 'day' ? `${route.day} ${MONTH_NAMES[route.month - 1]}`
-      : findTopic(route.page, route.slug ?? '')?.name ?? 'Page not found'
-    document.title = `${name} · ${SITE_NAME}`
+    document.title = `${pageTitle(route)} · ${SITE_NAME}`
     // Browsers share the canonical address, so keep it in step with the view.
     const path = window.location.pathname
     document.querySelector('link[rel="canonical"]')?.setAttribute('href', `${SITE_URL}/${path.slice(BASE.length)}`)
@@ -99,8 +135,16 @@ export default function App({ initialRoute }: { initialRoute: Route }) {
           <TopicsView />
         ) : route.page === 'topic' || route.page === 'person' ? (
           <TopicView kind={route.page} slug={route.slug ?? ''} />
+        ) : route.page === 'years' ? (
+          <YearsView />
+        ) : route.page === 'year' ? (
+          <YearView year={route.year!} />
+        ) : route.page === 'decade' ? (
+          <DecadeView decade={route.year!} />
+        ) : route.page === 'anniversaries' ? (
+          <AnniversariesView year={route.year!} />
         ) : (
-          <DayView month={route.month} day={route.day} hidden={hidden} onToggle={toggle} onClear={() => setHidden(new Set())} onGo={go} />
+          <DayView target={target.anchor} month={route.month} day={route.day} hidden={hidden} onToggle={toggle} onClear={() => setHidden(new Set())} onGo={go} />
         )}
       </main>
       <footer className="site-footer">

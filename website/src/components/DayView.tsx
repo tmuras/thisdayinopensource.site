@@ -1,7 +1,8 @@
 import { MONTH_NAMES, today } from '../lib/dates'
 import { CATEGORY_LABELS, CATEGORY_ORDER, eventsOn, monthOnlyEvents, nearbyEvents } from '../lib/events'
 import { dayMeta } from '../lib/feeds'
-import { dayHref } from '../lib/route'
+import { dayHref, eventAnchor, eventHref } from '../lib/route'
+import { suggestHref } from '../lib/suggest'
 import type { Category } from '../types'
 import DayNav from './DayNav'
 import EventCard from './EventCard'
@@ -9,6 +10,8 @@ import MonthGrid from './MonthGrid'
 import ShareButton from './ShareButton'
 
 interface Props {
+  /** Anchor of the event that the address points at, if any */
+  target: string
   month: number
   day: number
   hidden: Set<Category>
@@ -17,7 +20,7 @@ interface Props {
   onGo: (month: number, day: number) => void
 }
 
-export default function DayView({ month, day, hidden, onToggle, onClear, onGo }: Props) {
+export default function DayView({ target, month, day, hidden, onToggle, onClear, onGo }: Props) {
   const t = today()
   // Prerendered pages are read on any date, so they never say "Today".
   const isToday = !import.meta.env.SSR && t.month === month && t.day === day
@@ -62,7 +65,7 @@ export default function DayView({ month, day, hidden, onToggle, onClear, onGo }:
 
         <div className="cards">
           {visible.map((e) => (
-            <EventCard key={e.id} event={e} refYear={t.year} />
+            <EventCard key={e.id} event={e} refYear={t.year} anchor highlight={eventAnchor(e) === target} />
           ))}
         </div>
         {all.length > 0 && visible.length === 0 && (
@@ -87,18 +90,22 @@ export default function DayView({ month, day, hidden, onToggle, onClear, onGo }:
         )}
 
         {monthly.length > 0 && (
-          <details className="monthly">
+          // The key opens the list when a link points at one of its events, and lets the visitor close it again.
+          <details key={target} className="monthly" open={monthly.some((e) => eventAnchor(e) === target)}>
             <summary>
               Also in {MONTH_NAMES[month - 1]}, day unknown <span className="count">{monthly.length}</span>
             </summary>
             <p className="muted">These happened in {MONTH_NAMES[month - 1]} or have only a year on record, so they are not tied to a day.</p>
             <ul>
               {monthly.map((e) => (
-                <li key={e.id}>
-                  <span className="year-num small">{e.year}</span> <strong>{e.title}</strong>
+                <li key={e.id} id={eventAnchor(e)} className={eventAnchor(e) === target ? 'target' : undefined}>
+                  <span className="year-num small">{e.year}</span> <strong><a className="permalink" href={eventHref(e)}>{e.title}</a></strong>
                   <span className="muted"> · {CATEGORY_LABELS[e.category]}</span>
                   <br />
-                  {e.summary}
+                  {e.summary}{' '}
+                  <a className="suggest" href={suggestHref(e)} target="_blank" rel="noopener noreferrer">
+                    Suggest a fix<span className="sr-only"> to {e.title} (opens in a new tab)</span>
+                  </a>
                 </li>
               ))}
             </ul>

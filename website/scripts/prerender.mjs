@@ -1,4 +1,4 @@
-// Runs after `vite build`: writes one HTML page per day, topic and person, plus the calendar, RSS feeds and sitemap into dist/.
+// Runs after `vite build`: writes one HTML page per day, topic, person and year, plus the calendars, RSS feeds, JSON files and sitemap into dist/.
 import { mkdirSync, readFileSync, utimesSync, writeFileSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
@@ -25,6 +25,13 @@ for (const { meta, html } of pages) {
   writeFileSync(resolve(dir, 'index.html'), page)
 }
 writeFileSync(resolve(dist, 'calendar.ics'), app.buildIcs(now))
+writeFileSync(resolve(dist, 'anniversaries.ics'), app.buildAnniversariesIcs(now))
+
+mkdirSync(resolve(dist, 'api'), { recursive: true })
+const api = app.buildApi(now.getFullYear())
+for (const { name, data } of api) writeFileSync(resolve(dist, 'api', name), JSON.stringify(data))
+const schema = JSON.parse(readFileSync(resolve(root, '../data/events.schema.json'), 'utf8'))
+writeFileSync(resolve(dist, 'api/events.schema.json'), JSON.stringify(app.apiSchema(schema), null, 2))
 
 // public/.htaccess answers /feed.xml with the file for today. Each file is dated on its own day, because feed readers
 // ask "changed since?" and a shared build date would hide the new day. The build's minutes and seconds
@@ -41,4 +48,4 @@ for (const { key, date, xml } of feeds) {
 writeFileSync(resolve(dist, 'feed.xml'), feeds[1].xml)
 
 writeFileSync(resolve(dist, 'sitemap.xml'), app.buildSitemap())
-console.log(`wrote ${pages.length} pages, ${feeds.length} daily feeds, calendar.ics and sitemap.xml`)
+console.log(`wrote ${pages.length} pages, ${feeds.length} daily feeds, ${api.length} JSON files, two calendars and sitemap.xml`)

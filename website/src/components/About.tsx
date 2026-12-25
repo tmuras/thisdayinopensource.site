@@ -25,6 +25,20 @@ export default function About() {
         By contributing, you agree to license your work the same way.
       </p>
 
+      <p>To correct a single entry, use the “Suggest a fix” link on its card. It opens a GitHub issue that already names the event.</p>
+
+      <h2 id="data">Using the data</h2>
+      <p>The events are also published as JSON files, free to use from any site:</p>
+      <ul>
+        <li><a href={assetHref('api/12-25.json')}><code>/api/12-25.json</code></a>: one day, by month and day</li>
+        <li><a href={assetHref('api/events.json')}><code>/api/events.json</code></a>: everything</li>
+        <li><a href={assetHref('api/events.schema.json')}><code>/api/events.schema.json</code></a>: what each field means</li>
+      </ul>
+      <p>
+        Each event names the licence of its text in <code>license</code>, because imported entries are not CC0. Pictures have their
+        own licence, in <code>image</code>.
+      </p>
+
       <h2>What the types mean</h2>
       <ul className="plain">
         {CATEGORY_ORDER.map((c) => (

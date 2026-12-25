@@ -1,10 +1,13 @@
 import { describe, expect, it } from 'vitest'
 import { ALL_EVENTS, anniversaryYears, buildIndex, eventsOn, monthOnlyEvents, nearbyEvents, yearsAgoLabel } from './events'
 import { dayDistance, isValidDay, shiftDay } from './dates'
-import { buildDailyFeeds, buildIcs, buildPost, buildRss, dayMeta, foldIcs, headTags } from './feeds'
-import { legacyHashHref, parsePath } from './route'
+import { apiEvent, apiSchema, buildApi } from './api'
+import { buildAnniversariesIcs, buildDailyFeeds, buildIcs, buildPost, buildRss, dayMeta, foldIcs, headTags } from './feeds'
+import { eventAnchor, eventPath, legacyHashHref, parsePath } from './route'
 import { buildSearchIndex, searchEvents } from './search'
+import { suggestHref } from './suggest'
 import { TOPICS, buildTopics, findTopic, slugify, topicsOf } from './topics'
+import { anniversariesIn, groupByYear, neighbours } from './years'
 import type { CalendarEvent } from '../types'
 
 const ev = (over: Partial<CalendarEvent>): CalendarEvent => ({
@@ -27,6 +30,16 @@ describe('data', () => {
   it('only relates to events that exist', () => {
     const ids = new Set(ALL_EVENTS.map((e) => e.id))
     for (const e of ALL_EVENTS) for (const id of e.related ?? []) expect(ids.has(id), `${e.id} -> ${id}`).toBe(true)
+  })
+
+  it('gives every event its own anchor on its page', () => {
+    // Ids that the page itself uses
+    const taken = ['root', 'main', 'day-title', 'pick-month', 'pick-day']
+    for (let m = 1; m <= 12; m++) for (let d = 1; d <= 31; d++) {
+      const anchors = [...taken, ...[...eventsOn(m, d, 2026), ...monthOnlyEvents(m)].map(eventAnchor)]
+      expect(new Set(anchors).size, `${m}-${d}`).toBe(anchors.length)
+    }
+    for (const e of ALL_EVENTS) expect(eventPath(e)).toBe(`/${e.id.slice(0, 5)}/#${e.id.slice(6)}`)
   })
 
   it('has something on most days', () => {
@@ -98,6 +111,14 @@ describe('route', () => {
     expect(parsePath('/topics/open-data/', '', now)).toMatchObject({ page: 'topic', slug: 'open-data' })
     expect(parsePath('/people/linus-torvalds/', '', now)).toMatchObject({ page: 'person', slug: 'linus-torvalds' })
     expect(parsePath('/people/', '', now)).toBeNull()
+  })
+  it('parses years, decades and anniversaries', () => {
+    expect(parsePath('/year/', '', now)?.page).toBe('years')
+    expect(parsePath('/year/1997/', '', now)).toMatchObject({ page: 'year', year: 1997 })
+    expect(parsePath('/year/1990s/', '', now)).toMatchObject({ page: 'decade', year: 1990 })
+    expect(parsePath('/year/1997s/', '', now)).toBeNull()
+    expect(parsePath('/anniversaries/', '', now)).toMatchObject({ page: 'anniversaries', year: 2026 })
+    expect(parsePath('/anniversaries/2027/', '', now)).toMatchObject({ page: 'anniversaries', year: 2027 })
   })
   it('works from a sub-path', () => {
     expect(parsePath('/sub/03-04/', '', now, '/sub/')).toEqual({ page: 'day', month: 3, day: 4 })
@@ -213,5 +234,67 @@ describe('search', () => {
   })
   it('finds real events', () => {
     expect(searchEvents('quake').map((e) => e.id)).toContain('12-21-quake-source-code-released')
+  })
+})
+
+describe('years', () => {
+  it('groups by year in date order and finds the neighbours', () => {
+    const years = groupByYear([ev({ id: 'late', event_date: '2000-09-01' }), ev({ id: 'early' }), ev({ id: 'old', year: 1990, event_date: '1990-01-01' })])
+    expect([...years.keys()]).toEqual([1990, 2000])
+    expect(years.get(2000)!.map((e) => e.id)).toEqual(['early', 'late'])
+    expect(neighbours([1990, 2000, 2004], 2000)).toEqual({ prev: 1990, next: 2004 })
+    expect(neighbours([1990], 1990)).toEqual({ prev: undefined, next: undefined })
+  })
+  const events = [
+    ev({ id: 'unknown', month: 3, day: 1, year: 2007, date_precision: 'month' }),
+    ev({ id: 'ten', year: 2017 }), ev({ id: 'quarter', month: 2, day: 9, year: 2002 }),
+    ev({ id: 'fifteen', year: 2012 }), ev({ id: 'nine', year: 2018 }), ev({ id: 'new', year: 2027 }),
+  ]
+  it('splits round anniversaries and keeps calendar order', () => {
+    const { big, other } = anniversariesIn(2027, events)
+    expect(big.map((e) => e.id)).toEqual(['quarter', 'ten', 'unknown'])
+    expect(other.map((e) => e.id)).toEqual(['fifteen'])
+  })
+  it('writes big anniversaries to the calendar, moving 29 February when needed', () => {
+    const now = new Date('2026-12-25T10:00:00Z')
+    const ics = buildAnniversariesIcs(now, [...events, ev({ id: '02-29-leap', month: 2, day: 29, year: 2018 })])
+    expect(ics.match(/^UID:.*/gm)?.map((l) => l.trim())).toEqual([
+      'UID:quarter-2027@thisdayinopensource.site', 'UID:ten-2027@thisdayinopensource.site',
+      'UID:02-29-leap-2028@thisdayinopensource.site', 'UID:nine-2028@thisdayinopensource.site',
+    ])
+    expect(ics).toContain('SUMMARY:25th anniversary: t')
+    expect(ics).toContain('DTSTART;VALUE=DATE:20280229')
+    expect(buildAnniversariesIcs(now, [ev({ id: '02-29-leap', month: 2, day: 29, year: 2017 })])).toContain('DTSTART;VALUE=DATE:20270228')
+  })
+})
+
+describe('api', () => {
+  it('adds links and the licence, and makes picture addresses absolute', () => {
+    const image = { src: 'images/a.webp', alt: 'a', credit: 'c', source_url: 'https://x.org', license_url: 'licenses/l.txt' }
+    const out = apiEvent(ev({ id: '03-05-thing', source: 'Open Anniversary (anniv.co)', image }))
+    expect(out.page_url).toBe('https://thisdayinopensource.site/03-05/#thing')
+    expect(out.license).toBe('MIT AND CC-BY-SA-4.0')
+    expect(out.image).toMatchObject({ src: 'https://thisdayinopensource.site/images/a.webp', license_url: 'https://thisdayinopensource.site/licenses/l.txt' })
+    expect(apiEvent(ev({})).license).toBe('CC0-1.0')
+  })
+  it('has one file per day plus one with everything', () => {
+    const files = buildApi(2026)
+    expect(files).toHaveLength(367)
+    expect((files[0]!.data as { events: unknown[] }).events).toHaveLength(ALL_EVENTS.length)
+    expect(files.at(-1)).toMatchObject({ name: '12-31.json', data: { date: '12-31', version: 1 } })
+  })
+  it('describes the added fields in the schema', () => {
+    const { event } = apiSchema({ $defs: { event: { required: ['id'], properties: { id: {} } } } }).$defs
+    expect(event.required).toEqual(['id', 'page_url', 'license'])
+    expect(Object.keys(event.properties)).toEqual(['id', 'page_url', 'license'])
+  })
+})
+
+describe('suggest a fix', () => {
+  it('fills in the issue', () => {
+    const params = new URL(suggestHref(ev({ id: '03-05-c-and-c', title: 'C & C #1' }))).searchParams
+    expect(params.get('title')).toBe('Fix: C & C #1 (2000)')
+    expect(params.get('body')).toContain('Event: `03-05-c-and-c`')
+    expect(params.get('body')).toContain('Date now: 2000-03-05, not checked yet')
   })
 })

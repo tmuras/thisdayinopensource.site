@@ -6,7 +6,17 @@ A calendar of open source history: releases, project foundings, milestones, conf
 
 ## Contributing
 
-Contributions are welcome as pull requests. Events live in [`data/events.json`](data/events.json), and each field is described in [`data/events.schema.json`](data/events.schema.json). Please include a source for the date.
+Contributions are welcome as pull requests. Events live in [`data/events.json`](data/events.json), and each field is described in [`data/events.schema.json`](data/events.schema.json). Please include a source for the date. To report a mistake without a pull request, use the "Suggest a fix" link on the event's card.
+
+## Using the data
+
+The site publishes the events as static JSON files:
+
+- `https://thisdayinopensource.site/api/MM-DD.json`: one day, such as [`12-25.json`](https://thisdayinopensource.site/api/12-25.json)
+- [`https://thisdayinopensource.site/api/events.json`](https://thisdayinopensource.site/api/events.json): everything, including events whose exact day is unknown
+- [`https://thisdayinopensource.site/api/events.schema.json`](https://thisdayinopensource.site/api/events.schema.json): the fields
+
+Each event names the licence of its text in `license`. Pictures have their own, in `image`.
 
 ## Licence
 

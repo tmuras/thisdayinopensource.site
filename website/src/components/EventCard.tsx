@@ -1,5 +1,6 @@
 import { CATEGORY_LABELS, anniversaryLabel, anniversaryYears, eventById, hostname, yearsAgoLabel } from '../lib/events'
-import { assetHref, dayHref, topicHref } from '../lib/route'
+import { assetHref, eventAnchor, eventHref, topicHref, yearHref } from '../lib/route'
+import { suggestHref } from '../lib/suggest'
 import { topicsOf } from '../lib/topics'
 import type { CalendarEvent, ExtraLink } from '../types'
 
@@ -14,18 +15,21 @@ interface Props {
   event: CalendarEvent
   refYear: number
   showDate?: boolean
+  /** Makes the card the place that the event's link points to; only for the page of its own day */
+  anchor?: boolean
+  highlight?: boolean
 }
 
-export default function EventCard({ event, refYear, showDate = false }: Props) {
+export default function EventCard({ event, refYear, showDate = false, anchor = false, highlight = false }: Props) {
   const anniversary = anniversaryYears(event, refYear)
   const topics = topicsOf(event)
   const dateLabel = event.date_precision === 'month' ? `${event.year}, exact day unknown` : new Date(`${event.event_date}T12:00:00Z`).toLocaleDateString('en-GB', {
     day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC',
   })
   return (
-    <article className={`card cat-${event.category}`}>
+    <article id={anchor ? eventAnchor(event) : undefined} className={`card cat-${event.category}${highlight ? ' target' : ''}`}>
       <div className="card-year">
-        <span className="year-num">{event.year}</span>
+        <a className="year-num" href={yearHref(event.year)}>{event.year}</a>
         <span className="year-ago">{yearsAgoLabel(event, refYear)}</span>
       </div>
       <div className="card-body">
@@ -33,7 +37,7 @@ export default function EventCard({ event, refYear, showDate = false }: Props) {
           <span className="chip">{CATEGORY_LABELS[event.category]}</span>
           {anniversary !== null && <span className="badge">{anniversaryLabel(anniversary)}</span>}
         </div>
-        <h3>{event.title}</h3>
+        <h3><a className="permalink" href={eventHref(event)}>{event.title}</a></h3>
         <p>{event.summary}</p>
         {event.image && (
           <figure className="card-image">
@@ -71,11 +75,14 @@ export default function EventCard({ event, refYear, showDate = false }: Props) {
             const other = eventById(id)
             if (!other) return null
             return (
-              <a key={id} href={dayHref(other.month, other.day)} className="related">
+              <a key={id} href={eventHref(other)} className="related">
                 See also: {other.title} ({other.year})
               </a>
             )
           })}
+          <a className="suggest" href={suggestHref(event)} target="_blank" rel="noopener noreferrer">
+            Suggest a fix<span className="sr-only"> to {event.title} (opens in a new tab)</span>
+          </a>
         </footer>
         {topics.length > 0 && (
           <p className="card-topics">
